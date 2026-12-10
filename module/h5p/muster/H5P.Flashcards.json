@@ -1,0 +1,138 @@
+{
+ "name": "Flashcards",
+ "bibliothek": "H5P.Flashcards 1.7",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/schaftfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/walzenstirnfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/scheibenfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/tnutenfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/spiralbohrer.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/drehmeissel.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "cards": [
+   {
+    "image": {
+     "path": "images/schaftfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "answer": "Schaftfräser",
+    "tip": "Für taschen, nuten und absätze",
+    "text": "Wie heißt dieses Werkzeug?"
+   },
+   {
+    "image": {
+     "path": "images/walzenstirnfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "answer": "Walzenstirnfräser",
+    "tip": "Für planflächen und absätze (stirn-umfangsfräsen)",
+    "text": "Wie heißt dieses Werkzeug?"
+   },
+   {
+    "image": {
+     "path": "images/scheibenfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "answer": "Scheibenfräser",
+    "tip": "Für nuten",
+    "text": "Wie heißt dieses Werkzeug?"
+   },
+   {
+    "image": {
+     "path": "images/tnutenfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "answer": "T-Nutenfräser",
+    "tip": "Für t-nuten",
+    "text": "Wie heißt dieses Werkzeug?"
+   },
+   {
+    "image": {
+     "path": "images/spiralbohrer.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "answer": "Spiralbohrer",
+    "tip": "Für bohrungen",
+    "text": "Wie heißt dieses Werkzeug?"
+   },
+   {
+    "image": {
+     "path": "images/drehmeissel.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "answer": "Drehmeißel",
+    "tip": "Zum drehen, z. b. einer welle mit absatz",
+    "text": "Wie heißt dieses Werkzeug?"
+   }
+  ],
+  "progressText": "Karte @card von @total",
+  "next": "Weiter",
+  "previous": "Zurück",
+  "checkAnswerText": "Prüfen",
+  "showSolutionsRequiresInput": true,
+  "defaultAnswerText": "Deine Antwort",
+  "correctAnswerText": "Richtig",
+  "incorrectAnswerText": "Falsch",
+  "showSolutionText": "Richtige Antwort",
+  "results": "Ergebnis",
+  "ofCorrect": "@score von @total richtig",
+  "showResults": "Ergebnis anzeigen",
+  "answerShortText": "A:",
+  "retry": "Nochmal",
+  "caseSensitive": false,
+  "description": "Wie heißt dieses Werkzeug?",
+  "cardAnnouncement": "Falsch. Richtig wäre: @answer",
+  "correctAnswerAnnouncement": "@answer ist richtig.",
+  "pageAnnouncement": "Seite @current von @total",
+  "randomCards": false
+ }
+}

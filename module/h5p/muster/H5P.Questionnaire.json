@@ -1,0 +1,182 @@
+{
+ "name": "Questionnaire",
+ "bibliothek": "H5P.Questionnaire 1.3",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/grundplatte.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "questionnaireElements": [
+   {
+    "library": {
+     "library": "H5P.SimpleMultiChoice 1.1",
+     "params": {
+      "inputType": "radio",
+      "question": "Wie hat dir der Lernpfad gefallen?",
+      "alternatives": [
+       {
+        "text": "1/ sehr gut",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "2/",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "3/",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "4/",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "5/",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "6/ ungenügend",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       }
+      ]
+     },
+     "subContentId": "39fb1ebd-1a33-44b8-8474-64b50a6d118e",
+     "metadata": {
+      "contentType": "Simple Multi Choice",
+      "license": "U",
+      "title": "Wie hat dir der Lernpfad gefallen?"
+     }
+    },
+    "requiredField": true
+   },
+   {
+    "library": {
+     "library": "H5P.SimpleMultiChoice 1.1",
+     "params": {
+      "inputType": "checkbox",
+      "question": "Welche Stationen haben dir geholfen? (Mehrere Antworten möglich)",
+      "alternatives": [
+       {
+        "text": "Entdecken",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "Zuordnen",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "Lückentext",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "text": "Abschlussquiz",
+        "feedback": {
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       }
+      ]
+     },
+     "subContentId": "afb97484-5d1e-46b8-ab71-4e49e65e64e4",
+     "metadata": {
+      "contentType": "Simple Multi Choice",
+      "license": "U",
+      "title": "Welche Stationen haben dir geholfen? (Mehrere Antworten möglich)"
+     }
+    },
+    "requiredField": false
+   },
+   {
+    "library": {
+     "library": "H5P.OpenEndedQuestion 1.0",
+     "params": {
+      "placeholderText": "Schreib hier …",
+      "inputRows": "3",
+      "question": "Was sollen wir verbessern?"
+     },
+     "subContentId": "92109d98-f171-4ef8-abad-b712a8cba6d4",
+     "metadata": {
+      "contentType": "Open Ended Question",
+      "license": "U",
+      "title": "Verbesserungen"
+     }
+    },
+    "requiredField": false
+   }
+  ],
+  "successScreenOptions": {
+   "enableSuccessScreen": true,
+   "successScreenImage": {
+    "library": "H5P.Image 1.1",
+    "params": {
+     "contentName": "Bild",
+     "file": {
+      "path": "images/grundplatte.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "alt": "Fertige Grundplatte",
+     "decorative": false,
+     "expandImage": "Bild vergrößern",
+     "minimizeImage": "Bild verkleinern"
+    },
+    "subContentId": "6eec8979-efd1-4744-99c6-97cbc4c42bce",
+    "metadata": {
+     "contentType": "Image",
+     "license": "U",
+     "title": "Fertige Grundplatte"
+    }
+   },
+   "successMessage": "Danke für deine Rückmeldung!"
+  },
+  "uiElements": {
+   "buttonLabels": {
+    "prevLabel": "Zurück",
+    "nextLabel": "Weiter",
+    "submitLabel": "Abgeben",
+    "continueLabel": "Weiter"
+   },
+   "accessibility": {
+    "requiredTextExitLabel": "Fehlermeldung schließen",
+    "progressBarText": "Frage %current von %max"
+   },
+   "requiredMessage": "Diese Frage braucht eine Antwort",
+   "requiredText": "Pflicht",
+   "submitScreenTitle": "Du hast alle Fragen beantwortet.",
+   "submitScreenSubtitle": "Klicke unten, um deine Antworten abzuschicken."
+  }
+ }
+}

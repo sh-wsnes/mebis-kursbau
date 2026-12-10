@@ -1,0 +1,255 @@
+{
+ "name": "Impressive Presentation",
+ "bibliothek": "H5P.ImpressPresentation 1.0",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/rohteil.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/schraubstock.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/schaftfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/grundplatte.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "viewsGroup": {
+   "perspectiveRatio": 0.918,
+   "views": [
+    {
+     "action": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<h2><span style=\"background-color:#ffffff;\">Das Rohteil</span></h2><p><span style=\"background-color:#ffffff;\">Das gesägte Rohteil aus Aluminium ist noch rau und hat Grate.</span></p>"
+      },
+      "subContentId": "f25aa25c-a316-48e6-bdb0-59c41989ffe9",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Das Rohteil"
+      }
+     },
+     "backgroundGroup": {
+      "transparentBackground": false,
+      "backgroundColor": "ffffff",
+      "backgroundWidth": 640,
+      "backgroundHeight": 400,
+      "backgroundImage": {
+       "path": "images/rohteil.jpg",
+       "mime": "image/jpeg",
+       "width": 900,
+       "height": 600,
+       "copyright": {
+        "license": "U"
+       }
+      }
+     },
+     "positioning": {
+      "centerText": true,
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rotateX": 0,
+      "rotateY": 0,
+      "rotateZ": 0
+     },
+     "ordering": {
+      "includeInPath": true,
+      "uniqueId": 0,
+      "userDefinedName": "1 Das Rohteil"
+     }
+    },
+    {
+     "action": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<h2><span style=\"background-color:#ffffff;\">Spannen</span></h2><p><span style=\"background-color:#ffffff;\">Du entgratest das Rohteil und spannst es sauber im Maschinenschraubstock.</span></p>"
+      },
+      "subContentId": "0f652457-cf80-43e8-816d-058e29fe5603",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Spannen"
+      }
+     },
+     "backgroundGroup": {
+      "transparentBackground": false,
+      "backgroundColor": "ffffff",
+      "backgroundWidth": 640,
+      "backgroundHeight": 400,
+      "backgroundImage": {
+       "path": "images/schraubstock.jpg",
+       "mime": "image/jpeg",
+       "width": 900,
+       "height": 510,
+       "copyright": {
+        "license": "U"
+       }
+      }
+     },
+     "positioning": {
+      "centerText": true,
+      "x": 900,
+      "y": 0,
+      "z": -200,
+      "rotateX": 0,
+      "rotateY": -25,
+      "rotateZ": 0
+     },
+     "ordering": {
+      "includeInPath": true,
+      "uniqueId": 1,
+      "userDefinedName": "2 Spannen"
+     }
+    },
+    {
+     "action": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<h2><span style=\"background-color:#ffffff;\">Das Werkzeug</span></h2><p><span style=\"background-color:#ffffff;\">Für die Tasche nimmst du einen <strong>Schaftfräser</strong>. Für Aluminium ist Typ W richtig.</span></p>"
+      },
+      "subContentId": "f03ec961-99b3-4e9e-b7a0-b3bf86d49cb4",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Das Werkzeug"
+      }
+     },
+     "backgroundGroup": {
+      "transparentBackground": false,
+      "backgroundColor": "ffffff",
+      "backgroundWidth": 640,
+      "backgroundHeight": 400,
+      "backgroundImage": {
+       "path": "images/schaftfraeser.jpg",
+       "mime": "image/jpeg",
+       "width": 900,
+       "height": 600,
+       "copyright": {
+        "license": "U"
+       }
+      }
+     },
+     "positioning": {
+      "centerText": true,
+      "x": 1800,
+      "y": -150,
+      "z": -500,
+      "rotateX": 10,
+      "rotateY": -40,
+      "rotateZ": 5
+     },
+     "ordering": {
+      "includeInPath": true,
+      "uniqueId": 2,
+      "userDefinedName": "3 Das Werkzeug"
+     }
+    },
+    {
+     "action": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<h2><span style=\"background-color:#ffffff;\">Fräsen</span></h2><p><span style=\"background-color:#ffffff;\">Zuerst stellst du in der Z-Achse zu, dann fährst du die Tasche in X und Y ab.</span></p>"
+      },
+      "subContentId": "056def71-aa09-417b-8c70-d0c379a168ef",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Fräsen"
+      }
+     },
+     "backgroundGroup": {
+      "transparentBackground": false,
+      "backgroundColor": "ffffff",
+      "backgroundWidth": 640,
+      "backgroundHeight": 400,
+      "backgroundImage": {
+       "path": "images/fraesmaschine_3d.jpg",
+       "mime": "image/jpeg",
+       "width": 1000,
+       "height": 585,
+       "copyright": {
+        "license": "U"
+       }
+      }
+     },
+     "positioning": {
+      "centerText": true,
+      "x": 2600,
+      "y": 100,
+      "z": -900,
+      "rotateX": 0,
+      "rotateY": -60,
+      "rotateZ": 0
+     },
+     "ordering": {
+      "includeInPath": true,
+      "uniqueId": 3,
+      "userDefinedName": "4 Fräsen"
+     }
+    },
+    {
+     "action": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<h2><span style=\"background-color:#ffffff;\">Fertig</span></h2><p><span style=\"background-color:#ffffff;\">Die Grundplatte hat ihre Tasche und vier Bohrungen. Jetzt wird gemessen.</span></p>"
+      },
+      "subContentId": "df761b58-c50b-4009-9fea-15f40c26fe9d",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Fertig"
+      }
+     },
+     "backgroundGroup": {
+      "transparentBackground": false,
+      "backgroundColor": "ffffff",
+      "backgroundWidth": 640,
+      "backgroundHeight": 400,
+      "backgroundImage": {
+       "path": "images/grundplatte.jpg",
+       "mime": "image/jpeg",
+       "width": 900,
+       "height": 600,
+       "copyright": {
+        "license": "U"
+       }
+      }
+     },
+     "positioning": {
+      "centerText": true,
+      "x": 3300,
+      "y": 0,
+      "z": -1400,
+      "rotateX": 0,
+      "rotateY": -80,
+      "rotateZ": 0
+     },
+     "ordering": {
+      "includeInPath": true,
+      "uniqueId": 4,
+      "userDefinedName": "5 Fertig"
+     }
+    }
+   ],
+   "route": [
+    "#h5p-impress-id-0",
+    "#h5p-impress-id-1",
+    "#h5p-impress-id-2",
+    "#h5p-impress-id-3",
+    "#h5p-impress-id-4"
+   ]
+  }
+ }
+}

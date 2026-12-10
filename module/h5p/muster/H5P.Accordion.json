@@ -1,0 +1,70 @@
+{
+ "name": "Accordion",
+ "bibliothek": "H5P.Accordion 1.0",
+ "dateien": [],
+ "inhalt": {
+  "panels": [
+   {
+    "content": {
+     "library": "H5P.AdvancedText 1.1",
+     "params": {
+      "text": "<p>Wähle das wirtschaftlichste Fräsverfahren. Wähle den Fräsertyp <strong>W, N oder H</strong> passend zum Werkstoff. Nimm einen Fräser mit möglichst kleinem Außendurchmesser.</p>"
+     },
+     "subContentId": "0f5f6cbf-a4e5-41ba-96c1-46b88ca3c144",
+     "metadata": {
+      "contentType": "Text",
+      "license": "U",
+      "title": "Vor Beginn der Fräsarbeit"
+     }
+    },
+    "title": "Vor Beginn der Fräsarbeit"
+   },
+   {
+    "content": {
+     "library": "H5P.AdvancedText 1.1",
+     "params": {
+      "text": "<p>Achte beim Spannen unbedingt auf <strong>Sauberkeit</strong>. <strong>Entgrate</strong> das Werkstück vor dem Spannen. Wähle das Spannmittel nach Größe und Form des Werkstücks.</p>"
+     },
+     "subContentId": "2056367a-3448-4646-8330-f2898b6e87b4",
+     "metadata": {
+      "contentType": "Text",
+      "license": "U",
+      "title": "Spannen von Fräser und Werkstück"
+     }
+    },
+    "title": "Spannen von Fräser und Werkstück"
+   },
+   {
+    "content": {
+     "library": "H5P.AdvancedText 1.1",
+     "params": {
+      "text": "<p>Beobachte den Fräsvorgang <strong>ständig</strong>. Trage eine Schutzbrille.</p>"
+     },
+     "subContentId": "be0b35bd-90eb-4855-9342-a7d90b50710b",
+     "metadata": {
+      "contentType": "Text",
+      "license": "U",
+      "title": "Während des Fräsens"
+     }
+    },
+    "title": "Während des Fräsens"
+   },
+   {
+    "content": {
+     "library": "H5P.AdvancedText 1.1",
+     "params": {
+      "text": "<p>Bei automatischem Vorschub gilt diese Reihenfolge:</p><ol><li>Vorschub ausschalten</li><li>Frässpindel abschalten</li></ol><p><strong>Nie umgekehrt!</strong></p>"
+     },
+     "subContentId": "744a2f5e-3052-4ff5-b60e-b5f1342705e2",
+     "metadata": {
+      "contentType": "Text",
+      "license": "U",
+      "title": "Fräsvorgang unterbrechen"
+     }
+    },
+    "title": "Fräsvorgang unterbrechen"
+   }
+  ],
+  "hTag": "h2"
+ }
+}

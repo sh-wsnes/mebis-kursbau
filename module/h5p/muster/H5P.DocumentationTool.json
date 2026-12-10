@@ -1,0 +1,334 @@
+{
+ "name": "Documentation Tool",
+ "bibliothek": "H5P.DocumentationTool 1.8",
+ "dateien": [],
+ "inhalt": {
+  "pagesList": [
+   {
+    "params": {
+     "elementList": [
+      {
+       "library": "H5P.Text 1.1",
+       "params": {
+        "text": "<h2>Wir fräsen die Grundplatte</h2><p>Mit diesem Assistenten planst du die Fertigung und hältst fest, wie es gelaufen ist. Am Ende kannst du alles als Dokument exportieren.</p>"
+       },
+       "subContentId": "55af2012-caed-442c-a211-c9d5612dc64e",
+       "metadata": {
+        "contentType": "Text",
+        "license": "U",
+        "title": "Text"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "1",
+        "requiredField": false,
+        "taskDescription": "<p>Werkstück und Werkstoff:</p>\n",
+        "placeholderText": "z. B. Grundplatte aus Aluminium",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "d8f651ee-566a-4e1c-b8ea-75911d1c8535",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Werkstück und Werkstoff:"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "1",
+        "requiredField": false,
+        "taskDescription": "<p>Datum:</p>\n",
+        "placeholderText": "TT.MM.JJJJ",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "cbe06221-7914-4c7c-ab16-7875a13a61d6",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Datum:"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "1",
+        "requiredField": false,
+        "taskDescription": "<p>Dein Name:</p>\n",
+        "placeholderText": "Name",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "81722fa7-84b3-4683-a5a1-452dcf55707c",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Dein Name:"
+       }
+      }
+     ],
+     "helpTextLabel": "Mehr lesen",
+     "helpText": "<p>Fülle die Felder aus und klicke dann auf „Weiter“.</p>"
+    },
+    "library": "H5P.StandardPage 1.5",
+    "subContentId": "cb7c6f5e-92d5-4b6f-8a2a-7a68c630b32f",
+    "metadata": {
+     "title": "Auftrag",
+     "license": "U",
+     "contentType": "Standard page"
+    }
+   },
+   {
+    "params": {
+     "description": "<p>Lege fest, was du bei diesem Auftrag erreichen willst, z. B. „Die Tasche hat das Maß 100 × 60 mm“.</p>",
+     "defineGoalText": "Ziel hinzufügen",
+     "definedGoalLabel": "Ziel",
+     "defineGoalPlaceholder": "Hier schreiben …",
+     "goalsAddedText": "Ziele:",
+     "specifyGoalText": "Genauer beschreiben",
+     "removeGoalText": "Entfernen",
+     "helpTextLabel": "Mehr lesen",
+     "helpText": "<p>Gute Ziele kann man überprüfen.</p>",
+     "goalDeletionConfirmation": {
+      "header": "Löschen bestätigen",
+      "message": "Willst du dieses Ziel wirklich löschen?",
+      "cancelLabel": "Abbrechen",
+      "confirmLabel": "Bestätigen"
+     }
+    },
+    "library": "H5P.GoalsPage 1.5",
+    "subContentId": "feaa5fdc-52d8-4208-9f82-201a0ee3e669",
+    "metadata": {
+     "title": "Ziele",
+     "license": "U",
+     "contentType": "Goals page"
+    }
+   },
+   {
+    "params": {
+     "elementList": [
+      {
+       "library": "H5P.Text 1.1",
+       "params": {
+        "text": "<h2>Arbeitsplan</h2>"
+       },
+       "subContentId": "54b4a6f0-08b8-4b7a-86cd-9803286753c5",
+       "metadata": {
+        "contentType": "Text",
+        "license": "U",
+        "title": "Text"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "1",
+        "requiredField": false,
+        "taskDescription": "<p>Spannmittel:</p>\n",
+        "placeholderText": "Hier schreiben",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "0e89fb58-204e-413d-9c87-d9442476c09c",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Spannmittel:"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "1",
+        "requiredField": false,
+        "taskDescription": "<p>Werkzeug (Fräsertyp W, N oder H):</p>\n",
+        "placeholderText": "Hier schreiben",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "a82a0121-048e-477a-b189-6e201f296149",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Werkzeug (Fräsertyp W, N oder H):"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "3",
+        "requiredField": false,
+        "taskDescription": "<p>Schnittwerte v<sub>c</sub>, n, v<sub>f</sub>:</p>\n",
+        "placeholderText": "Hier schreiben",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "07bdc169-dfd2-420f-b88e-b204a334f732",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Schnittwerte v<sub>c</sub>, n, v<sub>f</sub>:"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "10",
+        "requiredField": false,
+        "taskDescription": "<p>Arbeitsschritte in der richtigen Reihenfolge:</p>\n",
+        "placeholderText": "Hier schreiben",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "91ac3807-ad44-435c-bc0e-1d810f7ae013",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Arbeitsschritte in der richtigen Reihenfolge:"
+       }
+      }
+     ],
+     "helpTextLabel": "Mehr lesen",
+     "helpText": "<p>Denk an die Formeln: f = f<sub>z</sub> · z, n = v<sub>c</sub> / (d · π), v<sub>f</sub> = f · n.</p>"
+    },
+    "library": "H5P.StandardPage 1.5",
+    "subContentId": "e335d467-5426-4df0-98b2-301375375874",
+    "metadata": {
+     "title": "Planung",
+     "license": "U",
+     "contentType": "Standard page"
+    }
+   },
+   {
+    "params": {
+     "elementList": [
+      {
+       "library": "H5P.Text 1.1",
+       "params": {
+        "text": "<h2>Durchführung</h2><p>Beschreibe, wie die Fertigung gelaufen ist.</p>"
+       },
+       "subContentId": "a08cb62f-eaec-4f18-88c7-61abdf37234b",
+       "metadata": {
+        "contentType": "Text",
+        "license": "U",
+        "title": "Text"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "10",
+        "requiredField": false,
+        "taskDescription": "<p></p>\n",
+        "placeholderText": "Hier schreiben",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "f404ec5f-5654-41c7-9991-330228f3b1bf",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Ohne Titel"
+       }
+      }
+     ],
+     "helpTextLabel": "Mehr lesen",
+     "helpText": "<p>Notiere auch Probleme und wie du sie gelöst hast.</p>"
+    },
+    "library": "H5P.StandardPage 1.5",
+    "subContentId": "2c352147-7b85-4b6f-a7f0-ef2c61191861",
+    "metadata": {
+     "title": "Durchführung",
+     "license": "U",
+     "contentType": "Standard page"
+    }
+   },
+   {
+    "params": {
+     "elementList": [
+      {
+       "library": "H5P.Text 1.1",
+       "params": {
+        "text": "<h2>Prüfen</h2><p>Miss das fertige Werkstück und vergleiche mit der Zeichnung.</p>"
+       },
+       "subContentId": "18dd4109-770a-4abf-95fe-6d0f4e82385a",
+       "metadata": {
+        "contentType": "Text",
+        "license": "U",
+        "title": "Text"
+       }
+      },
+      {
+       "library": "H5P.TextInputField 1.2",
+       "params": {
+        "inputFieldSize": "10",
+        "requiredField": false,
+        "taskDescription": "<p></p>\n",
+        "placeholderText": "Hier schreiben",
+        "remainingChars": "Noch @chars Zeichen"
+       },
+       "subContentId": "315fcf53-7b0e-49d2-8dca-a011503ab16d",
+       "metadata": {
+        "contentType": "Text Input Field",
+        "license": "U",
+        "title": "Ohne Titel"
+       }
+      }
+     ],
+     "helpTextLabel": "Mehr lesen",
+     "helpText": "<p>Welche Maße stimmen, welche nicht? Woran lag es?</p>"
+    },
+    "library": "H5P.StandardPage 1.5",
+    "subContentId": "ef71e187-f550-458f-a362-1a2a7e8c24f2",
+    "metadata": {
+     "title": "Prüfen",
+     "license": "U",
+     "contentType": "Standard page"
+    }
+   },
+   {
+    "params": {
+     "description": "<p>Schätze ein, wie gut du deine Ziele erreicht hast.</p>",
+     "lowRating": "Nicht erreicht",
+     "midRating": "Teilweise erreicht",
+     "highRating": "Voll erreicht",
+     "noGoalsText": "Du hast noch keine Ziele festgelegt.",
+     "helpTextLabel": "Mehr lesen",
+     "helpText": "<p>Sei ehrlich zu dir selbst.</p>",
+     "legendHeader": "Mögliche Bewertungen:",
+     "goalHeader": "Ziele",
+     "ratingHeader": "Bewertung"
+    },
+    "library": "H5P.GoalsAssessmentPage 1.4",
+    "subContentId": "c8c9632a-ff31-41e6-bbe2-f9790e7c845c",
+    "metadata": {
+     "title": "Ziele bewerten",
+     "license": "U",
+     "contentType": "Goals assessment page"
+    }
+   },
+   {
+    "params": {
+     "description": "<p>Gut gemacht! Hier kannst du deine Dokumentation als Dokument erstellen.</p>",
+     "createDocumentLabel": "Dokument erstellen",
+     "selectAllTextLabel": "Gesamten Text markieren",
+     "exportTextLabel": "Text exportieren",
+     "helpTextLabel": "Mehr lesen",
+     "requiresInputErrorMessage": "Mindestens ein Pflichtfeld ist noch leer.",
+     "helpText": "<p>Klicke auf „Dokument erstellen“. In der Vorschau kannst du den Text kopieren oder exportieren.</p>",
+     "submitTextLabel": "Abgeben",
+     "submitSuccessTextLabel": "Dein Bericht wurde abgeschickt."
+    },
+    "library": "H5P.DocumentExportPage 1.5",
+    "subContentId": "2147676d-3bf9-467d-9332-4312c66e2699",
+    "metadata": {
+     "title": "Fertig",
+     "license": "U",
+     "contentType": "Document Export Page"
+    }
+   }
+  ],
+  "taskDescription": "Dokumentiere die Fertigung der Grundplatte!",
+  "i10n": {
+   "previousLabel": "Zurück",
+   "nextLabel": "Weiter",
+   "closeLabel": "Schließen"
+  }
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "name": "Cornell Notes",
+ "bibliothek": "H5P.Cornell 0.3",
+ "dateien": [],
+ "inhalt": {
+  "exerciseContent": {
+   "params": {
+    "visuals": {
+     "fit": true,
+     "controls": true
+    },
+    "playback": {
+     "autoplay": false,
+     "loop": false
+    },
+    "l10n": {
+     "name": "Video",
+     "loading": "Video wird geladen …",
+     "noPlayers": "Kein Player für dieses Videoformat gefunden.",
+     "noSources": "Dem Video fehlt die Quelle.",
+     "aborted": "Die Wiedergabe wurde abgebrochen.",
+     "networkFailure": "Netzwerkfehler.",
+     "cannotDecode": "Das Medium kann nicht abgespielt werden.",
+     "formatNotSupported": "Videoformat nicht unterstützt.",
+     "mediaEncrypted": "Medium verschlüsselt.",
+     "unknownError": "Unbekannter Fehler.",
+     "invalidYtId": "Ungültige YouTube-ID.",
+     "unknownYtId": "Video mit dieser YouTube-ID nicht gefunden.",
+     "restrictedYt": "Dieses Video darf nicht eingebettet werden."
+    },
+    "sources": [
+     {
+      "path": "https://www.youtube.com/watch?v=VIDEO-ID",
+      "mime": "video/YouTube",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ]
+   },
+   "library": "H5P.Video 1.6",
+   "metadata": {
+    "contentType": "Video",
+    "license": "U",
+    "title": "Gegenlauf- und Gleichlauffräsen"
+   },
+   "subContentId": "58aebaa8-ab32-43cf-a015-9b4613077b6d"
+  },
+  "notesFields": {
+   "recallTitle": "Stichworte",
+   "recallPlaceholder": "Fragen, Hauptgedanken und Stichworte zu deinen Notizen",
+   "notesTitle": "Notizen",
+   "notesPlaceholder": "Merkmale, Unterschiede, Beispiele aus dem Video",
+   "summaryTitle": "Zusammenfassung",
+   "summaryPlaceholder": "Fasse in zwei, drei Sätzen zusammen: Wann fräst du im Gleichlauf, wann im Gegenlauf?"
+  },
+  "a11y": {
+   "buttonFullscreenEnter": "Vollbild",
+   "buttonFullscreenExit": "Vollbild beenden",
+   "buttonToggleOpenNotes": "Notizen öffnen",
+   "buttonToggleCloseNotes": "Notizen schließen",
+   "notesOpened": "Die Ansicht zeigt jetzt deine Notizen.",
+   "notesClosed": "Die Ansicht zeigt jetzt die Übung."
+  },
+  "instructions": "<p>Sieh dir den Abschnitt zu Gegenlauf- und Gleichlauffräsen an (ab 6:30). Schreib rechts mit, links notierst du Stichworte. Vergiss die Zusammenfassung nicht!</p>\n"
+ }
+}

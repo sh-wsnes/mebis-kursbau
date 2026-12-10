@@ -1,0 +1,506 @@
+{
+ "name": "Interactive Video",
+ "bibliothek": "H5P.InteractiveVideo 1.27",
+ "dateien": [],
+ "inhalt": {
+  "interactiveVideo": {
+   "video": {
+    "files": [
+     {
+      "path": "https://www.youtube.com/watch?v=VIDEO-ID",
+      "mime": "video/YouTube",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "startScreenOptions": {
+     "title": "Fräserarten und Fräsverfahren",
+     "hideStartTitle": false,
+     "shortStartDescription": "Beantworte die Fragen, die im Video erscheinen."
+    }
+   },
+   "assets": {
+    "interactions": [
+     {
+      "action": {
+       "library": "H5P.Text 1.1",
+       "params": {
+        "text": "<p>Achte auf die Fräserarten und darauf, mit welcher Fläche des Fräsers geschnitten wird.</p>"
+       },
+       "subContentId": "ffd99791-a78e-4315-b8cc-3d19f1020104",
+       "metadata": {
+        "contentType": "Text",
+        "license": "U",
+        "title": "Hinweis"
+       }
+      },
+      "x": 4,
+      "y": 7,
+      "duration": {
+       "from": 2,
+       "to": 12
+      },
+      "pause": false,
+      "label": "<p>Worauf achten?</p>\n",
+      "width": 21,
+      "height": 9.5,
+      "displayType": "button",
+      "visuals": {
+       "backgroundColor": "rgb(255, 255, 255)",
+       "boxShadow": true
+      },
+      "goto": {
+       "url": {
+        "protocol": "http://"
+       },
+       "visualize": false,
+       "type": ""
+      },
+      "buttonOnMobile": true
+     },
+     {
+      "action": {
+       "library": "H5P.MultiChoice 1.16",
+       "params": {
+        "answers": [
+         {
+          "correct": true,
+          "text": "<div>Umfangsfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "Richtig!",
+           "notChosenFeedback": ""
+          }
+         },
+         {
+          "correct": false,
+          "text": "<div>Stirn-Umfangsfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "",
+           "notChosenFeedback": ""
+          }
+         },
+         {
+          "correct": false,
+          "text": "<div>Stirnfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "",
+           "notChosenFeedback": ""
+          }
+         }
+        ],
+        "UI": {
+         "showSolutionButton": "Lösung anzeigen",
+         "tryAgainButton": "Nochmal",
+         "checkAnswerButton": "Prüfen",
+         "tipsLabel": "Tipp anzeigen",
+         "scoreBarLabel": "Du hast :num von :total Punkten",
+         "tipAvailable": "Tipp vorhanden",
+         "feedbackAvailable": "Rückmeldung vorhanden",
+         "readFeedback": "Rückmeldung lesen",
+         "wrongAnswer": "Falsche Antwort",
+         "correctAnswer": "Richtige Antwort",
+         "shouldCheck": "Hätte angekreuzt werden müssen",
+         "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+         "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+         "submitAnswerButton": "Abgeben",
+         "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+         "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+         "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+        },
+        "question": "<p>Der Walzenfräser schneidet mit seinem Umfang. Wie heißt das Verfahren?</p>",
+        "behaviour": {
+         "enableRetry": true,
+         "enableSolutionsButton": true,
+         "singlePoint": true,
+         "randomAnswers": true,
+         "showSolutionsRequiresInput": true,
+         "type": "auto",
+         "confirmCheckDialog": false,
+         "confirmRetryDialog": false,
+         "autoCheck": false,
+         "passPercentage": 100,
+         "showScorePoints": true,
+         "enableCheckButton": true
+        },
+        "confirmCheck": {
+         "header": "Finish ?",
+         "body": "Willst du wirklich abgeben?",
+         "cancelLabel": "Abbrechen",
+         "confirmLabel": "Fertig"
+        },
+        "confirmRetry": {
+         "header": "Nochmal?",
+         "body": "Willst du wirklich von vorn beginnen?",
+         "cancelLabel": "Abbrechen",
+         "confirmLabel": "Bestätigen"
+        },
+        "overallFeedback": [
+         {
+          "from": 0,
+          "to": 100,
+          "feedback": "Du hast @score von @total Punkten."
+         }
+        ]
+       },
+       "subContentId": "c1b5f2f7-d460-442f-ba98-53a732bc1827",
+       "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Der Walzenfräser schneidet mit seinem Umfang. Wie heißt das Verfahren?"
+       }
+      },
+      "x": 10,
+      "y": 10,
+      "duration": {
+       "from": 77,
+       "to": 77
+      },
+      "pause": true,
+      "label": "",
+      "width": 40,
+      "height": 30,
+      "displayType": "poster",
+      "visuals": {
+       "backgroundColor": "rgb(255, 255, 255)",
+       "boxShadow": true
+      },
+      "goto": {
+       "url": {
+        "protocol": "http://"
+       },
+       "visualize": false,
+       "type": ""
+      },
+      "buttonOnMobile": false
+     },
+     {
+      "action": {
+       "library": "H5P.MultiChoice 1.16",
+       "params": {
+        "answers": [
+         {
+          "correct": false,
+          "text": "<div>Umfangsfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "",
+           "notChosenFeedback": ""
+          }
+         },
+         {
+          "correct": true,
+          "text": "<div>Stirn-Umfangsfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "Richtig!",
+           "notChosenFeedback": ""
+          }
+         },
+         {
+          "correct": false,
+          "text": "<div>Stirnfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "",
+           "notChosenFeedback": ""
+          }
+         }
+        ],
+        "UI": {
+         "showSolutionButton": "Lösung anzeigen",
+         "tryAgainButton": "Nochmal",
+         "checkAnswerButton": "Prüfen",
+         "tipsLabel": "Tipp anzeigen",
+         "scoreBarLabel": "Du hast :num von :total Punkten",
+         "tipAvailable": "Tipp vorhanden",
+         "feedbackAvailable": "Rückmeldung vorhanden",
+         "readFeedback": "Rückmeldung lesen",
+         "wrongAnswer": "Falsche Antwort",
+         "correctAnswer": "Richtige Antwort",
+         "shouldCheck": "Hätte angekreuzt werden müssen",
+         "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+         "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+         "submitAnswerButton": "Abgeben",
+         "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+         "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+         "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+        },
+        "question": "<p>Der Walzenstirnfräser schneidet mit Umfang und Stirnseite. Wie heißt das Verfahren?</p>",
+        "behaviour": {
+         "enableRetry": true,
+         "enableSolutionsButton": true,
+         "singlePoint": true,
+         "randomAnswers": true,
+         "showSolutionsRequiresInput": true,
+         "type": "auto",
+         "confirmCheckDialog": false,
+         "confirmRetryDialog": false,
+         "autoCheck": false,
+         "passPercentage": 100,
+         "showScorePoints": true,
+         "enableCheckButton": true
+        },
+        "confirmCheck": {
+         "header": "Finish ?",
+         "body": "Willst du wirklich abgeben?",
+         "cancelLabel": "Abbrechen",
+         "confirmLabel": "Fertig"
+        },
+        "confirmRetry": {
+         "header": "Nochmal?",
+         "body": "Willst du wirklich von vorn beginnen?",
+         "cancelLabel": "Abbrechen",
+         "confirmLabel": "Bestätigen"
+        },
+        "overallFeedback": [
+         {
+          "from": 0,
+          "to": 100,
+          "feedback": "Du hast @score von @total Punkten."
+         }
+        ]
+       },
+       "subContentId": "73dbca3c-18b1-4d0a-8ffd-398561e529a0",
+       "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Der Walzenstirnfräser schneidet mit Umfang und Stirnseite. Wie heißt das Verfahren?"
+       }
+      },
+      "x": 10,
+      "y": 10,
+      "duration": {
+       "from": 124,
+       "to": 124
+      },
+      "pause": true,
+      "label": "",
+      "width": 40,
+      "height": 30,
+      "displayType": "poster",
+      "visuals": {
+       "backgroundColor": "rgb(255, 255, 255)",
+       "boxShadow": true
+      },
+      "goto": {
+       "url": {
+        "protocol": "http://"
+       },
+       "visualize": false,
+       "type": ""
+      },
+      "buttonOnMobile": false
+     },
+     {
+      "action": {
+       "library": "H5P.MultiChoice 1.16",
+       "params": {
+        "answers": [
+         {
+          "correct": false,
+          "text": "<div>Umfangsfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "",
+           "notChosenFeedback": ""
+          }
+         },
+         {
+          "correct": false,
+          "text": "<div>Stirn-Umfangsfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "",
+           "notChosenFeedback": ""
+          }
+         },
+         {
+          "correct": true,
+          "text": "<div>Stirnfräsen</div>",
+          "tipsAndFeedback": {
+           "tip": "",
+           "chosenFeedback": "Richtig!",
+           "notChosenFeedback": ""
+          }
+         }
+        ],
+        "UI": {
+         "showSolutionButton": "Lösung anzeigen",
+         "tryAgainButton": "Nochmal",
+         "checkAnswerButton": "Prüfen",
+         "tipsLabel": "Tipp anzeigen",
+         "scoreBarLabel": "Du hast :num von :total Punkten",
+         "tipAvailable": "Tipp vorhanden",
+         "feedbackAvailable": "Rückmeldung vorhanden",
+         "readFeedback": "Rückmeldung lesen",
+         "wrongAnswer": "Falsche Antwort",
+         "correctAnswer": "Richtige Antwort",
+         "shouldCheck": "Hätte angekreuzt werden müssen",
+         "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+         "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+         "submitAnswerButton": "Abgeben",
+         "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+         "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+         "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+        },
+        "question": "<p>Mit welchem Verfahren arbeitet der Messerkopffräser?</p>",
+        "behaviour": {
+         "enableRetry": true,
+         "enableSolutionsButton": true,
+         "singlePoint": true,
+         "randomAnswers": true,
+         "showSolutionsRequiresInput": true,
+         "type": "auto",
+         "confirmCheckDialog": false,
+         "confirmRetryDialog": false,
+         "autoCheck": false,
+         "passPercentage": 100,
+         "showScorePoints": true,
+         "enableCheckButton": true
+        },
+        "confirmCheck": {
+         "header": "Finish ?",
+         "body": "Willst du wirklich abgeben?",
+         "cancelLabel": "Abbrechen",
+         "confirmLabel": "Fertig"
+        },
+        "confirmRetry": {
+         "header": "Nochmal?",
+         "body": "Willst du wirklich von vorn beginnen?",
+         "cancelLabel": "Abbrechen",
+         "confirmLabel": "Bestätigen"
+        },
+        "overallFeedback": [
+         {
+          "from": 0,
+          "to": 100,
+          "feedback": "Du hast @score von @total Punkten."
+         }
+        ]
+       },
+       "subContentId": "a6d2c082-54cf-46c8-ac7a-5736e6b7ed24",
+       "metadata": {
+        "contentType": "Multiple Choice",
+        "license": "U",
+        "title": "Mit welchem Verfahren arbeitet der Messerkopffräser?"
+       }
+      },
+      "x": 10,
+      "y": 10,
+      "duration": {
+       "from": 203,
+       "to": 203
+      },
+      "pause": true,
+      "label": "",
+      "width": 40,
+      "height": 30,
+      "displayType": "poster",
+      "visuals": {
+       "backgroundColor": "rgb(255, 255, 255)",
+       "boxShadow": true
+      },
+      "goto": {
+       "url": {
+        "protocol": "http://"
+       },
+       "visualize": false,
+       "type": ""
+      },
+      "buttonOnMobile": false
+     }
+    ],
+    "bookmarks": [
+     {
+      "time": 0,
+      "label": "Unterbrochener Schnitt"
+     },
+     {
+      "time": 36,
+      "label": "Walzenfräser"
+     },
+     {
+      "time": 78,
+      "label": "Walzenstirnfräser"
+     },
+     {
+      "time": 125,
+      "label": "Messerkopffräser"
+     },
+     {
+      "time": 204,
+      "label": "Schaftfräser"
+     },
+     {
+      "time": 390,
+      "label": "Gegen- und Gleichlauf"
+     },
+     {
+      "time": 574,
+      "label": "Berechnung"
+     }
+    ],
+    "endscreens": []
+   }
+  },
+  "override": {
+   "showBookmarksmenuOnLoad": false,
+   "showRewind10": false,
+   "loop": false,
+   "deactivateSound": false,
+   "autoplay": false,
+   "preventSkippingMode": "none"
+  },
+  "l10n": {
+   "interaction": "Aufgabe",
+   "play": "Abspielen",
+   "pause": "Pause",
+   "mute": "Stumm",
+   "quality": "Videoqualität",
+   "unmute": "Ton an",
+   "fullscreen": "Vollbild",
+   "exitFullscreen": "Vollbild beenden",
+   "summary": "Zusammenfassung",
+   "bookmarks": "Lesezeichen",
+   "defaultAdaptivitySeekLabel": "Weiter",
+   "continueWithVideo": "Video fortsetzen",
+   "playbackRate": "Geschwindigkeit",
+   "rewind10": "10 Sekunden zurück",
+   "navDisabled": "Navigation ist gesperrt",
+   "sndDisabled": "Ton ist aus",
+   "requiresCompletionWarning": "Beantworte erst alle Fragen richtig.",
+   "back": "Zurück",
+   "captions": "Untertitel",
+   "close": "Schließen",
+   "hours": "Stunden",
+   "minutes": "Minuten",
+   "seconds": "Sekunden",
+   "currentTime": "Aktuelle Zeit:",
+   "totalTime": "Gesamtzeit:",
+   "singleInteractionAnnouncement": "Aufgabe erschienen:",
+   "multipleInteractionsAnnouncement": "Mehrere Aufgaben erschienen.",
+   "videoPausedAnnouncement": "Video pausiert",
+   "content": "Inhalt",
+   "endscreen": "Abgabe",
+   "answered": "@answered beantwortet",
+   "endcardTitle": "@answered Frage(n) beantwortet",
+   "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um abzugeben.",
+   "endcardInformationNoAnswers": "Du hast noch keine Frage beantwortet.",
+   "endcardInformationMustHaveAnswer": "Beantworte mindestens eine Frage, bevor du abgibst.",
+   "endcardSubmitButton": "Antworten abgeben",
+   "endcardSubmitMessage": "Deine Antworten sind abgegeben.",
+   "endcardTableRowAnswered": "Beantwortete Fragen",
+   "endcardTableRowScore": "Punkte",
+   "endcardAnsweredScore": "beantwortet",
+   "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question nach @minutes Minuten und @seconds Sekunden.",
+   "endCardTableRowSummaryWithoutScore": "Du hast die @question nach @minutes Minuten und @seconds Sekunden beantwortet.",
+   "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet.",
+   "more": "Weitere Einstellungen",
+   "videoProgressBar": "Videofortschritt"
+  }
+ }
+}

@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H5P-Vorschau</title>
+<style>
+:root{--akzent:#981d99;--akzent-hell:#f4e6f4;--rand:#ddd;--text:#222;--grau:#666;--warn:#a15c00;--warn-bg:#fff4e0;--fehl:#b3261e;--fehl-bg:#fde7e6;--bg:#f6f6f7;--karte:#fff}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 "Segoe UI",system-ui,sans-serif;color:var(--text);background:var(--bg);display:flex;height:100vh;overflow:hidden}
+aside{width:340px;min-width:260px;background:var(--karte);border-right:1px solid var(--rand);display:flex;flex-direction:column}
+aside header{padding:14px 14px 10px;border-bottom:1px solid var(--rand)}
+aside h1{font-size:18px;margin:0 0 8px;color:var(--akzent)}
+#suche{width:100%;padding:7px 9px;border:1px solid var(--rand);border-radius:6px;font:inherit}
+#zahl{font-size:12px;color:var(--grau);margin-top:6px}
+#liste{overflow:auto;flex:1;padding:6px 0 20px}
+details{border-bottom:1px solid #eee}
+summary{cursor:pointer;padding:8px 14px;font-weight:600;font-size:13px;color:#444;list-style:none;display:flex;gap:6px}
+summary::before{content:"\25B8";color:var(--grau);transition:transform .15s}
+details[open] summary::before{transform:rotate(90deg)}
+summary span.n{margin-left:auto;color:var(--grau);font-weight:400}
+.eintrag{display:block;padding:6px 14px 6px 30px;cursor:pointer;font-size:14px;border-left:3px solid transparent}
+.eintrag:hover{background:#faf5fa}
+.eintrag.aktiv{background:var(--akzent-hell);border-left-color:var(--akzent)}
+.eintrag small{display:block;color:var(--grau);font-size:12px}
+.eintrag .punkt{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:#3a9d5d}
+.eintrag .punkt.w{background:#e0a020}.eintrag .punkt.f{background:var(--fehl)}
+main{flex:1;display:flex;flex-direction:column;overflow:hidden}
+#kopf{padding:14px 22px 10px;background:var(--karte);border-bottom:1px solid var(--rand)}
+#kopf h2{margin:0 0 4px;font-size:20px}
+#meta{font-size:13px;color:var(--grau);word-break:break-all}
+.badge{display:inline-block;background:var(--akzent-hell);color:var(--akzent);border-radius:10px;padding:1px 9px;font-size:12px;font-weight:600;margin-right:8px}
+.hinweis{margin-top:8px;padding:6px 10px;border-radius:6px;font-size:13px}
+.hinweis.w{background:var(--warn-bg);color:var(--warn)}
+.hinweis.f{background:var(--fehl-bg);color:var(--fehl)}
+#werkzeuge{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+button{font:inherit;font-size:13px;padding:5px 11px;border:1px solid var(--rand);border-radius:6px;background:#fff;cursor:pointer}
+button:hover{border-color:var(--akzent)}
+button.an{background:var(--akzent);color:#fff;border-color:var(--akzent)}
+#buehne{flex:1;overflow:auto;padding:22px}
+#rahmen{margin:0 auto;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.12);transition:max-width .2s}
+#leer{color:var(--grau);text-align:center;margin-top:80px}
+#xapi{font:12px/1.4 Consolas,monospace;color:#444;background:#fff;border-top:1px solid var(--rand);max-height:120px;overflow:auto;padding:6px 22px;display:none}
+@media (max-width:800px){body{flex-direction:column;height:auto;overflow:auto}aside{width:auto;max-height:45vh}main{overflow:visible}}
+</style>
+</head>
+<body>
+<aside>
+ <header>
+  <h1>H5P-Vorschau</h1>
+  <input id="suche" type="search" placeholder="Suchen (Titel, Typ, Ordner) …" autocomplete="off">
+  <div id="zahl"></div>
+ </header>
+ <div id="liste"></div>
+</aside>
+<main>
+ <div id="kopf" hidden>
+  <h2 id="titel"></h2>
+  <div id="meta"></div>
+  <div id="hinweise"></div>
+  <div id="werkzeuge">
+   <button id="neu" title="Übung zurücksetzen">↻ Neu starten</button>
+   <button data-breite="" class="an">Volle Breite</button>
+   <button data-breite="1024">Laptop 1024</button>
+   <button data-breite="768">Tablet 768</button>
+   <button data-breite="375">Handy 375</button>
+   <button id="xapiknopf" title="Ereignisse der Übung (xAPI) mitlesen, z. B. erreichte Punkte">Punkte/Ereignisse</button>
+  </div>
+ </div>
+ <div id="buehne"><div id="leer">Links eine Übung auswählen.</div><div id="rahmen"></div></div>
+ <div id="xapi"></div>
+</main>
+<script>
+let LISTE = [], aktiv = null, breite = '';
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const kurz = t => t.replace(/^H5P\./, '');
+
+function zeichneListe() {
+  const q = $('#suche').value.trim().toLowerCase();
+  const gruppen = new Map();
+  let n = 0;
+  LISTE.forEach(e => {
+    if (q && !(e.titel + ' ' + e.typ + ' ' + e.gruppe).toLowerCase().includes(q)) return;
+    if (!gruppen.has(e.gruppe)) gruppen.set(e.gruppe, []);
+    gruppen.get(e.gruppe).push(e); n++;
+  });
+  const offen = new Set([...document.querySelectorAll('#liste details[open]')].map(d => d.dataset.g));
+  let html = '';
+  for (const [g, es] of gruppen) {
+    const auf = q || offen.has(g) || (aktiv && es.some(e => e.id === aktiv.id)) || gruppen.size === 1;
+    html += `<details data-g="${esc(g)}"${auf ? ' open' : ''}><summary>${esc(g)}<span class="n">${es.length}</span></summary>`;
+    es.forEach(e => {
+      const p = e.fehlt.length ? 'f' : (e.ersetzt.length ? 'w' : '');
+      html += `<a class="eintrag${aktiv && aktiv.id === e.id ? ' aktiv' : ''}" data-id="${e.id}">` +
+              `<span class="punkt ${p}"></span>${esc(e.titel)}<small>${esc(kurz(e.typ))} ${esc(e.version)}</small></a>`;
+    });
+    html += '</details>';
+  }
+  $('#liste').innerHTML = html || '<div style="padding:14px;color:#666">Nichts gefunden.</div>';
+  $('#zahl').textContent = `${n} von ${LISTE.length} Übungen · grün = abspielbar, gelb = andere Bibliotheksversion, rot = Bibliothek fehlt`;
+}
+
+function zeige(e) {
+  aktiv = e;
+  location.hash = e.id;
+  document.querySelectorAll('.eintrag').forEach(a => a.classList.toggle('aktiv', a.dataset.id === e.id));
+  $('#kopf').hidden = false; $('#leer').hidden = true;
+  $('#titel').textContent = e.titel;
+  $('#meta').innerHTML = `<span class="badge">${esc(kurz(e.typ))} ${esc(e.version)}</span>${esc(e.quelle)}`;
+  let h = '';
+  if (e.ersetzt.length) h += `<div class="hinweis w">Abweichung von der Lernplattform möglich, Bibliotheken in der Vorschau: ${esc(e.ersetzt.join(' · '))}</div>`;
+  if (e.fehlt.length) h += `<div class="hinweis f">Nicht abspielbar, Bibliothek fehlt im Pool: ${esc(e.fehlt.join(', '))}. Ein .h5p mit dieser Bibliothek (z. B. Export von h5p.org) einmal mit in die Vorschau ziehen, dann wird sie übernommen.</div>`;
+  $('#hinweise').innerHTML = h;
+  $('#xapi').innerHTML = '';
+  starte();
+}
+
+// Jede Uebung in einer eigenen Spielerseite (iframe) -> bei jedem Wechsel ein sauberer Neustart
+function starte() {
+  const e = aktiv; if (!e) return;
+  const r = $('#rahmen');
+  r.innerHTML = '';
+  r.style.maxWidth = breite ? breite + 'px' : 'none';
+  if (e.fehlt.length) return;
+  const f = document.createElement('iframe');
+  f.id = 'spieler'; f.title = e.titel;
+  f.setAttribute('allowfullscreen', '');
+  f.style.cssText = 'display:block;width:100%;height:300px;border:0';
+  f.src = 'spieler.html?id=' + encodeURIComponent(e.id) + '&t=' + Date.now();
+  r.appendChild(f);
+}
+
+window.addEventListener('message', ev => {
+  const m = ev.data; if (!m || !m.h5pVorschau || !aktiv || m.id !== aktiv.id) return;
+  if (m.h5pVorschau === 'hoehe') { const f = $('#spieler'); if (f) f.style.height = Math.max(120, m.hoehe) + 'px'; }
+  if (m.h5pVorschau === 'fehler') $('#hinweise').insertAdjacentHTML('beforeend', `<div class="hinweis f">Fehler beim Abspielen: ${esc(m.text)}</div>`);
+  if (m.h5pVorschau === 'xapi') {
+    const t = new Date().toLocaleTimeString('de-DE');
+    $('#xapi').insertAdjacentHTML('afterbegin', `<div>${t}  ${esc(m.verb)}${m.punkte ? ' – ' + esc(m.punkte) + ' Punkte' : ''}</div>`);
+  }
+});
+
+$('#liste').addEventListener('click', ev => {
+  const a = ev.target.closest('.eintrag'); if (!a) return;
+  zeige(LISTE.find(e => e.id === a.dataset.id));
+});
+$('#suche').addEventListener('input', zeichneListe);
+$('#neu').addEventListener('click', starte);
+document.querySelectorAll('[data-breite]').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('[data-breite]').forEach(x => x.classList.toggle('an', x === b));
+  breite = b.dataset.breite; starte();
+}));
+$('#xapiknopf').addEventListener('click', () => {
+  const x = $('#xapi'), an = x.style.display !== 'block';
+  x.style.display = an ? 'block' : 'none'; $('#xapiknopf').classList.toggle('an', an);
+});
+
+fetch('liste.json', {cache: 'no-store'}).then(r => r.json()).then(l => {
+  LISTE = l; zeichneListe();
+  const e = LISTE.find(x => x.id === location.hash.slice(1));
+  if (e) zeige(e);
+}).catch(() => { $('#leer').textContent = 'liste.json fehlt – bitte über H5P-Vorschau.cmd starten.'; });
+</script>
+</body>
+</html>

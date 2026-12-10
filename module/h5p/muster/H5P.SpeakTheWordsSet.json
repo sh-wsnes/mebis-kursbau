@@ -1,0 +1,153 @@
+{
+ "name": "Speak the Words Set",
+ "bibliothek": "H5P.SpeakTheWordsSet 1.3",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/schaftfraeser.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "introduction": {
+   "showIntroPage": true,
+   "introductionImage": {
+    "path": "images/schaftfraeser.jpg",
+    "mime": "image/jpeg",
+    "width": 900,
+    "height": 600,
+    "copyright": {
+     "license": "U"
+    }
+   },
+   "introductionTitle": "Mündlicher Kurztest Fräsen",
+   "introductionText": "<div>Drücke bei jeder Frage auf „Zum Sprechen drücken“ und sag die Antwort laut.</div>\n"
+  },
+  "questions": [
+   {
+    "params": {
+     "incorrectAnswerText": "Leider falsch",
+     "correctAnswerText": "Richtig",
+     "inputLanguage": "de-DE",
+     "l10n": {
+      "retryLabel": "Nochmal",
+      "showSolutionLabel": "Lösung anzeigen",
+      "speakLabel": "Zum Sprechen drücken",
+      "listeningLabel": "Ich höre zu …",
+      "correctAnswersText": "Richtige Antwort(en):",
+      "userAnswersText": "Deine Antwort wurde verstanden als:",
+      "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+      "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+      "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome."
+     },
+     "question": "In welcher Achse fährt der Frästisch?",
+     "acceptedAnswers": [
+      "X",
+      "X-Achse",
+      "X Achse",
+      "in der X-Achse",
+      "in der X Achse",
+      "ix"
+     ]
+    },
+    "library": "H5P.SpeakTheWords 1.5",
+    "subContentId": "5a9f5195-dff5-47f5-9413-34cfb1e5830c",
+    "metadata": {
+     "contentType": "Speak the Words",
+     "license": "U",
+     "title": "In welcher Achse fährt der Frästisch?"
+    }
+   },
+   {
+    "params": {
+     "incorrectAnswerText": "Leider falsch",
+     "correctAnswerText": "Richtig",
+     "inputLanguage": "de-DE",
+     "l10n": {
+      "retryLabel": "Nochmal",
+      "showSolutionLabel": "Lösung anzeigen",
+      "speakLabel": "Zum Sprechen drücken",
+      "listeningLabel": "Ich höre zu …",
+      "correctAnswersText": "Richtige Antwort(en):",
+      "userAnswersText": "Deine Antwort wurde verstanden als:",
+      "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+      "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+      "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome."
+     },
+     "question": "Was schaltest du beim Unterbrechen zuerst aus?",
+     "acceptedAnswers": [
+      "Vorschub",
+      "den Vorschub",
+      "zuerst den Vorschub"
+     ]
+    },
+    "library": "H5P.SpeakTheWords 1.5",
+    "subContentId": "d9e581c1-a04a-4b59-b821-77ff72577c0e",
+    "metadata": {
+     "contentType": "Speak the Words",
+     "license": "U",
+     "title": "Was schaltest du beim Unterbrechen zuerst aus?"
+    }
+   },
+   {
+    "params": {
+     "incorrectAnswerText": "Leider falsch",
+     "correctAnswerText": "Richtig",
+     "inputLanguage": "de-DE",
+     "l10n": {
+      "retryLabel": "Nochmal",
+      "showSolutionLabel": "Lösung anzeigen",
+      "speakLabel": "Zum Sprechen drücken",
+      "listeningLabel": "Ich höre zu …",
+      "correctAnswersText": "Richtige Antwort(en):",
+      "userAnswersText": "Deine Antwort wurde verstanden als:",
+      "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+      "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+      "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome."
+     },
+     "question": "Mit welchem Werkzeug fräst du eine Tasche?",
+     "acceptedAnswers": [
+      "Schaftfräser",
+      "mit dem Schaftfräser",
+      "mit einem Schaftfräser",
+      "einem Schaftfräser"
+     ]
+    },
+    "library": "H5P.SpeakTheWords 1.5",
+    "subContentId": "321b4663-6fb1-414e-a104-a73bbfba0005",
+    "metadata": {
+     "contentType": "Speak the Words",
+     "license": "U",
+     "title": "Mit welchem Werkzeug fräst du eine Tasche?"
+    }
+   }
+  ],
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 50,
+    "feedback": "Übe die Begriffe nochmal."
+   },
+   {
+    "from": 51,
+    "to": 99,
+    "feedback": "Gut!"
+   },
+   {
+    "from": 100,
+    "to": 100,
+    "feedback": "Super, alles richtig!"
+   }
+  ],
+  "l10n": {
+   "introductionButtonLabel": "Los geht’s!",
+   "solutionScreenResultsLabel": "Dein Ergebnis:",
+   "showSolutionsButtonLabel": "Lösung anzeigen",
+   "retryButtonLabel": "Nochmal",
+   "nextQuestionAriaLabel": "Nächste Frage",
+   "previousQuestionAriaLabel": "Vorherige Frage",
+   "navigationBarTitle": "Folie :num",
+   "answeredSlideAriaLabel": "Beantwortet",
+   "activeSlideAriaLabel": "Aktuell"
+  }
+ }
+}

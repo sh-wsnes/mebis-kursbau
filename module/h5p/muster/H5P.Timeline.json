@@ -1,0 +1,87 @@
+{
+ "name": "Timeline",
+ "bibliothek": "H5P.Timeline 1.1",
+ "dateien": [],
+ "inhalt": {
+  "timeline": {
+   "headline": "Geschichte der Werkzeugmaschinen",
+   "text": "<div>Von der Dampfmaschinen-Zeit bis zur CNC-Steuerung.</div>",
+   "defaultZoomLevel": "0",
+   "language": "de",
+   "height": 600,
+   "date": [
+    {
+     "startDate": "1775,1,1",
+     "endDate": "1775,12,31",
+     "headline": "Zylinderbohrmaschine",
+     "text": "<p>John Wilkinson baut in England eine Bohrmaschine, mit der sich große Zylinder genau ausbohren lassen. Sie ist wichtig für James Watts Dampfmaschine.</p>",
+     "asset": {
+      "media": "",
+      "credit": "",
+      "caption": ""
+     }
+    },
+    {
+     "startDate": "1800,1,1",
+     "endDate": "1800,12,31",
+     "headline": "Leitspindeldrehmaschine",
+     "text": "<p>Henry Maudslay baut um 1800 eine Drehmaschine mit Leitspindel und Support. Damit lassen sich Gewinde genau und wiederholbar schneiden.</p>",
+     "asset": {
+      "media": "",
+      "credit": "",
+      "caption": ""
+     }
+    },
+    {
+     "startDate": "1818,1,1",
+     "endDate": "1818,12,31",
+     "headline": "Eine der ersten Fräsmaschinen",
+     "text": "<p>In den USA entsteht um 1818 eine der ersten Fräsmaschinen. Sie wird Eli Whitney zugeschrieben.</p>",
+     "asset": {
+      "media": "",
+      "credit": "",
+      "caption": ""
+     }
+    },
+    {
+     "startDate": "1862,1,1",
+     "endDate": "1862,12,31",
+     "headline": "Universalfräsmaschine",
+     "text": "<p>Joseph R. Brown stellt 1862 eine Universalfräsmaschine vor. Mit ihr lassen sich auch Wendelnuten, z. B. für Spiralbohrer, fräsen.</p>",
+     "asset": {
+      "media": "",
+      "credit": "",
+      "caption": ""
+     }
+    },
+    {
+     "startDate": "1952,1,1",
+     "endDate": "1952,12,31",
+     "headline": "Erste NC-Fräsmaschine",
+     "text": "<p>Am Massachusetts Institute of Technology (MIT) läuft 1952 eine der ersten numerisch gesteuerten Fräsmaschinen.</p>",
+     "asset": {
+      "media": "",
+      "credit": "",
+      "caption": ""
+     }
+    },
+    {
+     "startDate": "1975,1,1",
+     "endDate": "1979,12,31",
+     "headline": "CNC-Steuerungen",
+     "text": "<p>In den 1970er-Jahren kommen CNC-Steuerungen mit Mikroprozessor auf. Programme werden direkt an der Maschine eingegeben und gespeichert.</p>",
+     "asset": {
+      "media": "",
+      "credit": "",
+      "caption": ""
+     }
+    }
+   ],
+   "asset": {
+    "media": "",
+    "credit": "",
+    "caption": ""
+   }
+  }
+ }
+}

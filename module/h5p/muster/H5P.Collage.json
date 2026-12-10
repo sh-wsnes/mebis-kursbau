@@ -1,0 +1,81 @@
+{
+ "name": "Collage",
+ "bibliothek": "H5P.Collage 0.3",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/collage_fraese.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/schaftfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/grundplatte.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "collage": {
+   "template": "1-2",
+   "options": {
+    "heightRatio": 0.6,
+    "spacing": 0.3,
+    "frame": false
+   },
+   "clips": [
+    {
+     "image": {
+      "path": "images/collage_fraese.jpg",
+      "mime": "image/jpeg",
+      "width": 958,
+      "height": 575,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "scale": 1,
+     "offset": {
+      "left": 0,
+      "top": 0
+     },
+     "alt": "Universal-Werkzeugfräsmaschine"
+    },
+    {
+     "image": {
+      "path": "images/schaftfraeser.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "scale": 1,
+     "offset": {
+      "left": 0,
+      "top": 0
+     },
+     "alt": "Schaftfräser"
+    },
+    {
+     "image": {
+      "path": "images/grundplatte.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "scale": 1,
+     "offset": {
+      "left": 0,
+      "top": 0
+     },
+     "alt": "Fertige Grundplatte mit Tasche"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,237 @@
+{
+ "name": "Virtual Tour 360°",
+ "bibliothek": "H5P.ThreeImage 0.5",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/tour_fraese.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/tour_drehmaschine.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "threeImage": {
+   "scenes": [
+    {
+     "sceneId": 0,
+     "sceneType": "360",
+     "showBackButton": false,
+     "scenesrc": {
+      "path": "images/tour_fraese.jpg",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 1024,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "scenename": "Fräsmaschine",
+     "scenedescription": "",
+     "cameraStartPosition": "5.9735,-0.1512",
+     "interactions": [
+      {
+       "interactionpos": "6.1190,0.0910",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Spindelstock</strong></p><p>Er fährt in der Y-Achse nach vorn und hinten und trägt den Vertikal-Fräskopf.</p>"
+        },
+        "subContentId": "f9f1ba0d-8616-437f-9777-01b717e74ede",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Spindelstock"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "5.6773,0.0248",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Kommandostation</strong></p><p>Hier bedienst du die Maschine über die CNC-Steuerung.</p>"
+        },
+        "subContentId": "4aeeb164-69f5-4b46-bce0-24e97c7f5618",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Kommandostation"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "5.9775,-0.2142",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Maschinenschraubstock</strong></p><p>Darin ist die Grundplatte gespannt.</p>"
+        },
+        "subContentId": "97fff645-503c-4e11-a960-892545a8facb",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Maschinenschraubstock"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "6.2599,-0.1942",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Schaltschrank</strong></p><p>Mit dem Hauptschalter schaltest du die Maschine stromlos.</p>"
+        },
+        "subContentId": "91e3deaf-4329-4858-b386-9f06ffef25f2",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Schaltschrank"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "0.7719,-0.0668",
+       "action": {
+        "library": "H5P.GoToScene 0.1",
+        "params": {
+         "nextSceneId": 1
+        },
+        "subContentId": "4240cd92-7330-4147-84d4-09ee057b940a",
+        "metadata": {
+         "contentType": "Go To Scene",
+         "license": "U",
+         "title": "Zur Drehmaschine"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      }
+     ]
+    },
+    {
+     "sceneId": 1,
+     "sceneType": "360",
+     "showBackButton": true,
+     "scenesrc": {
+      "path": "images/tour_drehmaschine.jpg",
+      "mime": "image/jpeg",
+      "width": 2048,
+      "height": 1024,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "scenename": "Drehmaschine",
+     "scenedescription": "",
+     "cameraStartPosition": "0.0440,-0.2163",
+     "interactions": [
+      {
+       "interactionpos": "6.1112,-0.1736",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Spannfutter</strong></p><p>Es spannt das Werkstück und nimmt es bei der Drehung mit.</p>"
+        },
+        "subContentId": "26f12927-6f96-4f25-b2d4-618efecd865e",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Spannfutter"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "0.3783,-0.1808",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Reitstock</strong></p><p>Er stützt lange Werkstücke mit der Zentrierspitze ab.</p>"
+        },
+        "subContentId": "4b6521dd-f039-4945-8e8c-5b3a22bf0cb0",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Reitstock"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "0.0882,-0.3428",
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<p><strong>Schlosskasten</strong></p><p>Mit dem großen Handrad fährst du den Bettschlitten von Hand.</p>"
+        },
+        "subContentId": "b96089d5-96ad-4914-bd55-7489ef643644",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Schlosskasten"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      },
+      {
+       "interactionpos": "5.0050,-0.0576",
+       "action": {
+        "library": "H5P.GoToScene 0.1",
+        "params": {
+         "nextSceneId": 0
+        },
+        "subContentId": "22d2ae67-855c-4679-b1de-b5c7e9a8b92b",
+        "metadata": {
+         "contentType": "Go To Scene",
+         "license": "U",
+         "title": "Zur Fräsmaschine"
+        }
+       },
+       "label": {
+        "showLabel": "inherit",
+        "labelPosition": "inherit"
+       }
+      }
+     ]
+    }
+   ],
+   "startSceneId": 0
+  },
+  "behaviour": {
+   "sceneRenderingQuality": "high",
+   "label": {
+    "showLabel": true,
+    "labelPosition": "right"
+   }
+  }
+ }
+}

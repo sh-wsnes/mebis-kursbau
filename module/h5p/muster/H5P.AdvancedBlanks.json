@@ -1,0 +1,130 @@
+{
+ "name": "Complex Fill the Blanks",
+ "bibliothek": "H5P.AdvancedBlanks 1.2",
+ "dateien": [],
+ "inhalt": {
+  "content": {
+   "task": "<p>Fülle die Lücken aus. Bei typischen Fehlern bekommst du einen Hinweis.</p>\n",
+   "blanksText": "<p>Die Schnittgeschwindigkeit v<sub>c</sub> gibst du in ___________ an.</p>\n<p>Der Vorschub pro Zahn hat das Formelzeichen ___________.</p>\n<p>Beim Unterbrechen mit automatischem Vorschub schaltest du zuerst den ___________ aus.</p>\n<p>Für Aluminium wählst du einen Fräser vom Typ ___________.</p>\n",
+   "blanksList": [
+    {
+     "correctAnswerText": "m/min",
+     "incorrectAnswersList": [
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "mm/min",
+       "incorrectAnswerFeedback": "<div>mm/min ist die Einheit der Vorschubgeschwindigkeit v<sub>f</sub>.</div>\n"
+      },
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "1/min",
+       "incorrectAnswerFeedback": "<div>1/min ist die Einheit der Drehzahl n.</div>\n"
+      }
+     ]
+    },
+    {
+     "correctAnswerText": "fz/f z",
+     "incorrectAnswersList": [
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "f",
+       "incorrectAnswerFeedback": "<div>f ist der Vorschub pro Umdrehung. Es gilt f = f<sub>z</sub> · z.</div>\n"
+      },
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "vf",
+       "incorrectAnswerFeedback": "<div>v<sub>f</sub> ist die Vorschubgeschwindigkeit in mm/min.</div>\n"
+      }
+     ]
+    },
+    {
+     "correctAnswerText": "Vorschub",
+     "incorrectAnswersList": [
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "Spindel/Frässpindel/Arbeitsspindel",
+       "incorrectAnswerFeedback": "<div>Nie umgekehrt! Steht der Fräser, schiebt der Vorschub das Werkstück weiter gegen das Werkzeug.</div>\n"
+      }
+     ]
+    },
+    {
+     "correctAnswerText": "W",
+     "incorrectAnswersList": [
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "H",
+       "incorrectAnswerFeedback": "<div>Typ H hat einen großen Keilwinkel. Er ist für harte und zähharte Werkstoffe, z. B. legierte Stähle.</div>\n"
+      },
+      {
+       "showHighlight": false,
+       "highlight": "-1",
+       "incorrectAnswerText": "N",
+       "incorrectAnswerFeedback": "<div>Typ N ist für normalfeste Werkstoffe wie Baustahl und Gusseisen.</div>\n"
+      }
+     ]
+    }
+   ]
+  },
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 50,
+    "feedback": "Lies die Hinweise und versuch es nochmal."
+   },
+   {
+    "from": 51,
+    "to": 99,
+    "feedback": "Fast geschafft!"
+   },
+   {
+    "from": 100,
+    "to": 100,
+    "feedback": "Alles richtig!"
+   }
+  ],
+  "behaviour": {
+   "mode": "typing",
+   "selectAlternatives": "alternatives",
+   "selectAlternativeRestriction": 5,
+   "spellingErrorBehaviour": "warn",
+   "caseSensitive": false,
+   "autoCheck": true,
+   "enableSolutionsButton": true,
+   "showSolutionsRequiresInput": true,
+   "enableRetry": true,
+   "enableCheckButton": true,
+   "confirmCheckDialog": false,
+   "confirmRetryDialog": false
+  },
+  "showSolutions": "Lösung anzeigen",
+  "tryAgain": "Nochmal",
+  "checkAnswer": "Prüfen",
+  "notFilledOut": "Fülle alle Lücken aus, um die Lösung zu sehen.",
+  "tipLabel": "Tipp",
+  "spellingMistakeWarning": "Prüfe die Schreibweise: @mistake",
+  "confirmCheck": {
+   "header": "Fertig?",
+   "body": "Willst du wirklich abgeben?",
+   "cancelLabel": "Abbrechen",
+   "confirmLabel": "Fertig"
+  },
+  "confirmRetry": {
+   "header": "Nochmal?",
+   "body": "Willst du wirklich von vorn beginnen?",
+   "cancelLabel": "Abbrechen",
+   "confirmLabel": "Bestätigen"
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten",
+  "snippets": [],
+  "media": {
+   "disableImageZooming": false
+  },
+  "submitAnswer": "Abgeben"
+ }
+}

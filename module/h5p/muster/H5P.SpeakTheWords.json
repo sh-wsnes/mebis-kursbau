@@ -1,0 +1,34 @@
+{
+ "name": "Speak the Words",
+ "bibliothek": "H5P.SpeakTheWords 1.5",
+ "dateien": [],
+ "inhalt": {
+  "question": "Wie heißt die Baugruppe, die bei der Fräsmaschine den Fräser aufnimmt und dreht? Sprich die Antwort.",
+  "inputLanguage": "de-DE",
+  "l10n": {
+   "retryLabel": "Nochmal",
+   "showSolutionLabel": "Lösung anzeigen",
+   "speakLabel": "Zum Sprechen drücken",
+   "listeningLabel": "Ich höre zu …",
+   "correctAnswersText": "Richtige Antwort(en):",
+   "userAnswersText": "Deine Antwort wurde verstanden als:",
+   "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+   "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+   "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome.",
+   "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+   "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+  },
+  "acceptedAnswers": [
+   "Arbeitsspindel",
+   "die Arbeitsspindel",
+   "Frässpindel",
+   "die Frässpindel",
+   "Spindel"
+  ],
+  "incorrectAnswerText": "Leider falsch",
+  "correctAnswerText": "Richtig",
+  "media": {
+   "disableImageZooming": false
+  }
+ }
+}

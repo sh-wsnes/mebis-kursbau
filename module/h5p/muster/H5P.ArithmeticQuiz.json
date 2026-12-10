@@ -1,0 +1,33 @@
+{
+ "name": "Arithmetic Quiz",
+ "bibliothek": "H5P.ArithmeticQuiz 1.1",
+ "dateien": [],
+ "inhalt": {
+  "arithmeticType": "multiplication",
+  "maxQuestions": 10,
+  "UI": {
+   "score": "Punkte:",
+   "time": "Zeit: @time",
+   "resultPageHeader": "Geschafft!",
+   "go": "Los!",
+   "startButton": "Start",
+   "retryButton": "Nochmal",
+   "correctText": "Richtig",
+   "incorrectText": "Falsch. Richtig wäre :num",
+   "durationLabel": "Dauer in Stunden, Minuten und Sekunden.",
+   "humanizedQuestion": "Was ergibt :arithmetic?",
+   "plusOperator": "plus",
+   "subtractionOperator": "minus",
+   "multiplicationOperator": "mal",
+   "divisionOperator": "geteilt durch",
+   "slideOfTotal": "Folie :num von :total",
+   "humanizedEquation": "Was ist :item in der Gleichung :equation?",
+   "humanizedVariable": "Was ist :item?",
+   "equalitySign": "ist gleich"
+  },
+  "intro": "Kopfrechnen hilft dir beim Überschlagen von Drehzahl und Vorschub. Rechne die Malaufgaben so schnell du kannst!",
+  "quizType": "arithmetic",
+  "equationType": "intermediate",
+  "useFractions": false
+ }
+}

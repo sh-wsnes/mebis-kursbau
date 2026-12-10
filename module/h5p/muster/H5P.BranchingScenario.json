@@ -1,0 +1,253 @@
+{
+ "name": "Branching Scenario",
+ "bibliothek": "H5P.BranchingScenario 1.8",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "branchingScenario": {
+   "content": [
+    {
+     "type": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<p>Du fräst die Grundplatte mit <strong>automatischem Vorschub</strong>. Plötzlich rattert die Maschine laut. Du willst den Fräsvorgang sofort unterbrechen.</p>"
+      },
+      "subContentId": "7b78e5ad-e802-4625-9261-ec7918f1fdaf",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Die Lage"
+      }
+     },
+     "showContentTitle": true,
+     "feedback": {
+      "subtitle": ""
+     },
+     "nextContentId": 1,
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    },
+    {
+     "type": {
+      "library": "H5P.BranchingQuestion 1.0",
+      "params": {
+       "branchingQuestion": {
+        "question": "<p><strong>Was schaltest du zuerst aus?</strong></p>\n",
+        "alternatives": [
+         {
+          "text": "Den Vorschub",
+          "nextContentId": 2,
+          "feedback": {
+           "subtitle": ""
+          }
+         },
+         {
+          "text": "Die Frässpindel",
+          "nextContentId": 3,
+          "feedback": {
+           "subtitle": ""
+          }
+         },
+         {
+          "text": "Ich löse schnell den Schraubstock",
+          "nextContentId": 4,
+          "feedback": {
+           "subtitle": ""
+          }
+         }
+        ]
+       }
+      },
+      "subContentId": "db734673-3420-46e6-9daf-ac5880ff8a24",
+      "metadata": {
+       "contentType": "Branching Question",
+       "license": "U",
+       "title": "Entscheidung 1"
+      }
+     },
+     "showContentTitle": false,
+     "feedback": {
+      "subtitle": ""
+     },
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    },
+    {
+     "type": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<p><strong>Richtig.</strong> Der Tisch bleibt stehen. Der Fräser dreht sich noch frei und schneidet nicht weiter.</p>"
+      },
+      "subContentId": "9fd00f94-955b-4bec-acc7-c7e079889e63",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Gut gemacht"
+      }
+     },
+     "showContentTitle": true,
+     "feedback": {
+      "subtitle": ""
+     },
+     "nextContentId": 5,
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    },
+    {
+     "type": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<p><strong>Gefährlich!</strong> Der Fräser steht still, aber der Vorschub schiebt das Werkstück weiter gegen das Werkzeug. Der Fräser kann brechen.</p><p>Merke: zuerst den Vorschub, dann die Frässpindel – nie umgekehrt!</p>"
+      },
+      "subContentId": "1b1a9151-d778-4722-ab3c-b3b3d184f925",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Achtung"
+      }
+     },
+     "showContentTitle": true,
+     "feedback": {
+      "subtitle": ""
+     },
+     "nextContentId": 1,
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    },
+    {
+     "type": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<p><strong>Niemals!</strong> Spannmittel löst du nur bei stehender Maschine. Das Werkstück könnte herausgeschleudert werden.</p>"
+      },
+      "subContentId": "9b9f3e2e-ac29-4564-9e43-d8744b6ee4a9",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Achtung"
+      }
+     },
+     "showContentTitle": true,
+     "feedback": {
+      "subtitle": ""
+     },
+     "nextContentId": 1,
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    },
+    {
+     "type": {
+      "library": "H5P.BranchingQuestion 1.0",
+      "params": {
+       "branchingQuestion": {
+        "question": "<p><strong>Der Vorschub ist aus. Was machst du jetzt?</strong></p>\n",
+        "alternatives": [
+         {
+          "text": "Die Frässpindel abschalten",
+          "nextContentId": -1,
+          "feedback": {
+           "subtitle": "",
+           "title": "Gut gemacht!",
+           "endScreenScore": 10
+          }
+         },
+         {
+          "text": "Die Späne mit der Hand wegwischen",
+          "nextContentId": 6,
+          "feedback": {
+           "subtitle": ""
+          }
+         }
+        ]
+       }
+      },
+      "subContentId": "171b0e14-efd8-4c1e-afee-144a58394071",
+      "metadata": {
+       "contentType": "Branching Question",
+       "license": "U",
+       "title": "Entscheidung 2"
+      }
+     },
+     "showContentTitle": false,
+     "feedback": {
+      "subtitle": ""
+     },
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    },
+    {
+     "type": {
+      "library": "H5P.AdvancedText 1.1",
+      "params": {
+       "text": "<p><strong>Nie mit der Hand!</strong> Späne sind scharf und heiß. Nimm einen Pinsel oder Spänehaken, wenn die Maschine steht.</p>"
+      },
+      "subContentId": "971c0f63-efdf-4b44-a366-9c306f4161a8",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Achtung"
+      }
+     },
+     "showContentTitle": true,
+     "feedback": {
+      "subtitle": ""
+     },
+     "nextContentId": 5,
+     "contentBehaviour": "useBehavioural",
+     "forceContentFinished": "useBehavioural",
+     "proceedButtonText": "Weiter"
+    }
+   ],
+   "endScreens": [
+    {
+     "endScreenTitle": "Geschafft",
+     "endScreenSubtitle": "Erst Vorschub aus, dann Frässpindel aus.",
+     "contentId": -1,
+     "endScreenScore": 10
+    }
+   ],
+   "startScreen": {
+    "startScreenTitle": "Störung an der Fräsmaschine",
+    "startScreenSubtitle": "Was tust du?",
+    "startScreenImage": {
+     "path": "images/fraesmaschine_3d.jpg",
+     "mime": "image/jpeg",
+     "width": 1000,
+     "height": 585,
+     "copyright": {
+      "license": "U"
+     }
+    }
+   },
+   "l10n": {
+    "startScreenButtonText": "Spiel starten",
+    "endScreenButtonText": "Nochmal spielen",
+    "scoreText": "Deine Punkte:",
+    "backButtonText": "Zurück",
+    "disableProceedButtonText": "Erst diesen Teil abschließen",
+    "replayButtonText": "Video nochmal abspielen",
+    "fullscreenAria": "Vollbild"
+   },
+   "behaviour": {
+    "enableBackwardsNavigation": true,
+    "forceContentFinished": false,
+    "randomizeBranchingQuestions": false
+   },
+   "scoringOptionGroup": {
+    "scoringOption": "static-end-score",
+    "includeInteractionsScores": false
+   },
+   "title": "Störung an der Fräsmaschine"
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "name": "Guess the Answer",
+ "bibliothek": "H5P.GuessTheAnswer 1.5",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/spannfutter.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "solutionLabel": "Hier klicken für die Lösung",
+  "taskDescription": "<p>Wie heißt dieses Bauteil der Drehmaschine, und welche Aufgabe hat es?</p>\n",
+  "solutionText": "Spannfutter (Dreibackenfutter): Es spannt runde Werkstücke mittig und nimmt sie bei der Drehung mit.",
+  "media": {
+   "library": "H5P.Image 1.1",
+   "params": {
+    "contentName": "Bild",
+    "file": {
+     "path": "images/spannfutter.jpg",
+     "mime": "image/jpeg",
+     "width": 1000,
+     "height": 583,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "alt": "Ausschnitt einer Drehmaschine",
+    "decorative": false,
+    "expandImage": "Bild vergrößern",
+    "minimizeImage": "Bild verkleinern"
+   },
+   "subContentId": "3ab9cda5-a76c-42e7-9c8e-ebc242854e25",
+   "metadata": {
+    "contentType": "Image",
+    "license": "U",
+    "title": "Ausschnitt einer Drehmaschine"
+   }
+  }
+ }
+}

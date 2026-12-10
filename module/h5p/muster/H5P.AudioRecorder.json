@@ -1,0 +1,29 @@
+{
+ "name": "Audio Recorder",
+ "bibliothek": "H5P.AudioRecorder 1.0",
+ "dateien": [],
+ "inhalt": {
+  "l10n": {
+   "recordAnswer": "Aufnehmen",
+   "pause": "Pause",
+   "continue": "Weiter",
+   "download": "Herunterladen",
+   "done": "Fertig",
+   "retry": "Nochmal",
+   "microphoneNotSupported": "Mikrofon wird nicht unterstützt. Nutze einen Browser, der Mikrofonaufnahmen erlaubt.",
+   "microphoneInaccessible": "Kein Zugriff auf das Mikrofon. Erlaube dem Browser das Mikrofon.",
+   "insecureNotAllowed": "Der Browser erlaubt das Mikrofon nur auf HTTPS-Seiten. Bitte wende dich an deine Lehrkraft.",
+   "statusReadyToRecord": "Drücke unten auf „Aufnehmen“, um deine Antwort aufzunehmen.",
+   "statusRecording": "Aufnahme läuft …",
+   "statusPaused": "Aufnahme pausiert. Drücke „Weiter“, um weiter aufzunehmen.",
+   "statusFinishedRecording": "Deine Antwort ist aufgenommen. Hör sie dir unten an.",
+   "downloadRecording": "Lade die Aufnahme herunter oder nimm sie neu auf.",
+   "retryDialogHeaderText": "Neu aufnehmen?",
+   "retryDialogBodyText": "Mit „Nochmal“ geht deine Aufnahme verloren.",
+   "retryDialogConfirmText": "Nochmal",
+   "retryDialogCancelText": "Abbrechen",
+   "statusCantCreateTheAudioFile": "Die Tondatei konnte nicht erstellt werden."
+  },
+  "title": "Erkläre in eigenen Worten: Warum schaltest du beim Unterbrechen zuerst den Vorschub aus und erst dann die Frässpindel?"
+ }
+}

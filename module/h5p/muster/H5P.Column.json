@@ -1,0 +1,221 @@
+{
+ "name": "Column / Page",
+ "bibliothek": "H5P.Column 1.18",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/schraubstock.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "content": [
+   {
+    "content": {
+     "library": "H5P.AdvancedText 1.1",
+     "params": {
+      "text": "<h2>Spannen im Maschinenschraubstock</h2><p>Kleinere Werkstücke wie die Grundplatte spannst du im Maschinenschraubstock. Er ist mit T-Nutenschrauben auf dem Frästisch befestigt.</p>"
+     },
+     "subContentId": "08e3a4f1-9f1b-4ddd-94dd-8929d29b246f",
+     "metadata": {
+      "contentType": "Text",
+      "license": "U",
+      "title": "Einleitung"
+     }
+    },
+    "useSeparator": "auto"
+   },
+   {
+    "content": {
+     "library": "H5P.Image 1.1",
+     "params": {
+      "contentName": "Bild",
+      "file": {
+       "path": "images/schraubstock.jpg",
+       "mime": "image/jpeg",
+       "width": 900,
+       "height": 510,
+       "copyright": {
+        "license": "U"
+       }
+      },
+      "alt": "Maschinenschraubstock mit eingespannter Grundplatte",
+      "decorative": false,
+      "expandImage": "Bild vergrößern",
+      "minimizeImage": "Bild verkleinern"
+     },
+     "subContentId": "d111cf21-8eaa-41a9-a8f0-44c83946d665",
+     "metadata": {
+      "contentType": "Image",
+      "license": "U",
+      "title": "Maschinenschraubstock mit eingespannter Grundplatte"
+     }
+    },
+    "useSeparator": "auto"
+   },
+   {
+    "content": {
+     "library": "H5P.AdvancedText 1.1",
+     "params": {
+      "text": "<p>Achte beim Spannen unbedingt auf <strong>Sauberkeit</strong>. <strong>Entgrate</strong> das Werkstück vor dem Spannen. Wähle das Spannmittel nach Größe und Form des Werkstücks.</p>"
+     },
+     "subContentId": "fdf9047e-f368-4294-bcef-9512e2983de7",
+     "metadata": {
+      "contentType": "Text",
+      "license": "U",
+      "title": "Regeln"
+     }
+    },
+    "useSeparator": "auto"
+   },
+   {
+    "content": {
+     "library": "H5P.TrueFalse 1.8",
+     "params": {
+      "correct": "true",
+      "l10n": {
+       "trueText": "Wahr",
+       "falseText": "Falsch",
+       "score": "Du hast @score von @total Punkten",
+       "checkAnswer": "Prüfen",
+       "showSolutionButton": "Lösung anzeigen",
+       "tryAgain": "Nochmal",
+       "wrongAnswerMessage": "Falsche Antwort",
+       "correctAnswerMessage": "Richtige Antwort",
+       "scoreBarLabel": "Du hast :num von :total Punkten",
+       "submitAnswer": "Abgeben",
+       "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+       "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+       "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+      },
+      "behaviour": {
+       "enableRetry": true,
+       "enableSolutionsButton": true,
+       "confirmCheckDialog": false,
+       "confirmRetryDialog": false,
+       "autoCheck": false,
+       "enableCheckButton": true,
+       "feedbackOnCorrect": "",
+       "feedbackOnWrong": ""
+      },
+      "confirmCheck": {
+       "header": "Beenden?",
+       "body": "Willst du wirklich beenden?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Beenden"
+      },
+      "confirmRetry": {
+       "header": "Nochmal?",
+       "body": "Willst du wirklich von vorn beginnen?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Ja"
+      },
+      "question": "<p>Vor dem Spannen wird das Werkstück entgratet.</p>"
+     },
+     "subContentId": "e388d4b0-c923-40d6-b4b2-2ebb8fc95f80",
+     "metadata": {
+      "contentType": "True/False Question",
+      "license": "U",
+      "title": "Wahr oder falsch"
+     }
+    },
+    "useSeparator": "auto"
+   },
+   {
+    "content": {
+     "library": "H5P.MultiChoice 1.16",
+     "params": {
+      "answers": [
+       {
+        "correct": true,
+        "text": "<div>nach der Größe des Werkstücks</div>",
+        "tipsAndFeedback": {
+         "tip": "",
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "correct": true,
+        "text": "<div>nach der Form des Werkstücks</div>",
+        "tipsAndFeedback": {
+         "tip": "",
+         "chosenFeedback": "",
+         "notChosenFeedback": ""
+        }
+       },
+       {
+        "correct": false,
+        "text": "<div>nach dem Fräsertyp</div>",
+        "tipsAndFeedback": {
+         "tip": "",
+         "chosenFeedback": "Der Fräsertyp hängt vom Werkstoff ab, nicht vom Spannmittel.",
+         "notChosenFeedback": ""
+        }
+       }
+      ],
+      "UI": {
+       "showSolutionButton": "Lösung anzeigen",
+       "tryAgainButton": "Nochmal",
+       "checkAnswerButton": "Prüfen",
+       "tipsLabel": "Tipp anzeigen",
+       "scoreBarLabel": "Du hast :num von :total Punkten",
+       "tipAvailable": "Tipp vorhanden",
+       "feedbackAvailable": "Rückmeldung vorhanden",
+       "readFeedback": "Rückmeldung lesen",
+       "wrongAnswer": "Falsche Antwort",
+       "correctAnswer": "Richtige Antwort",
+       "shouldCheck": "Hätte angekreuzt werden müssen",
+       "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+       "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+       "submitAnswerButton": "Abgeben",
+       "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+       "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+       "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+      },
+      "question": "<p>Wonach wählst du das Spannmittel aus? (Mehrere Antworten möglich)</p>",
+      "behaviour": {
+       "enableRetry": true,
+       "enableSolutionsButton": true,
+       "singlePoint": true,
+       "randomAnswers": true,
+       "showSolutionsRequiresInput": true,
+       "type": "multi",
+       "confirmCheckDialog": false,
+       "confirmRetryDialog": false,
+       "autoCheck": false,
+       "passPercentage": 100,
+       "showScorePoints": true,
+       "enableCheckButton": true
+      },
+      "confirmCheck": {
+       "header": "Finish ?",
+       "body": "Willst du wirklich abgeben?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Fertig"
+      },
+      "confirmRetry": {
+       "header": "Nochmal?",
+       "body": "Willst du wirklich von vorn beginnen?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Bestätigen"
+      },
+      "overallFeedback": [
+       {
+        "from": 0,
+        "to": 100,
+        "feedback": "Du hast @score von @total Punkten."
+       }
+      ]
+     },
+     "subContentId": "1464d50e-7577-485f-946c-e656901e96ae",
+     "metadata": {
+      "contentType": "Multiple Choice",
+      "license": "U",
+      "title": "Spannmittel"
+     }
+    },
+    "useSeparator": "auto"
+   }
+  ]
+ }
+}

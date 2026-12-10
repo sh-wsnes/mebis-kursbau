@@ -1,0 +1,187 @@
+{
+ "name": "Personality Quiz",
+ "bibliothek": "H5P.PersonalityQuiz 1.0",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/drehmaschine_3d.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/kommandostation.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "titleScreen": {
+   "title": {
+    "display": true,
+    "text": "Welcher Zerspanungs-Typ bist du?"
+   },
+   "image": {
+    "file": {
+     "path": "images/drehmaschine_3d.jpg",
+     "mime": "image/jpeg",
+     "width": 1000,
+     "height": 585,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "alt": "Drehmaschine"
+   },
+   "skip": false
+  },
+  "resultScreen": {
+   "animation": "wheel",
+   "displayTitle": true,
+   "displayDescription": true,
+   "imagePosition": "background"
+  },
+  "personalities": [
+   {
+    "image": {
+     "file": {
+      "path": "images/drehmaschine_3d.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 585,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "alt": "Drehmaschine"
+    },
+    "name": "Dreher",
+    "description": "Du magst runde Sachen und einen ruhigen, gleichmäßigen Lauf. An der Drehmaschine fertigst du Wellen, Bolzen und Gewinde."
+   },
+   {
+    "image": {
+     "file": {
+      "path": "images/fraesmaschine_3d.jpg",
+      "mime": "image/jpeg",
+      "width": 1000,
+      "height": 585,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "alt": "Fräsmaschine"
+    },
+    "name": "Fräser",
+    "description": "Flächen, Taschen und Nuten sind dein Ding. An der Fräsmaschine bewegst du das Werkstück in drei Achsen."
+   },
+   {
+    "image": {
+     "file": {
+      "path": "images/kommandostation.jpg",
+      "mime": "image/jpeg",
+      "width": 480,
+      "height": 340,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "alt": "Kommandostation"
+    },
+    "name": "CNC-Profi",
+    "description": "Du denkst in Programmen und Koordinaten. An der Kommandostation lässt du die Maschine für dich arbeiten."
+   }
+  ],
+  "questions": [
+   {
+    "image": {},
+    "text": "Welche Werkstücke magst du am liebsten?",
+    "answers": [
+     {
+      "image": {},
+      "text": "Runde Teile wie Wellen und Bolzen",
+      "personality": "Dreher"
+     },
+     {
+      "image": {},
+      "text": "Flache Teile mit Taschen und Nuten",
+      "personality": "Fräser"
+     },
+     {
+      "image": {},
+      "text": "Teile mit vielen genauen Koordinaten",
+      "personality": "CNC-Profi"
+     }
+    ]
+   },
+   {
+    "image": {},
+    "text": "Welches Werkzeug nimmst du am liebsten in die Hand?",
+    "answers": [
+     {
+      "image": {},
+      "text": "Drehmeißel",
+      "personality": "Dreher"
+     },
+     {
+      "image": {},
+      "text": "Schaftfräser",
+      "personality": "Fräser"
+     },
+     {
+      "image": {},
+      "text": "Tastatur",
+      "personality": "CNC-Profi"
+     }
+    ]
+   },
+   {
+    "image": {},
+    "text": "Was ist für dich das schönste Geräusch?",
+    "answers": [
+     {
+      "image": {},
+      "text": "Ein gleichmäßig laufendes Futter",
+      "personality": "Dreher"
+     },
+     {
+      "image": {},
+      "text": "Ein sauber schneidender Fräser",
+      "personality": "Fräser"
+     },
+     {
+      "image": {},
+      "text": "Der Ton, wenn ein Programm fehlerfrei startet",
+      "personality": "CNC-Profi"
+     }
+    ]
+   },
+   {
+    "image": {},
+    "text": "Worauf bist du nach der Arbeit stolz?",
+    "answers": [
+     {
+      "image": {},
+      "text": "Auf eine glänzende Welle mit sauberem Absatz",
+      "personality": "Dreher"
+     },
+     {
+      "image": {},
+      "text": "Auf eine maßgenaue Tasche",
+      "personality": "Fräser"
+     },
+     {
+      "image": {},
+      "text": "Auf ein Programm, das beim ersten Mal läuft",
+      "personality": "CNC-Profi"
+     }
+    ]
+   }
+  ],
+  "startText": "Los geht’s",
+  "progressText": "Frage @question von @total",
+  "retakeText": "Nochmal spielen",
+  "animation": true,
+  "buttonColor": "4D5DAA",
+  "progressbarColor": "38B755"
+ }
+}

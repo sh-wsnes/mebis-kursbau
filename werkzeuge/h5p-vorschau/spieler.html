@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>H5P-Spieler</title>
+<style>html,body{margin:0;background:#fff;overflow:hidden}#h5p{min-height:40px}</style>
+</head>
+<body>
+<div id="h5p"></div>
+<script src="player/main.bundle.js" charset="UTF-8"></script>
+<script>
+// Eine Uebung je Seite: spieler.html?id=<id>  (sauberer Neustart bei jedem Wechsel)
+const id = new URLSearchParams(location.search).get('id');
+const basis = location.origin + location.pathname.replace(/[^/]*$/, '');
+const melde = (art, daten) => parent.postMessage(Object.assign({h5pVorschau: art, id}, daten), '*');
+new ResizeObserver(() => melde('hoehe', {hoehe: document.documentElement.scrollHeight}))
+  .observe(document.body);
+window.addEventListener('error', ev => melde('fehler', {text: ev.message}));
+try {
+  Promise.resolve(new H5PStandalone.H5P(document.getElementById('h5p'), {
+    h5pJsonPath: basis + 'inhalte/' + id,
+    contentJsonPath: basis + 'inhalte/' + id + '/content',
+    librariesPath: basis + 'bibliotheken',
+    frameJs: basis + 'player/frame.bundle.js',
+    frameCss: basis + 'player/styles/h5p.css',
+    frame: true, fullScreen: true, copyright: true, icon: false, export: false, embed: false,
+    id: id
+  })).then(() => {
+    melde('bereit', {});
+    H5P.externalDispatcher.on('xAPI', ev => {
+      const s = ev.data.statement;
+      const verb = (s.verb && s.verb.display && (s.verb.display['en-US'] || Object.values(s.verb.display)[0])) || '';
+      const sc = s.result && s.result.score;
+      melde('xapi', {verb, punkte: sc ? sc.raw + ' / ' + sc.max : ''});
+    });
+  }).catch(f => melde('fehler', {text: String(f && f.message || f)}));
+} catch (f) { melde('fehler', {text: String(f && f.message || f)}); }
+</script>
+</body>
+</html>

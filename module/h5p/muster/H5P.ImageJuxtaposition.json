@@ -1,0 +1,76 @@
+{
+ "name": "Image Juxtaposition",
+ "bibliothek": "H5P.ImageJuxtaposition 1.5",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/rohteil.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/grundplatte.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "imageBefore": {
+   "labelBefore": "Rohteil (gesägt)",
+   "imageBefore": {
+    "library": "H5P.Image 1.1",
+    "params": {
+     "contentName": "Bild",
+     "file": {
+      "path": "images/rohteil.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "alt": "Rohteil aus Aluminium",
+     "decorative": false,
+     "expandImage": "Bild vergrößern",
+     "minimizeImage": "Bild verkleinern"
+    },
+    "subContentId": "d70ea113-a64c-4356-b96e-c3c593bf046c",
+    "metadata": {
+     "contentType": "Image",
+     "license": "U",
+     "title": "Rohteil aus Aluminium"
+    }
+   }
+  },
+  "imageAfter": {
+   "labelAfter": "Grundplatte (gefräst)",
+   "imageAfter": {
+    "library": "H5P.Image 1.1",
+    "params": {
+     "contentName": "Bild",
+     "file": {
+      "path": "images/grundplatte.jpg",
+      "mime": "image/jpeg",
+      "width": 900,
+      "height": 600,
+      "copyright": {
+       "license": "U"
+      }
+     },
+     "alt": "Gefräste Grundplatte mit Tasche und Bohrungen",
+     "decorative": false,
+     "expandImage": "Bild vergrößern",
+     "minimizeImage": "Bild verkleinern"
+    },
+    "subContentId": "ef4a63c8-75f8-4083-a784-b9f479200628",
+    "metadata": {
+     "contentType": "Image",
+     "license": "U",
+     "title": "Gefräste Grundplatte mit Tasche und Bohrungen"
+    }
+   }
+  },
+  "behavior": {
+   "startingPosition": 50,
+   "sliderOrientation": "horizontal"
+  }
+ }
+}

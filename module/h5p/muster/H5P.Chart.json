@@ -1,0 +1,41 @@
+{
+ "name": "Chart",
+ "bibliothek": "H5P.Chart 1.2",
+ "dateien": [],
+ "inhalt": {
+  "graphMode": "barChart",
+  "listOfTypes": [
+   {
+    "value": 4775,
+    "color": "#981d99",
+    "fontColor": "#ffffff",
+    "text": "d = 10 mm"
+   },
+   {
+    "value": 2984,
+    "color": "#2b6cb0",
+    "fontColor": "#ffffff",
+    "text": "d = 16 mm"
+   },
+   {
+    "value": 1910,
+    "color": "#2f855a",
+    "fontColor": "#ffffff",
+    "text": "d = 25 mm"
+   },
+   {
+    "value": 1194,
+    "color": "#c05621",
+    "fontColor": "#ffffff",
+    "text": "d = 40 mm"
+   },
+   {
+    "value": 758,
+    "color": "#4a5568",
+    "fontColor": "#ffffff",
+    "text": "d = 63 mm"
+   }
+  ],
+  "figureDefinition": "Drehzahl n in 1/min bei v<sub>c</sub> = 150 m/min (n = v<sub>c</sub> · 1000 / (π · d))"
+ }
+}

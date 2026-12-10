@@ -1,0 +1,4753 @@
+{
+ "titel": "H5P: weitere Inhaltstypen (Beispiele)",
+ "kurzname": "h5p-weitere-typen",
+ "abschnitte": [
+  {
+   "name": "Medien und Präsentationen",
+   "inhalte": [
+    {
+     "typ": "h5p",
+     "name": "Interactive Video",
+     "bibliothek": "H5P.InteractiveVideo 1.27",
+     "dateien": [],
+     "inhalt": {
+      "interactiveVideo": {
+       "video": {
+        "files": [
+         {
+          "path": "https://www.youtube.com/watch?v=VIDEO-ID",
+          "mime": "video/YouTube",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "startScreenOptions": {
+         "title": "Fräserarten und Fräsverfahren",
+         "hideStartTitle": false,
+         "shortStartDescription": "Beantworte die Fragen, die im Video erscheinen."
+        }
+       },
+       "assets": {
+        "interactions": [
+         {
+          "action": {
+           "library": "H5P.Text 1.1",
+           "params": {
+            "text": "<p>Achte auf die Fräserarten und darauf, mit welcher Fläche des Fräsers geschnitten wird.</p>"
+           },
+           "subContentId": "ffd99791-a78e-4315-b8cc-3d19f1020104",
+           "metadata": {
+            "contentType": "Text",
+            "license": "U",
+            "title": "Hinweis"
+           }
+          },
+          "x": 4,
+          "y": 7,
+          "duration": {
+           "from": 2,
+           "to": 12
+          },
+          "pause": false,
+          "label": "<p>Worauf achten?</p>\n",
+          "width": 21,
+          "height": 9.5,
+          "displayType": "button",
+          "visuals": {
+           "backgroundColor": "rgb(255, 255, 255)",
+           "boxShadow": true
+          },
+          "goto": {
+           "url": {
+            "protocol": "http://"
+           },
+           "visualize": false,
+           "type": ""
+          },
+          "buttonOnMobile": true
+         },
+         {
+          "action": {
+           "library": "H5P.MultiChoice 1.16",
+           "params": {
+            "answers": [
+             {
+              "correct": true,
+              "text": "<div>Umfangsfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "Richtig!",
+               "notChosenFeedback": ""
+              }
+             },
+             {
+              "correct": false,
+              "text": "<div>Stirn-Umfangsfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "",
+               "notChosenFeedback": ""
+              }
+             },
+             {
+              "correct": false,
+              "text": "<div>Stirnfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "",
+               "notChosenFeedback": ""
+              }
+             }
+            ],
+            "UI": {
+             "showSolutionButton": "Lösung anzeigen",
+             "tryAgainButton": "Nochmal",
+             "checkAnswerButton": "Prüfen",
+             "tipsLabel": "Tipp anzeigen",
+             "scoreBarLabel": "Du hast :num von :total Punkten",
+             "tipAvailable": "Tipp vorhanden",
+             "feedbackAvailable": "Rückmeldung vorhanden",
+             "readFeedback": "Rückmeldung lesen",
+             "wrongAnswer": "Falsche Antwort",
+             "correctAnswer": "Richtige Antwort",
+             "shouldCheck": "Hätte angekreuzt werden müssen",
+             "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+             "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+             "submitAnswerButton": "Abgeben",
+             "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+             "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+             "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+            },
+            "question": "<p>Der Walzenfräser schneidet mit seinem Umfang. Wie heißt das Verfahren?</p>",
+            "behaviour": {
+             "enableRetry": true,
+             "enableSolutionsButton": true,
+             "singlePoint": true,
+             "randomAnswers": true,
+             "showSolutionsRequiresInput": true,
+             "type": "auto",
+             "confirmCheckDialog": false,
+             "confirmRetryDialog": false,
+             "autoCheck": false,
+             "passPercentage": 100,
+             "showScorePoints": true,
+             "enableCheckButton": true
+            },
+            "confirmCheck": {
+             "header": "Finish ?",
+             "body": "Willst du wirklich abgeben?",
+             "cancelLabel": "Abbrechen",
+             "confirmLabel": "Fertig"
+            },
+            "confirmRetry": {
+             "header": "Nochmal?",
+             "body": "Willst du wirklich von vorn beginnen?",
+             "cancelLabel": "Abbrechen",
+             "confirmLabel": "Bestätigen"
+            },
+            "overallFeedback": [
+             {
+              "from": 0,
+              "to": 100,
+              "feedback": "Du hast @score von @total Punkten."
+             }
+            ]
+           },
+           "subContentId": "c1b5f2f7-d460-442f-ba98-53a732bc1827",
+           "metadata": {
+            "contentType": "Multiple Choice",
+            "license": "U",
+            "title": "Der Walzenfräser schneidet mit seinem Umfang. Wie heißt das Verfahren?"
+           }
+          },
+          "x": 10,
+          "y": 10,
+          "duration": {
+           "from": 77,
+           "to": 77
+          },
+          "pause": true,
+          "label": "",
+          "width": 40,
+          "height": 30,
+          "displayType": "poster",
+          "visuals": {
+           "backgroundColor": "rgb(255, 255, 255)",
+           "boxShadow": true
+          },
+          "goto": {
+           "url": {
+            "protocol": "http://"
+           },
+           "visualize": false,
+           "type": ""
+          },
+          "buttonOnMobile": false
+         },
+         {
+          "action": {
+           "library": "H5P.MultiChoice 1.16",
+           "params": {
+            "answers": [
+             {
+              "correct": false,
+              "text": "<div>Umfangsfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "",
+               "notChosenFeedback": ""
+              }
+             },
+             {
+              "correct": true,
+              "text": "<div>Stirn-Umfangsfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "Richtig!",
+               "notChosenFeedback": ""
+              }
+             },
+             {
+              "correct": false,
+              "text": "<div>Stirnfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "",
+               "notChosenFeedback": ""
+              }
+             }
+            ],
+            "UI": {
+             "showSolutionButton": "Lösung anzeigen",
+             "tryAgainButton": "Nochmal",
+             "checkAnswerButton": "Prüfen",
+             "tipsLabel": "Tipp anzeigen",
+             "scoreBarLabel": "Du hast :num von :total Punkten",
+             "tipAvailable": "Tipp vorhanden",
+             "feedbackAvailable": "Rückmeldung vorhanden",
+             "readFeedback": "Rückmeldung lesen",
+             "wrongAnswer": "Falsche Antwort",
+             "correctAnswer": "Richtige Antwort",
+             "shouldCheck": "Hätte angekreuzt werden müssen",
+             "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+             "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+             "submitAnswerButton": "Abgeben",
+             "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+             "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+             "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+            },
+            "question": "<p>Der Walzenstirnfräser schneidet mit Umfang und Stirnseite. Wie heißt das Verfahren?</p>",
+            "behaviour": {
+             "enableRetry": true,
+             "enableSolutionsButton": true,
+             "singlePoint": true,
+             "randomAnswers": true,
+             "showSolutionsRequiresInput": true,
+             "type": "auto",
+             "confirmCheckDialog": false,
+             "confirmRetryDialog": false,
+             "autoCheck": false,
+             "passPercentage": 100,
+             "showScorePoints": true,
+             "enableCheckButton": true
+            },
+            "confirmCheck": {
+             "header": "Finish ?",
+             "body": "Willst du wirklich abgeben?",
+             "cancelLabel": "Abbrechen",
+             "confirmLabel": "Fertig"
+            },
+            "confirmRetry": {
+             "header": "Nochmal?",
+             "body": "Willst du wirklich von vorn beginnen?",
+             "cancelLabel": "Abbrechen",
+             "confirmLabel": "Bestätigen"
+            },
+            "overallFeedback": [
+             {
+              "from": 0,
+              "to": 100,
+              "feedback": "Du hast @score von @total Punkten."
+             }
+            ]
+           },
+           "subContentId": "73dbca3c-18b1-4d0a-8ffd-398561e529a0",
+           "metadata": {
+            "contentType": "Multiple Choice",
+            "license": "U",
+            "title": "Der Walzenstirnfräser schneidet mit Umfang und Stirnseite. Wie heißt das Verfahren?"
+           }
+          },
+          "x": 10,
+          "y": 10,
+          "duration": {
+           "from": 124,
+           "to": 124
+          },
+          "pause": true,
+          "label": "",
+          "width": 40,
+          "height": 30,
+          "displayType": "poster",
+          "visuals": {
+           "backgroundColor": "rgb(255, 255, 255)",
+           "boxShadow": true
+          },
+          "goto": {
+           "url": {
+            "protocol": "http://"
+           },
+           "visualize": false,
+           "type": ""
+          },
+          "buttonOnMobile": false
+         },
+         {
+          "action": {
+           "library": "H5P.MultiChoice 1.16",
+           "params": {
+            "answers": [
+             {
+              "correct": false,
+              "text": "<div>Umfangsfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "",
+               "notChosenFeedback": ""
+              }
+             },
+             {
+              "correct": false,
+              "text": "<div>Stirn-Umfangsfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "",
+               "notChosenFeedback": ""
+              }
+             },
+             {
+              "correct": true,
+              "text": "<div>Stirnfräsen</div>",
+              "tipsAndFeedback": {
+               "tip": "",
+               "chosenFeedback": "Richtig!",
+               "notChosenFeedback": ""
+              }
+             }
+            ],
+            "UI": {
+             "showSolutionButton": "Lösung anzeigen",
+             "tryAgainButton": "Nochmal",
+             "checkAnswerButton": "Prüfen",
+             "tipsLabel": "Tipp anzeigen",
+             "scoreBarLabel": "Du hast :num von :total Punkten",
+             "tipAvailable": "Tipp vorhanden",
+             "feedbackAvailable": "Rückmeldung vorhanden",
+             "readFeedback": "Rückmeldung lesen",
+             "wrongAnswer": "Falsche Antwort",
+             "correctAnswer": "Richtige Antwort",
+             "shouldCheck": "Hätte angekreuzt werden müssen",
+             "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+             "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+             "submitAnswerButton": "Abgeben",
+             "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+             "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+             "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+            },
+            "question": "<p>Mit welchem Verfahren arbeitet der Messerkopffräser?</p>",
+            "behaviour": {
+             "enableRetry": true,
+             "enableSolutionsButton": true,
+             "singlePoint": true,
+             "randomAnswers": true,
+             "showSolutionsRequiresInput": true,
+             "type": "auto",
+             "confirmCheckDialog": false,
+             "confirmRetryDialog": false,
+             "autoCheck": false,
+             "passPercentage": 100,
+             "showScorePoints": true,
+             "enableCheckButton": true
+            },
+            "confirmCheck": {
+             "header": "Finish ?",
+             "body": "Willst du wirklich abgeben?",
+             "cancelLabel": "Abbrechen",
+             "confirmLabel": "Fertig"
+            },
+            "confirmRetry": {
+             "header": "Nochmal?",
+             "body": "Willst du wirklich von vorn beginnen?",
+             "cancelLabel": "Abbrechen",
+             "confirmLabel": "Bestätigen"
+            },
+            "overallFeedback": [
+             {
+              "from": 0,
+              "to": 100,
+              "feedback": "Du hast @score von @total Punkten."
+             }
+            ]
+           },
+           "subContentId": "a6d2c082-54cf-46c8-ac7a-5736e6b7ed24",
+           "metadata": {
+            "contentType": "Multiple Choice",
+            "license": "U",
+            "title": "Mit welchem Verfahren arbeitet der Messerkopffräser?"
+           }
+          },
+          "x": 10,
+          "y": 10,
+          "duration": {
+           "from": 203,
+           "to": 203
+          },
+          "pause": true,
+          "label": "",
+          "width": 40,
+          "height": 30,
+          "displayType": "poster",
+          "visuals": {
+           "backgroundColor": "rgb(255, 255, 255)",
+           "boxShadow": true
+          },
+          "goto": {
+           "url": {
+            "protocol": "http://"
+           },
+           "visualize": false,
+           "type": ""
+          },
+          "buttonOnMobile": false
+         }
+        ],
+        "bookmarks": [
+         {
+          "time": 0,
+          "label": "Unterbrochener Schnitt"
+         },
+         {
+          "time": 36,
+          "label": "Walzenfräser"
+         },
+         {
+          "time": 78,
+          "label": "Walzenstirnfräser"
+         },
+         {
+          "time": 125,
+          "label": "Messerkopffräser"
+         },
+         {
+          "time": 204,
+          "label": "Schaftfräser"
+         },
+         {
+          "time": 390,
+          "label": "Gegen- und Gleichlauf"
+         },
+         {
+          "time": 574,
+          "label": "Berechnung"
+         }
+        ],
+        "endscreens": []
+       }
+      },
+      "override": {
+       "showBookmarksmenuOnLoad": false,
+       "showRewind10": false,
+       "loop": false,
+       "deactivateSound": false,
+       "autoplay": false,
+       "preventSkippingMode": "none"
+      },
+      "l10n": {
+       "interaction": "Aufgabe",
+       "play": "Abspielen",
+       "pause": "Pause",
+       "mute": "Stumm",
+       "quality": "Videoqualität",
+       "unmute": "Ton an",
+       "fullscreen": "Vollbild",
+       "exitFullscreen": "Vollbild beenden",
+       "summary": "Zusammenfassung",
+       "bookmarks": "Lesezeichen",
+       "defaultAdaptivitySeekLabel": "Weiter",
+       "continueWithVideo": "Video fortsetzen",
+       "playbackRate": "Geschwindigkeit",
+       "rewind10": "10 Sekunden zurück",
+       "navDisabled": "Navigation ist gesperrt",
+       "sndDisabled": "Ton ist aus",
+       "requiresCompletionWarning": "Beantworte erst alle Fragen richtig.",
+       "back": "Zurück",
+       "captions": "Untertitel",
+       "close": "Schließen",
+       "hours": "Stunden",
+       "minutes": "Minuten",
+       "seconds": "Sekunden",
+       "currentTime": "Aktuelle Zeit:",
+       "totalTime": "Gesamtzeit:",
+       "singleInteractionAnnouncement": "Aufgabe erschienen:",
+       "multipleInteractionsAnnouncement": "Mehrere Aufgaben erschienen.",
+       "videoPausedAnnouncement": "Video pausiert",
+       "content": "Inhalt",
+       "endscreen": "Abgabe",
+       "answered": "@answered beantwortet",
+       "endcardTitle": "@answered Frage(n) beantwortet",
+       "endcardInformation": "Du hast @answered Fragen beantwortet. Klicke unten, um abzugeben.",
+       "endcardInformationNoAnswers": "Du hast noch keine Frage beantwortet.",
+       "endcardInformationMustHaveAnswer": "Beantworte mindestens eine Frage, bevor du abgibst.",
+       "endcardSubmitButton": "Antworten abgeben",
+       "endcardSubmitMessage": "Deine Antworten sind abgegeben.",
+       "endcardTableRowAnswered": "Beantwortete Fragen",
+       "endcardTableRowScore": "Punkte",
+       "endcardAnsweredScore": "beantwortet",
+       "endCardTableRowSummaryWithScore": "Du hast @score von @total Punkten für die @question nach @minutes Minuten und @seconds Sekunden.",
+       "endCardTableRowSummaryWithoutScore": "Du hast die @question nach @minutes Minuten und @seconds Sekunden beantwortet.",
+       "endcardInformationOnSubmitButtonDisabled": "Du hast @answered Fragen beantwortet.",
+       "more": "Weitere Einstellungen",
+       "videoProgressBar": "Videofortschritt"
+      }
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Course Presentation",
+     "bibliothek": "H5P.CoursePresentation 1.26",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/folie_fraese.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/folie_achsen.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "l10n": {
+       "slide": "Folie",
+       "yourScore": "Deine Punkte",
+       "maxScore": "Höchstpunktzahl",
+       "showSolutions": "Lösungen anzeigen",
+       "exportAnswers": "Text exportieren",
+       "hideKeywords": "Stichwortliste ausblenden",
+       "showKeywords": "Stichwortliste einblenden",
+       "fullscreen": "Vollbild",
+       "exitFullscreen": "Vollbild beenden",
+       "prevSlide": "Vorherige Folie",
+       "nextSlide": "Nächste Folie",
+       "currentSlide": "Aktuelle Folie",
+       "lastSlide": "Letzte Folie",
+       "solutionModeTitle": "Lösungsansicht beenden",
+       "solutionModeText": "Lösungsansicht",
+       "summaryMultipleTaskText": "Mehrere Aufgaben auf dieser Folie",
+       "scoreMessage": "Du hast erreicht:",
+       "shareFacebook": "Auf Facebook teilen",
+       "shareTwitter": "Auf Twitter teilen",
+       "retry": "Nochmal",
+       "summary": "Zusammenfassung",
+       "solutionsButtonTitle": "Kommentare anzeigen",
+       "printTitle": "Drucken",
+       "printIngress": "Wie möchtest du die Präsentation drucken?",
+       "printAllSlides": "Alle Folien drucken",
+       "printCurrentSlide": "Aktuelle Folie drucken",
+       "total": "GESAMT",
+       "shareGoogle": "Auf Google+ teilen",
+       "noTitle": "Ohne Titel",
+       "accessibilitySlideNavigationExplanation": "Mit den Pfeiltasten links und rechts wechselst du die Folie.",
+       "accessibilityCanvasLabel": "Präsentation. Mit den Pfeiltasten wechselst du zwischen den Folien.",
+       "containsNotCompleted": "@slideName enthält eine nicht erledigte Aufgabe",
+       "containsCompleted": "@slideName enthält eine erledigte Aufgabe",
+       "slideCount": "Folie @index von @total",
+       "containsOnlyCorrect": "@slideName hat nur richtige Antworten",
+       "containsIncorrectAnswers": "@slideName hat falsche Antworten",
+       "score": "Punkte",
+       "totalScore": "Gesamtpunkte",
+       "shareResult": "Ergebnis teilen",
+       "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten",
+       "accessibilityEnteredFullscreen": "Vollbild an",
+       "accessibilityExitedFullscreen": "Vollbild aus",
+       "confirmDialogHeader": "Antworten abgeben",
+       "confirmDialogText": "Damit gibst du deine Ergebnisse ab. Weiter?",
+       "confirmDialogConfirmText": "Abgeben und Ergebnis ansehen",
+       "accessibilityProgressBarLabel": "Folie auswählen",
+       "slideshowNavigationLabel": "Foliennavigation"
+      },
+      "override": {
+       "hideSummarySlide": false,
+       "activeSurface": false,
+       "showSolutionButton": "on",
+       "retryButton": "on",
+       "enablePrintButton": true,
+       "social": {
+        "showFacebookShare": false,
+        "facebookShare": {
+         "url": "@currentpageurl",
+         "quote": ""
+        },
+        "showTwitterShare": false,
+        "twitterShare": {
+         "statement": "",
+         "url": "@currentpageurl",
+         "hashtags": ""
+        },
+        "showGoogleShare": false,
+        "googleShareUrl": "@currentpageurl"
+       },
+       "summarySlideSolutionButton": true,
+       "summarySlideRetryButton": true
+      },
+      "presentation": {
+       "slides": [
+        {
+         "elements": [
+          {
+           "x": 2,
+           "y": 8,
+           "width": 40,
+           "height": 84,
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<h2>Die Fräsmaschine</h2><p>Eine Universal-Werkzeugfräsmaschine bewegt Werkstück und Werkzeug in <strong>drei Achsen</strong>.</p><p>Auf den nächsten Folien lernst du die Achsen kennen.</p>"
+            },
+            "subContentId": "7564daf1-53af-45af-a04e-f5f13d96d019",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Titel"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 0,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          },
+          {
+           "x": 43,
+           "y": 15.079365079365083,
+           "width": 55,
+           "height": 69.84126984126983,
+           "action": {
+            "library": "H5P.Image 1.1",
+            "params": {
+             "contentName": "Bild",
+             "file": {
+              "path": "images/folie_fraese.jpg",
+              "mime": "image/jpeg",
+              "width": 999,
+              "height": 714,
+              "copyright": {
+               "license": "U"
+              }
+             },
+             "alt": "Universal-Werkzeugfräsmaschine",
+             "decorative": false,
+             "expandImage": "Bild vergrößern",
+             "minimizeImage": "Bild verkleinern"
+            },
+            "subContentId": "9b69f534-7054-42b1-a4ed-3268f738135e",
+            "metadata": {
+             "contentType": "Image",
+             "license": "U",
+             "title": "Universal-Werkzeugfräsmaschine"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 0,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          }
+         ],
+         "slideBackgroundSelector": {},
+         "keywords": [
+          {
+           "main": "Die Fräsmaschine"
+          }
+         ]
+        },
+        {
+         "elements": [
+          {
+           "x": 2,
+           "y": 8,
+           "width": 40,
+           "height": 84,
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<h2>Die drei Achsen</h2><ul><li><strong>X-Achse:</strong> Der Frästisch fährt nach links und rechts.</li><li><strong>Y-Achse:</strong> Der Spindelstock fährt nach vorn und hinten.</li><li><strong>Z-Achse:</strong> Der Senkrecht-Aufspanntisch fährt nach oben und unten.</li></ul>"
+            },
+            "subContentId": "93446c4a-938b-4d54-9141-8445e6e3b894",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Achsen"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 0,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          },
+          {
+           "x": 43,
+           "y": 15.079365079365083,
+           "width": 55,
+           "height": 69.84126984126983,
+           "action": {
+            "library": "H5P.Image 1.1",
+            "params": {
+             "contentName": "Bild",
+             "file": {
+              "path": "images/folie_achsen.jpg",
+              "mime": "image/jpeg",
+              "width": 999,
+              "height": 714,
+              "copyright": {
+               "license": "U"
+              }
+             },
+             "alt": "Fräsmaschine mit Achsenpfeilen 1 bis 3",
+             "decorative": false,
+             "expandImage": "Bild vergrößern",
+             "minimizeImage": "Bild verkleinern"
+            },
+            "subContentId": "d512b544-53f3-4c7c-b0f1-f830c7889e9a",
+            "metadata": {
+             "contentType": "Image",
+             "license": "U",
+             "title": "Fräsmaschine mit Achsenpfeilen 1 bis 3"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 0,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          }
+         ],
+         "slideBackgroundSelector": {},
+         "keywords": [
+          {
+           "main": "Die drei Achsen"
+          }
+         ]
+        },
+        {
+         "elements": [
+          {
+           "x": 43,
+           "y": 15.079365079365083,
+           "width": 55,
+           "height": 69.84126984126983,
+           "action": {
+            "library": "H5P.Image 1.1",
+            "params": {
+             "contentName": "Bild",
+             "file": {
+              "path": "images/folie_achsen.jpg",
+              "mime": "image/jpeg",
+              "width": 999,
+              "height": 714,
+              "copyright": {
+               "license": "U"
+              }
+             },
+             "alt": "Fräsmaschine mit Achsenpfeilen 1 bis 3",
+             "decorative": false,
+             "expandImage": "Bild vergrößern",
+             "minimizeImage": "Bild verkleinern"
+            },
+            "subContentId": "f482d257-15fb-4921-ac24-ff4ed2bcce50",
+            "metadata": {
+             "contentType": "Image",
+             "license": "U",
+             "title": "Fräsmaschine mit Achsenpfeilen 1 bis 3"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 0,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          },
+          {
+           "x": 2,
+           "y": 8,
+           "width": 40,
+           "height": 84,
+           "action": {
+            "library": "H5P.SingleChoiceSet 1.11",
+            "params": {
+             "choices": [
+              {
+               "question": "Pfeil 1 zeigt die …",
+               "answers": [
+                "X-Achse",
+                "Y-Achse",
+                "Z-Achse"
+               ],
+               "subContentId": "d11ef45d-d946-4300-ae94-4bf10bcf01f7"
+              },
+              {
+               "question": "Pfeil 2 zeigt die …",
+               "answers": [
+                "Y-Achse",
+                "X-Achse",
+                "Z-Achse"
+               ],
+               "subContentId": "f24da4b8-8035-4984-8d46-5497a56f235a"
+              },
+              {
+               "question": "Pfeil 3 zeigt die …",
+               "answers": [
+                "Z-Achse",
+                "X-Achse",
+                "Y-Achse"
+               ],
+               "subContentId": "f9c45abb-08e3-40b1-827b-7fa78b88e6eb"
+              }
+             ],
+             "behaviour": {
+              "timeoutCorrect": 1000,
+              "timeoutWrong": 1000,
+              "soundEffectsEnabled": true,
+              "enableRetry": true,
+              "enableSolutionsButton": true,
+              "passPercentage": 100,
+              "autoContinue": true
+             },
+             "l10n": {
+              "retryButtonLabel": "Nochmal",
+              "solutionViewTitle": "Lösung",
+              "correctText": "Richtig!",
+              "incorrectText": "Falsch!",
+              "muteButtonLabel": "Ton ausschalten",
+              "closeButtonLabel": "Schließen",
+              "slideOfTotal": "Frage :num von :total",
+              "nextButtonLabel": "Nächste Frage",
+              "scoreBarLabel": "Du hast :num von :total Punkten",
+              "solutionListQuestionNumber": "Frage :num",
+              "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+              "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt.",
+              "shouldSelect": "Hätte gewählt werden müssen",
+              "shouldNotSelect": "Hätte nicht gewählt werden dürfen",
+              "nextButton": "Weiter",
+              "showResultsButtonLabel": "Ergebnis anzeigen",
+              "resultHeader": "Dein Ergebnis:",
+              "totalScore": ":score von :maxScore richtig",
+              "resultTableHeader": "Frage",
+              "resultScoreTableHeader": "Punkte",
+              "correctAnswerIntroduction": "Richtige Antwort"
+             },
+             "overallFeedback": [
+              {
+               "from": 0,
+               "to": 100,
+               "feedback": "Du hast :numcorrect von :maxscore richtig."
+              }
+             ]
+            },
+            "subContentId": "282ef01e-5799-44b4-8973-03e06c9bb322",
+            "metadata": {
+             "contentType": "Single Choice Set",
+             "license": "U",
+             "title": "Achsen erkennen"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 60,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          }
+         ],
+         "slideBackgroundSelector": {},
+         "keywords": [
+          {
+           "main": "Aufgabe: Achsen erkennen"
+          }
+         ]
+        },
+        {
+         "elements": [
+          {
+           "x": 5,
+           "y": 5,
+           "width": 90,
+           "height": 85,
+           "action": {
+            "library": "H5P.DragText 1.10",
+            "params": {
+             "taskDescription": "<p>Ziehe die Baugruppen in die Lücken.</p>",
+             "checkAnswer": "Prüfen",
+             "tryAgain": "Nochmal",
+             "showSolution": "Lösung anzeigen",
+             "behaviour": {
+              "enableRetry": true,
+              "enableSolutionsButton": true,
+              "instantFeedback": false,
+              "enableCheckButton": true
+             },
+             "textField": "Links und rechts fährt der *Frästisch*.\nVor und zurück fährt der *Spindelstock*.\nAuf und ab fährt der *Senkrecht-Aufspanntisch*.",
+             "overallFeedback": [
+              {
+               "from": 0,
+               "to": 100,
+               "feedback": "Du hast @score von @total Punkten."
+              }
+             ],
+             "dropZoneIndex": "Lücke @index.",
+             "empty": "Lücke @index ist leer.",
+             "contains": "Lücke @index enthält @draggable.",
+             "tipLabel": "Tipp anzeigen",
+             "correctText": "Richtig!",
+             "incorrectText": "Falsch!",
+             "resetDropTitle": "Lücke leeren",
+             "resetDropDescription": "Willst du diese Lücke wirklich leeren?",
+             "grabbed": "Wort aufgenommen.",
+             "cancelledDragging": "Ziehen abgebrochen.",
+             "correctAnswer": "Richtige Antwort:",
+             "feedbackHeader": "Rückmeldung",
+             "scoreBarLabel": "Du hast :num von :total Punkten",
+             "media": {
+              "disableImageZooming": false,
+              "type": {
+               "params": {}
+              }
+             },
+             "submitAnswer": "Abgeben",
+             "ariaDraggableIndex": "@index von @count Wörtern.",
+             "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+             "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+             "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt.",
+             "distractors": "*Ständer* *Maschinenfuß*"
+            },
+            "subContentId": "6b8374ed-1f2e-40d1-a65d-3c8aa37cdd17",
+            "metadata": {
+             "contentType": "Drag the Words",
+             "license": "U",
+             "title": "Lückentext"
+            }
+           },
+           "alwaysDisplayComments": false,
+           "backgroundOpacity": 60,
+           "displayAsButton": false,
+           "buttonSize": "big",
+           "goToSlideType": "specified",
+           "invisible": false,
+           "solution": ""
+          }
+         ],
+         "slideBackgroundSelector": {},
+         "keywords": [
+          {
+           "main": "Aufgabe: Lückentext"
+          }
+         ]
+        }
+       ],
+       "keywordListEnabled": true,
+       "keywordListAlwaysShow": false,
+       "keywordListAutoHide": true,
+       "keywordListOpacity": 90,
+       "globalBackgroundSelector": {
+        "fillGlobalBackground": "#ffffff"
+       }
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Branching Scenario",
+     "bibliothek": "H5P.BranchingScenario 1.8",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "branchingScenario": {
+       "content": [
+        {
+         "type": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<p>Du fräst die Grundplatte mit <strong>automatischem Vorschub</strong>. Plötzlich rattert die Maschine laut. Du willst den Fräsvorgang sofort unterbrechen.</p>"
+          },
+          "subContentId": "7b78e5ad-e802-4625-9261-ec7918f1fdaf",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Die Lage"
+          }
+         },
+         "showContentTitle": true,
+         "feedback": {
+          "subtitle": ""
+         },
+         "nextContentId": 1,
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        },
+        {
+         "type": {
+          "library": "H5P.BranchingQuestion 1.0",
+          "params": {
+           "branchingQuestion": {
+            "question": "<p><strong>Was schaltest du zuerst aus?</strong></p>\n",
+            "alternatives": [
+             {
+              "text": "Den Vorschub",
+              "nextContentId": 2,
+              "feedback": {
+               "subtitle": ""
+              }
+             },
+             {
+              "text": "Die Frässpindel",
+              "nextContentId": 3,
+              "feedback": {
+               "subtitle": ""
+              }
+             },
+             {
+              "text": "Ich löse schnell den Schraubstock",
+              "nextContentId": 4,
+              "feedback": {
+               "subtitle": ""
+              }
+             }
+            ]
+           }
+          },
+          "subContentId": "db734673-3420-46e6-9daf-ac5880ff8a24",
+          "metadata": {
+           "contentType": "Branching Question",
+           "license": "U",
+           "title": "Entscheidung 1"
+          }
+         },
+         "showContentTitle": false,
+         "feedback": {
+          "subtitle": ""
+         },
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        },
+        {
+         "type": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<p><strong>Richtig.</strong> Der Tisch bleibt stehen. Der Fräser dreht sich noch frei und schneidet nicht weiter.</p>"
+          },
+          "subContentId": "9fd00f94-955b-4bec-acc7-c7e079889e63",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Gut gemacht"
+          }
+         },
+         "showContentTitle": true,
+         "feedback": {
+          "subtitle": ""
+         },
+         "nextContentId": 5,
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        },
+        {
+         "type": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<p><strong>Gefährlich!</strong> Der Fräser steht still, aber der Vorschub schiebt das Werkstück weiter gegen das Werkzeug. Der Fräser kann brechen.</p><p>Merke: zuerst den Vorschub, dann die Frässpindel – nie umgekehrt!</p>"
+          },
+          "subContentId": "1b1a9151-d778-4722-ab3c-b3b3d184f925",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Achtung"
+          }
+         },
+         "showContentTitle": true,
+         "feedback": {
+          "subtitle": ""
+         },
+         "nextContentId": 1,
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        },
+        {
+         "type": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<p><strong>Niemals!</strong> Spannmittel löst du nur bei stehender Maschine. Das Werkstück könnte herausgeschleudert werden.</p>"
+          },
+          "subContentId": "9b9f3e2e-ac29-4564-9e43-d8744b6ee4a9",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Achtung"
+          }
+         },
+         "showContentTitle": true,
+         "feedback": {
+          "subtitle": ""
+         },
+         "nextContentId": 1,
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        },
+        {
+         "type": {
+          "library": "H5P.BranchingQuestion 1.0",
+          "params": {
+           "branchingQuestion": {
+            "question": "<p><strong>Der Vorschub ist aus. Was machst du jetzt?</strong></p>\n",
+            "alternatives": [
+             {
+              "text": "Die Frässpindel abschalten",
+              "nextContentId": -1,
+              "feedback": {
+               "subtitle": "",
+               "title": "Gut gemacht!",
+               "endScreenScore": 10
+              }
+             },
+             {
+              "text": "Die Späne mit der Hand wegwischen",
+              "nextContentId": 6,
+              "feedback": {
+               "subtitle": ""
+              }
+             }
+            ]
+           }
+          },
+          "subContentId": "171b0e14-efd8-4c1e-afee-144a58394071",
+          "metadata": {
+           "contentType": "Branching Question",
+           "license": "U",
+           "title": "Entscheidung 2"
+          }
+         },
+         "showContentTitle": false,
+         "feedback": {
+          "subtitle": ""
+         },
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        },
+        {
+         "type": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<p><strong>Nie mit der Hand!</strong> Späne sind scharf und heiß. Nimm einen Pinsel oder Spänehaken, wenn die Maschine steht.</p>"
+          },
+          "subContentId": "971c0f63-efdf-4b44-a366-9c306f4161a8",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Achtung"
+          }
+         },
+         "showContentTitle": true,
+         "feedback": {
+          "subtitle": ""
+         },
+         "nextContentId": 5,
+         "contentBehaviour": "useBehavioural",
+         "forceContentFinished": "useBehavioural",
+         "proceedButtonText": "Weiter"
+        }
+       ],
+       "endScreens": [
+        {
+         "endScreenTitle": "Geschafft",
+         "endScreenSubtitle": "Erst Vorschub aus, dann Frässpindel aus.",
+         "contentId": -1,
+         "endScreenScore": 10
+        }
+       ],
+       "startScreen": {
+        "startScreenTitle": "Störung an der Fräsmaschine",
+        "startScreenSubtitle": "Was tust du?",
+        "startScreenImage": {
+         "path": "images/fraesmaschine_3d.jpg",
+         "mime": "image/jpeg",
+         "width": 1000,
+         "height": 585,
+         "copyright": {
+          "license": "U"
+         }
+        }
+       },
+       "l10n": {
+        "startScreenButtonText": "Spiel starten",
+        "endScreenButtonText": "Nochmal spielen",
+        "scoreText": "Deine Punkte:",
+        "backButtonText": "Zurück",
+        "disableProceedButtonText": "Erst diesen Teil abschließen",
+        "replayButtonText": "Video nochmal abspielen",
+        "fullscreenAria": "Vollbild"
+       },
+       "behaviour": {
+        "enableBackwardsNavigation": true,
+        "forceContentFinished": false,
+        "randomizeBranchingQuestions": false
+       },
+       "scoringOptionGroup": {
+        "scoringOption": "static-end-score",
+        "includeInteractionsScores": false
+       },
+       "title": "Störung an der Fräsmaschine"
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Impressive Presentation",
+     "bibliothek": "H5P.ImpressPresentation 1.0",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/rohteil.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/schraubstock.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/schaftfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/grundplatte.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "viewsGroup": {
+       "perspectiveRatio": 0.918,
+       "views": [
+        {
+         "action": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<h2><span style=\"background-color:#ffffff;\">Das Rohteil</span></h2><p><span style=\"background-color:#ffffff;\">Das gesägte Rohteil aus Aluminium ist noch rau und hat Grate.</span></p>"
+          },
+          "subContentId": "f25aa25c-a316-48e6-bdb0-59c41989ffe9",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Das Rohteil"
+          }
+         },
+         "backgroundGroup": {
+          "transparentBackground": false,
+          "backgroundColor": "ffffff",
+          "backgroundWidth": 640,
+          "backgroundHeight": 400,
+          "backgroundImage": {
+           "path": "images/rohteil.jpg",
+           "mime": "image/jpeg",
+           "width": 900,
+           "height": 600,
+           "copyright": {
+            "license": "U"
+           }
+          }
+         },
+         "positioning": {
+          "centerText": true,
+          "x": 0,
+          "y": 0,
+          "z": 0,
+          "rotateX": 0,
+          "rotateY": 0,
+          "rotateZ": 0
+         },
+         "ordering": {
+          "includeInPath": true,
+          "uniqueId": 0,
+          "userDefinedName": "1 Das Rohteil"
+         }
+        },
+        {
+         "action": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<h2><span style=\"background-color:#ffffff;\">Spannen</span></h2><p><span style=\"background-color:#ffffff;\">Du entgratest das Rohteil und spannst es sauber im Maschinenschraubstock.</span></p>"
+          },
+          "subContentId": "0f652457-cf80-43e8-816d-058e29fe5603",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Spannen"
+          }
+         },
+         "backgroundGroup": {
+          "transparentBackground": false,
+          "backgroundColor": "ffffff",
+          "backgroundWidth": 640,
+          "backgroundHeight": 400,
+          "backgroundImage": {
+           "path": "images/schraubstock.jpg",
+           "mime": "image/jpeg",
+           "width": 900,
+           "height": 510,
+           "copyright": {
+            "license": "U"
+           }
+          }
+         },
+         "positioning": {
+          "centerText": true,
+          "x": 900,
+          "y": 0,
+          "z": -200,
+          "rotateX": 0,
+          "rotateY": -25,
+          "rotateZ": 0
+         },
+         "ordering": {
+          "includeInPath": true,
+          "uniqueId": 1,
+          "userDefinedName": "2 Spannen"
+         }
+        },
+        {
+         "action": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<h2><span style=\"background-color:#ffffff;\">Das Werkzeug</span></h2><p><span style=\"background-color:#ffffff;\">Für die Tasche nimmst du einen <strong>Schaftfräser</strong>. Für Aluminium ist Typ W richtig.</span></p>"
+          },
+          "subContentId": "f03ec961-99b3-4e9e-b7a0-b3bf86d49cb4",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Das Werkzeug"
+          }
+         },
+         "backgroundGroup": {
+          "transparentBackground": false,
+          "backgroundColor": "ffffff",
+          "backgroundWidth": 640,
+          "backgroundHeight": 400,
+          "backgroundImage": {
+           "path": "images/schaftfraeser.jpg",
+           "mime": "image/jpeg",
+           "width": 900,
+           "height": 600,
+           "copyright": {
+            "license": "U"
+           }
+          }
+         },
+         "positioning": {
+          "centerText": true,
+          "x": 1800,
+          "y": -150,
+          "z": -500,
+          "rotateX": 10,
+          "rotateY": -40,
+          "rotateZ": 5
+         },
+         "ordering": {
+          "includeInPath": true,
+          "uniqueId": 2,
+          "userDefinedName": "3 Das Werkzeug"
+         }
+        },
+        {
+         "action": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<h2><span style=\"background-color:#ffffff;\">Fräsen</span></h2><p><span style=\"background-color:#ffffff;\">Zuerst stellst du in der Z-Achse zu, dann fährst du die Tasche in X und Y ab.</span></p>"
+          },
+          "subContentId": "056def71-aa09-417b-8c70-d0c379a168ef",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Fräsen"
+          }
+         },
+         "backgroundGroup": {
+          "transparentBackground": false,
+          "backgroundColor": "ffffff",
+          "backgroundWidth": 640,
+          "backgroundHeight": 400,
+          "backgroundImage": {
+           "path": "images/fraesmaschine_3d.jpg",
+           "mime": "image/jpeg",
+           "width": 1000,
+           "height": 585,
+           "copyright": {
+            "license": "U"
+           }
+          }
+         },
+         "positioning": {
+          "centerText": true,
+          "x": 2600,
+          "y": 100,
+          "z": -900,
+          "rotateX": 0,
+          "rotateY": -60,
+          "rotateZ": 0
+         },
+         "ordering": {
+          "includeInPath": true,
+          "uniqueId": 3,
+          "userDefinedName": "4 Fräsen"
+         }
+        },
+        {
+         "action": {
+          "library": "H5P.AdvancedText 1.1",
+          "params": {
+           "text": "<h2><span style=\"background-color:#ffffff;\">Fertig</span></h2><p><span style=\"background-color:#ffffff;\">Die Grundplatte hat ihre Tasche und vier Bohrungen. Jetzt wird gemessen.</span></p>"
+          },
+          "subContentId": "df761b58-c50b-4009-9fea-15f40c26fe9d",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Fertig"
+          }
+         },
+         "backgroundGroup": {
+          "transparentBackground": false,
+          "backgroundColor": "ffffff",
+          "backgroundWidth": 640,
+          "backgroundHeight": 400,
+          "backgroundImage": {
+           "path": "images/grundplatte.jpg",
+           "mime": "image/jpeg",
+           "width": 900,
+           "height": 600,
+           "copyright": {
+            "license": "U"
+           }
+          }
+         },
+         "positioning": {
+          "centerText": true,
+          "x": 3300,
+          "y": 0,
+          "z": -1400,
+          "rotateX": 0,
+          "rotateY": -80,
+          "rotateZ": 0
+         },
+         "ordering": {
+          "includeInPath": true,
+          "uniqueId": 4,
+          "userDefinedName": "5 Fertig"
+         }
+        }
+       ],
+       "route": [
+        "#h5p-impress-id-0",
+        "#h5p-impress-id-1",
+        "#h5p-impress-id-2",
+        "#h5p-impress-id-3",
+        "#h5p-impress-id-4"
+       ]
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Column / Page",
+     "bibliothek": "H5P.Column 1.18",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/schraubstock.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "content": [
+       {
+        "content": {
+         "library": "H5P.AdvancedText 1.1",
+         "params": {
+          "text": "<h2>Spannen im Maschinenschraubstock</h2><p>Kleinere Werkstücke wie die Grundplatte spannst du im Maschinenschraubstock. Er ist mit T-Nutenschrauben auf dem Frästisch befestigt.</p>"
+         },
+         "subContentId": "08e3a4f1-9f1b-4ddd-94dd-8929d29b246f",
+         "metadata": {
+          "contentType": "Text",
+          "license": "U",
+          "title": "Einleitung"
+         }
+        },
+        "useSeparator": "auto"
+       },
+       {
+        "content": {
+         "library": "H5P.Image 1.1",
+         "params": {
+          "contentName": "Bild",
+          "file": {
+           "path": "images/schraubstock.jpg",
+           "mime": "image/jpeg",
+           "width": 900,
+           "height": 510,
+           "copyright": {
+            "license": "U"
+           }
+          },
+          "alt": "Maschinenschraubstock mit eingespannter Grundplatte",
+          "decorative": false,
+          "expandImage": "Bild vergrößern",
+          "minimizeImage": "Bild verkleinern"
+         },
+         "subContentId": "d111cf21-8eaa-41a9-a8f0-44c83946d665",
+         "metadata": {
+          "contentType": "Image",
+          "license": "U",
+          "title": "Maschinenschraubstock mit eingespannter Grundplatte"
+         }
+        },
+        "useSeparator": "auto"
+       },
+       {
+        "content": {
+         "library": "H5P.AdvancedText 1.1",
+         "params": {
+          "text": "<p>Achte beim Spannen unbedingt auf <strong>Sauberkeit</strong>. <strong>Entgrate</strong> das Werkstück vor dem Spannen. Wähle das Spannmittel nach Größe und Form des Werkstücks.</p>"
+         },
+         "subContentId": "fdf9047e-f368-4294-bcef-9512e2983de7",
+         "metadata": {
+          "contentType": "Text",
+          "license": "U",
+          "title": "Regeln"
+         }
+        },
+        "useSeparator": "auto"
+       },
+       {
+        "content": {
+         "library": "H5P.TrueFalse 1.8",
+         "params": {
+          "correct": "true",
+          "l10n": {
+           "trueText": "Wahr",
+           "falseText": "Falsch",
+           "score": "Du hast @score von @total Punkten",
+           "checkAnswer": "Prüfen",
+           "showSolutionButton": "Lösung anzeigen",
+           "tryAgain": "Nochmal",
+           "wrongAnswerMessage": "Falsche Antwort",
+           "correctAnswerMessage": "Richtige Antwort",
+           "scoreBarLabel": "Du hast :num von :total Punkten",
+           "submitAnswer": "Abgeben",
+           "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+           "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+           "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+          },
+          "behaviour": {
+           "enableRetry": true,
+           "enableSolutionsButton": true,
+           "confirmCheckDialog": false,
+           "confirmRetryDialog": false,
+           "autoCheck": false,
+           "enableCheckButton": true,
+           "feedbackOnCorrect": "",
+           "feedbackOnWrong": ""
+          },
+          "confirmCheck": {
+           "header": "Beenden?",
+           "body": "Willst du wirklich beenden?",
+           "cancelLabel": "Abbrechen",
+           "confirmLabel": "Beenden"
+          },
+          "confirmRetry": {
+           "header": "Nochmal?",
+           "body": "Willst du wirklich von vorn beginnen?",
+           "cancelLabel": "Abbrechen",
+           "confirmLabel": "Ja"
+          },
+          "question": "<p>Vor dem Spannen wird das Werkstück entgratet.</p>"
+         },
+         "subContentId": "e388d4b0-c923-40d6-b4b2-2ebb8fc95f80",
+         "metadata": {
+          "contentType": "True/False Question",
+          "license": "U",
+          "title": "Wahr oder falsch"
+         }
+        },
+        "useSeparator": "auto"
+       },
+       {
+        "content": {
+         "library": "H5P.MultiChoice 1.16",
+         "params": {
+          "answers": [
+           {
+            "correct": true,
+            "text": "<div>nach der Größe des Werkstücks</div>",
+            "tipsAndFeedback": {
+             "tip": "",
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "correct": true,
+            "text": "<div>nach der Form des Werkstücks</div>",
+            "tipsAndFeedback": {
+             "tip": "",
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "correct": false,
+            "text": "<div>nach dem Fräsertyp</div>",
+            "tipsAndFeedback": {
+             "tip": "",
+             "chosenFeedback": "Der Fräsertyp hängt vom Werkstoff ab, nicht vom Spannmittel.",
+             "notChosenFeedback": ""
+            }
+           }
+          ],
+          "UI": {
+           "showSolutionButton": "Lösung anzeigen",
+           "tryAgainButton": "Nochmal",
+           "checkAnswerButton": "Prüfen",
+           "tipsLabel": "Tipp anzeigen",
+           "scoreBarLabel": "Du hast :num von :total Punkten",
+           "tipAvailable": "Tipp vorhanden",
+           "feedbackAvailable": "Rückmeldung vorhanden",
+           "readFeedback": "Rückmeldung lesen",
+           "wrongAnswer": "Falsche Antwort",
+           "correctAnswer": "Richtige Antwort",
+           "shouldCheck": "Hätte angekreuzt werden müssen",
+           "shouldNotCheck": "Hätte nicht angekreuzt werden dürfen",
+           "noInput": "Bitte erst antworten, dann die Lösung ansehen",
+           "submitAnswerButton": "Abgeben",
+           "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+           "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+           "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+          },
+          "question": "<p>Wonach wählst du das Spannmittel aus? (Mehrere Antworten möglich)</p>",
+          "behaviour": {
+           "enableRetry": true,
+           "enableSolutionsButton": true,
+           "singlePoint": true,
+           "randomAnswers": true,
+           "showSolutionsRequiresInput": true,
+           "type": "multi",
+           "confirmCheckDialog": false,
+           "confirmRetryDialog": false,
+           "autoCheck": false,
+           "passPercentage": 100,
+           "showScorePoints": true,
+           "enableCheckButton": true
+          },
+          "confirmCheck": {
+           "header": "Finish ?",
+           "body": "Willst du wirklich abgeben?",
+           "cancelLabel": "Abbrechen",
+           "confirmLabel": "Fertig"
+          },
+          "confirmRetry": {
+           "header": "Nochmal?",
+           "body": "Willst du wirklich von vorn beginnen?",
+           "cancelLabel": "Abbrechen",
+           "confirmLabel": "Bestätigen"
+          },
+          "overallFeedback": [
+           {
+            "from": 0,
+            "to": 100,
+            "feedback": "Du hast @score von @total Punkten."
+           }
+          ]
+         },
+         "subContentId": "1464d50e-7577-485f-946c-e656901e96ae",
+         "metadata": {
+          "contentType": "Multiple Choice",
+          "license": "U",
+          "title": "Spannmittel"
+         }
+        },
+        "useSeparator": "auto"
+       }
+      ]
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Virtual Tour 360°",
+     "bibliothek": "H5P.ThreeImage 0.5",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/tour_fraese.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/tour_drehmaschine.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "threeImage": {
+       "scenes": [
+        {
+         "sceneId": 0,
+         "sceneType": "360",
+         "showBackButton": false,
+         "scenesrc": {
+          "path": "images/tour_fraese.jpg",
+          "mime": "image/jpeg",
+          "width": 2048,
+          "height": 1024,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "scenename": "Fräsmaschine",
+         "scenedescription": "",
+         "cameraStartPosition": "5.9735,-0.1512",
+         "interactions": [
+          {
+           "interactionpos": "6.1190,0.0910",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Spindelstock</strong></p><p>Er fährt in der Y-Achse nach vorn und hinten und trägt den Vertikal-Fräskopf.</p>"
+            },
+            "subContentId": "f9f1ba0d-8616-437f-9777-01b717e74ede",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Spindelstock"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "5.6773,0.0248",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Kommandostation</strong></p><p>Hier bedienst du die Maschine über die CNC-Steuerung.</p>"
+            },
+            "subContentId": "4aeeb164-69f5-4b46-bce0-24e97c7f5618",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Kommandostation"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "5.9775,-0.2142",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Maschinenschraubstock</strong></p><p>Darin ist die Grundplatte gespannt.</p>"
+            },
+            "subContentId": "97fff645-503c-4e11-a960-892545a8facb",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Maschinenschraubstock"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "6.2599,-0.1942",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Schaltschrank</strong></p><p>Mit dem Hauptschalter schaltest du die Maschine stromlos.</p>"
+            },
+            "subContentId": "91e3deaf-4329-4858-b386-9f06ffef25f2",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Schaltschrank"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "0.7719,-0.0668",
+           "action": {
+            "library": "H5P.GoToScene 0.1",
+            "params": {
+             "nextSceneId": 1
+            },
+            "subContentId": "4240cd92-7330-4147-84d4-09ee057b940a",
+            "metadata": {
+             "contentType": "Go To Scene",
+             "license": "U",
+             "title": "Zur Drehmaschine"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          }
+         ]
+        },
+        {
+         "sceneId": 1,
+         "sceneType": "360",
+         "showBackButton": true,
+         "scenesrc": {
+          "path": "images/tour_drehmaschine.jpg",
+          "mime": "image/jpeg",
+          "width": 2048,
+          "height": 1024,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "scenename": "Drehmaschine",
+         "scenedescription": "",
+         "cameraStartPosition": "0.0440,-0.2163",
+         "interactions": [
+          {
+           "interactionpos": "6.1112,-0.1736",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Spannfutter</strong></p><p>Es spannt das Werkstück und nimmt es bei der Drehung mit.</p>"
+            },
+            "subContentId": "26f12927-6f96-4f25-b2d4-618efecd865e",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Spannfutter"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "0.3783,-0.1808",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Reitstock</strong></p><p>Er stützt lange Werkstücke mit der Zentrierspitze ab.</p>"
+            },
+            "subContentId": "4b6521dd-f039-4945-8e8c-5b3a22bf0cb0",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Reitstock"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "0.0882,-0.3428",
+           "action": {
+            "library": "H5P.AdvancedText 1.1",
+            "params": {
+             "text": "<p><strong>Schlosskasten</strong></p><p>Mit dem großen Handrad fährst du den Bettschlitten von Hand.</p>"
+            },
+            "subContentId": "b96089d5-96ad-4914-bd55-7489ef643644",
+            "metadata": {
+             "contentType": "Text",
+             "license": "U",
+             "title": "Schlosskasten"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          },
+          {
+           "interactionpos": "5.0050,-0.0576",
+           "action": {
+            "library": "H5P.GoToScene 0.1",
+            "params": {
+             "nextSceneId": 0
+            },
+            "subContentId": "22d2ae67-855c-4679-b1de-b5c7e9a8b92b",
+            "metadata": {
+             "contentType": "Go To Scene",
+             "license": "U",
+             "title": "Zur Fräsmaschine"
+            }
+           },
+           "label": {
+            "showLabel": "inherit",
+            "labelPosition": "inherit"
+           }
+          }
+         ]
+        }
+       ],
+       "startSceneId": 0
+      },
+      "behaviour": {
+       "sceneRenderingQuality": "high",
+       "label": {
+        "showLabel": true,
+        "labelPosition": "right"
+       }
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Iframe Embedder",
+     "bibliothek": "H5P.IFrameEmbed 1.0",
+     "dateien": [],
+     "inhalt": {
+      "width": "100%",
+      "height": "400px",
+      "minWidth": "300px",
+      "source": "https://www.youtube-nocookie.com/embed/VIDEO-ID",
+      "resizeSupported": true
+     }
+    }
+   ]
+  },
+  {
+   "name": "Bilder und Hotspots",
+   "inhalte": [
+    {
+     "typ": "h5p",
+     "name": "Image Hotspots",
+     "bibliothek": "H5P.ImageHotspots 1.10",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/fraesmaschine_hotspots.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/hotspot_klein.png",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "image": {
+       "path": "images/fraesmaschine_hotspots.jpg",
+       "mime": "image/png",
+       "copyright": {
+        "license": "U"
+       },
+       "width": 1000,
+       "height": 585
+      },
+      "backgroundImageAltText": "sicherheit",
+      "hotspots": [
+       {
+        "position": {
+         "x": 67.86,
+         "y": 44.63
+        },
+        "alwaysFullscreen": false,
+        "header": "Hauptschalter",
+        "content": [
+         {
+          "library": "H5P.Text 1.1",
+          "params": {
+           "text": "<p><strong>Hauptschalter</strong></p><p>Der Hauptschalter am Schaltschrank schaltet die ganze Maschine <strong>stromlos</strong>, z. B. vor Wartungsarbeiten.</p>"
+          },
+          "subContentId": "e40849f2-5dbd-4504-945d-4e3e748d2a07",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Hauptschalter"
+          }
+         }
+        ]
+       },
+       {
+        "position": {
+         "x": 39.64,
+         "y": 27.2
+        },
+        "alwaysFullscreen": false,
+        "header": "NOT-HALT",
+        "content": [
+         {
+          "library": "H5P.Text 1.1",
+          "params": {
+           "text": "<p><strong>NOT-HALT</strong></p><p>Der rote NOT-HALT stoppt im Notfall <strong>sofort alle Bewegungen</strong> der Maschine.</p>"
+          },
+          "subContentId": "7dfc952d-8504-4e74-95b6-6273f16f584d",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "NOT-HALT"
+          }
+         }
+        ]
+       },
+       {
+        "position": {
+         "x": 69.07,
+         "y": 51.95
+        },
+        "alwaysFullscreen": false,
+        "header": "Schutzbrille tragen",
+        "content": [
+         {
+          "library": "H5P.Text 1.1",
+          "params": {
+           "text": "<p><strong>Schutzbrille tragen</strong></p><p>Das blaue Gebotszeichen heißt: <strong>Schutzbrille tragen</strong>. Späne können ins Auge fliegen.</p>"
+          },
+          "subContentId": "51f579c0-56a2-4111-b458-982fca3d5105",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Schutzbrille tragen"
+          }
+         }
+        ]
+       },
+       {
+        "position": {
+         "x": 66.43,
+         "y": 51.34
+        },
+        "alwaysFullscreen": false,
+        "header": "Warnung vor elektrischer Spannung",
+        "content": [
+         {
+          "library": "H5P.Text 1.1",
+          "params": {
+           "text": "<p><strong>Warnung vor elektrischer Spannung</strong></p><p>Im Schaltschrank liegen 400 Volt an. Öffnen darf ihn <strong>nur eine Elektrofachkraft</strong>.</p>"
+          },
+          "subContentId": "51f7e2a3-ac79-4dab-a21f-877a6d49f79e",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Warnung vor elektrischer Spannung"
+          }
+         }
+        ]
+       },
+       {
+        "position": {
+         "x": 25.14,
+         "y": 82.56
+        },
+        "alwaysFullscreen": false,
+        "header": "Gefahrenbereich",
+        "content": [
+         {
+          "library": "H5P.Text 1.1",
+          "params": {
+           "text": "<p><strong>Gefahrenbereich</strong></p><p>Die gelb-schwarze Markierung am Boden zeigt den <strong>Gefahrenbereich</strong> der Maschine.</p>"
+          },
+          "subContentId": "799433d6-9ea9-49f2-8ece-f0f97a953297",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Gefahrenbereich"
+          }
+         }
+        ]
+       },
+       {
+        "position": {
+         "x": 48.79,
+         "y": 52.68
+        },
+        "alwaysFullscreen": false,
+        "header": "Werkstück spannen",
+        "content": [
+         {
+          "library": "H5P.Text 1.1",
+          "params": {
+           "text": "<p><strong>Werkstück spannen</strong></p><p>Spanne das Werkstück fest und sauber im Maschinenschraubstock. <strong>Entgrate</strong> es vorher.</p>"
+          },
+          "subContentId": "166f851c-21a4-41eb-aa0a-ff2243b90409",
+          "metadata": {
+           "contentType": "Text",
+           "license": "U",
+           "title": "Werkstück spannen"
+          }
+         }
+        ]
+       }
+      ],
+      "hotspotNumberLabel": "Hotspot Nr. #num",
+      "closeButtonLabel": "Schließen",
+      "iconType": "image",
+      "icon": "plus",
+      "color": "#981d99",
+      "containerHeaderText": "",
+      "iconImage": {
+       "path": "images/hotspot_klein.png",
+       "mime": "image/png",
+       "width": 128,
+       "height": 128,
+       "copyright": {
+        "license": "U"
+       }
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Find the Hotspot",
+     "bibliothek": "H5P.ImageHotspotQuestion 1.8",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "imageHotspotQuestion": {
+       "backgroundImageSettings": {
+        "path": "images/fraesmaschine_3d.jpg",
+        "mime": "image/jpeg",
+        "width": 1000,
+        "height": 585,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "hotspotSettings": {
+        "hotspot": [
+         {
+          "userSettings": {
+           "correct": true,
+           "feedbackText": "Richtig! Mit dem Hauptschalter am Schaltschrank schaltest du die ganze Maschine stromlos."
+          },
+          "computedSettings": {
+           "x": 65.85714285714286,
+           "y": 41.21951219512195,
+           "width": 4.0,
+           "height": 6.829268292682928,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": false,
+           "feedbackText": "Das ist der NOT-HALT an der Kommandostation. Er stoppt im Notfall alle Bewegungen, schaltet die Maschine aber nicht stromlos."
+          },
+          "computedSettings": {
+           "x": 37.64285714285714,
+           "y": 23.78048780487805,
+           "width": 4.0,
+           "height": 6.829268292682928,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": false,
+           "feedbackText": "Das ist der Bildschirm der CNC-Steuerung."
+          },
+          "computedSettings": {
+           "x": 34.0,
+           "y": 21.463414634146343,
+           "width": 4.0,
+           "height": 6.829268292682928,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": false,
+           "feedbackText": "Das ist das Typenschild mit den Kenndaten der Maschine."
+          },
+          "computedSettings": {
+           "x": 60.642857142857146,
+           "y": 19.75609756097561,
+           "width": 4.0,
+           "height": 6.829268292682928,
+           "figure": "circle"
+          }
+         }
+        ],
+        "taskDescription": "Klicke auf den Hauptschalter der Fräsmaschine.",
+        "noneSelectedFeedback": "Daneben. Such den Schalter, der die ganze Maschine stromlos schaltet.",
+        "showFeedbackAsPopup": true,
+        "l10n": {
+         "retryText": "Nochmal",
+         "closeText": "Schließen"
+        }
+       }
+      },
+      "scoreBarLabel": "Du hast :num von :total Punkten",
+      "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Find Multiple Hotspots",
+     "bibliothek": "H5P.ImageMultipleHotspotQuestion 1.0",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/drehmaschine_3d.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "imageMultipleHotspotQuestion": {
+       "backgroundImageSettings": {
+        "questionTitle": "Finde alle drei Handräder der Drehmaschine",
+        "backgroundImage": {
+         "path": "images/drehmaschine_3d.jpg",
+         "mime": "image/jpeg",
+         "width": 1000,
+         "height": 585,
+         "copyright": {
+          "license": "U"
+         }
+        }
+       },
+       "hotspotSettings": {
+        "hotspot": [
+         {
+          "userSettings": {
+           "correct": true,
+           "feedbackText": "Gefunden: das Handrad am Schlosskasten. Damit fährst du den Bettschlitten."
+          },
+          "computedSettings": {
+           "x": 42.42857142857142,
+           "y": 63.41463414634147,
+           "width": 4.285714285714286,
+           "height": 7.317073170731707,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": true,
+           "feedbackText": "Gefunden: das Handrad des Planschlittens."
+          },
+          "computedSettings": {
+           "x": 46.07142857142857,
+           "y": 51.341463414634156,
+           "width": 4.285714285714286,
+           "height": 7.317073170731707,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": true,
+           "feedbackText": "Gefunden: das Handrad am Reitstock. Damit bewegst du die Pinole."
+          },
+          "computedSettings": {
+           "x": 82.57142857142858,
+           "y": 45.487804878048784,
+           "width": 4.285714285714286,
+           "height": 7.317073170731707,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": false,
+           "feedbackText": "Das ist ein Wahlhebel für die Drehzahl, kein Handrad."
+          },
+          "computedSettings": {
+           "x": 14.714285714285715,
+           "y": 27.5609756097561,
+           "width": 4.285714285714286,
+           "height": 7.317073170731707,
+           "figure": "circle"
+          }
+         },
+         {
+          "userSettings": {
+           "correct": false,
+           "feedbackText": "Das ist das Spannfutter."
+          },
+          "computedSettings": {
+           "x": 30.642857142857142,
+           "y": 36.951219512195124,
+           "width": 4.285714285714286,
+           "height": 7.317073170731707,
+           "figure": "circle"
+          }
+         }
+        ],
+        "taskDescription": "Finde alle drei Handräder der Drehmaschine.",
+        "hotspotName": "Handräder",
+        "noneSelectedFeedback": "Du hast nichts ausgewählt!",
+        "alreadySelectedFeedback": "Das hast du schon gefunden."
+       }
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Image Juxtaposition",
+     "bibliothek": "H5P.ImageJuxtaposition 1.5",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/rohteil.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/grundplatte.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "imageBefore": {
+       "labelBefore": "Rohteil (gesägt)",
+       "imageBefore": {
+        "library": "H5P.Image 1.1",
+        "params": {
+         "contentName": "Bild",
+         "file": {
+          "path": "images/rohteil.jpg",
+          "mime": "image/jpeg",
+          "width": 900,
+          "height": 600,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Rohteil aus Aluminium",
+         "decorative": false,
+         "expandImage": "Bild vergrößern",
+         "minimizeImage": "Bild verkleinern"
+        },
+        "subContentId": "d70ea113-a64c-4356-b96e-c3c593bf046c",
+        "metadata": {
+         "contentType": "Image",
+         "license": "U",
+         "title": "Rohteil aus Aluminium"
+        }
+       }
+      },
+      "imageAfter": {
+       "labelAfter": "Grundplatte (gefräst)",
+       "imageAfter": {
+        "library": "H5P.Image 1.1",
+        "params": {
+         "contentName": "Bild",
+         "file": {
+          "path": "images/grundplatte.jpg",
+          "mime": "image/jpeg",
+          "width": 900,
+          "height": 600,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Gefräste Grundplatte mit Tasche und Bohrungen",
+         "decorative": false,
+         "expandImage": "Bild vergrößern",
+         "minimizeImage": "Bild verkleinern"
+        },
+        "subContentId": "ef4a63c8-75f8-4083-a784-b9f479200628",
+        "metadata": {
+         "contentType": "Image",
+         "license": "U",
+         "title": "Gefräste Grundplatte mit Tasche und Bohrungen"
+        }
+       }
+      },
+      "behavior": {
+       "startingPosition": 50,
+       "sliderOrientation": "horizontal"
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Image Slider",
+     "bibliothek": "H5P.ImageSlider 1.1",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/schaftfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/walzenstirnfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/scheibenfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/tnutenfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/spiralbohrer.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/drehmeissel.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "imageSlides": [
+       {
+        "library": "H5P.ImageSlide 1.1",
+        "params": {
+         "image": {
+          "library": "H5P.Image 1.1",
+          "params": {
+           "contentName": "Bild",
+           "file": {
+            "path": "images/schaftfraeser.jpg",
+            "mime": "image/jpeg",
+            "width": 900,
+            "height": 600,
+            "copyright": {
+             "license": "U"
+            }
+           },
+           "alt": "Schaftfräser – für Taschen, Nuten und Absätze",
+           "decorative": false,
+           "expandImage": "Bild vergrößern",
+           "minimizeImage": "Bild verkleinern"
+          },
+          "subContentId": "3bd2635a-c735-4fbe-8fde-d48dea3e6f70",
+          "metadata": {
+           "contentType": "Image",
+           "license": "U",
+           "title": "Schaftfräser – für Taschen, Nuten und Absätze"
+          }
+         }
+        },
+        "subContentId": "e8802290-9864-4a08-8bb3-907b959b4951",
+        "metadata": {
+         "contentType": "Image Slide",
+         "license": "U",
+         "title": "Schaftfräser"
+        }
+       },
+       {
+        "library": "H5P.ImageSlide 1.1",
+        "params": {
+         "image": {
+          "library": "H5P.Image 1.1",
+          "params": {
+           "contentName": "Bild",
+           "file": {
+            "path": "images/walzenstirnfraeser.jpg",
+            "mime": "image/jpeg",
+            "width": 900,
+            "height": 600,
+            "copyright": {
+             "license": "U"
+            }
+           },
+           "alt": "Walzenstirnfräser – für Planflächen und Absätze (Stirn-Umfangsfräsen)",
+           "decorative": false,
+           "expandImage": "Bild vergrößern",
+           "minimizeImage": "Bild verkleinern"
+          },
+          "subContentId": "8223d41e-9b6a-4032-82c5-e9e91f9f067a",
+          "metadata": {
+           "contentType": "Image",
+           "license": "U",
+           "title": "Walzenstirnfräser – für Planflächen und Absätze (Stirn-Umfangsfräsen)"
+          }
+         }
+        },
+        "subContentId": "ae5f0804-7d47-45e4-8c7b-353851bfd98b",
+        "metadata": {
+         "contentType": "Image Slide",
+         "license": "U",
+         "title": "Walzenstirnfräser"
+        }
+       },
+       {
+        "library": "H5P.ImageSlide 1.1",
+        "params": {
+         "image": {
+          "library": "H5P.Image 1.1",
+          "params": {
+           "contentName": "Bild",
+           "file": {
+            "path": "images/scheibenfraeser.jpg",
+            "mime": "image/jpeg",
+            "width": 900,
+            "height": 600,
+            "copyright": {
+             "license": "U"
+            }
+           },
+           "alt": "Scheibenfräser – für Nuten",
+           "decorative": false,
+           "expandImage": "Bild vergrößern",
+           "minimizeImage": "Bild verkleinern"
+          },
+          "subContentId": "8d660e4c-d210-4f20-985b-6b5ed0b980e4",
+          "metadata": {
+           "contentType": "Image",
+           "license": "U",
+           "title": "Scheibenfräser – für Nuten"
+          }
+         }
+        },
+        "subContentId": "755624f2-51d1-4642-b5c9-a6f4f732ad1b",
+        "metadata": {
+         "contentType": "Image Slide",
+         "license": "U",
+         "title": "Scheibenfräser"
+        }
+       },
+       {
+        "library": "H5P.ImageSlide 1.1",
+        "params": {
+         "image": {
+          "library": "H5P.Image 1.1",
+          "params": {
+           "contentName": "Bild",
+           "file": {
+            "path": "images/tnutenfraeser.jpg",
+            "mime": "image/jpeg",
+            "width": 900,
+            "height": 600,
+            "copyright": {
+             "license": "U"
+            }
+           },
+           "alt": "T-Nutenfräser – für T-Nuten",
+           "decorative": false,
+           "expandImage": "Bild vergrößern",
+           "minimizeImage": "Bild verkleinern"
+          },
+          "subContentId": "bc3de376-79ec-4938-9a13-d38df966af84",
+          "metadata": {
+           "contentType": "Image",
+           "license": "U",
+           "title": "T-Nutenfräser – für T-Nuten"
+          }
+         }
+        },
+        "subContentId": "de75a89e-79de-4164-b1d7-159a924757f1",
+        "metadata": {
+         "contentType": "Image Slide",
+         "license": "U",
+         "title": "T-Nutenfräser"
+        }
+       },
+       {
+        "library": "H5P.ImageSlide 1.1",
+        "params": {
+         "image": {
+          "library": "H5P.Image 1.1",
+          "params": {
+           "contentName": "Bild",
+           "file": {
+            "path": "images/spiralbohrer.jpg",
+            "mime": "image/jpeg",
+            "width": 900,
+            "height": 600,
+            "copyright": {
+             "license": "U"
+            }
+           },
+           "alt": "Spiralbohrer – für Bohrungen",
+           "decorative": false,
+           "expandImage": "Bild vergrößern",
+           "minimizeImage": "Bild verkleinern"
+          },
+          "subContentId": "8be25b84-286e-4fe8-acbf-17539db6289d",
+          "metadata": {
+           "contentType": "Image",
+           "license": "U",
+           "title": "Spiralbohrer – für Bohrungen"
+          }
+         }
+        },
+        "subContentId": "0ae69572-7f7a-41f1-b9d9-c0acf200d65c",
+        "metadata": {
+         "contentType": "Image Slide",
+         "license": "U",
+         "title": "Spiralbohrer"
+        }
+       },
+       {
+        "library": "H5P.ImageSlide 1.1",
+        "params": {
+         "image": {
+          "library": "H5P.Image 1.1",
+          "params": {
+           "contentName": "Bild",
+           "file": {
+            "path": "images/drehmeissel.jpg",
+            "mime": "image/jpeg",
+            "width": 900,
+            "height": 600,
+            "copyright": {
+             "license": "U"
+            }
+           },
+           "alt": "Drehmeißel – zum Drehen, z. B. einer Welle mit Absatz",
+           "decorative": false,
+           "expandImage": "Bild vergrößern",
+           "minimizeImage": "Bild verkleinern"
+          },
+          "subContentId": "a8f18ca1-6ce1-476b-8fae-0e1b64171981",
+          "metadata": {
+           "contentType": "Image",
+           "license": "U",
+           "title": "Drehmeißel – zum Drehen, z. B. einer Welle mit Absatz"
+          }
+         }
+        },
+        "subContentId": "6f9b9e31-e50b-4759-82f7-6985b529d24e",
+        "metadata": {
+         "contentType": "Image Slide",
+         "license": "U",
+         "title": "Drehmeißel"
+        }
+       }
+      ],
+      "aspectRatioMode": "auto",
+      "aspectRatio": {
+       "aspectWidth": 4,
+       "aspectHeight": 3
+      },
+      "a11y": {
+       "nextSlide": "Nächstes Bild",
+       "prevSlide": "Vorheriges Bild",
+       "gotoSlide": "Gehe zu Bild %slide"
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Collage",
+     "bibliothek": "H5P.Collage 0.3",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/collage_fraese.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/schaftfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/grundplatte.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "collage": {
+       "template": "1-2",
+       "options": {
+        "heightRatio": 0.6,
+        "spacing": 0.3,
+        "frame": false
+       },
+       "clips": [
+        {
+         "image": {
+          "path": "images/collage_fraese.jpg",
+          "mime": "image/jpeg",
+          "width": 958,
+          "height": 575,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "scale": 1,
+         "offset": {
+          "left": 0,
+          "top": 0
+         },
+         "alt": "Universal-Werkzeugfräsmaschine"
+        },
+        {
+         "image": {
+          "path": "images/schaftfraeser.jpg",
+          "mime": "image/jpeg",
+          "width": 900,
+          "height": 600,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "scale": 1,
+         "offset": {
+          "left": 0,
+          "top": 0
+         },
+         "alt": "Schaftfräser"
+        },
+        {
+         "image": {
+          "path": "images/grundplatte.jpg",
+          "mime": "image/jpeg",
+          "width": 900,
+          "height": 600,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "scale": 1,
+         "offset": {
+          "left": 0,
+          "top": 0
+         },
+         "alt": "Fertige Grundplatte mit Tasche"
+        }
+       ]
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Guess the Answer",
+     "bibliothek": "H5P.GuessTheAnswer 1.5",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/spannfutter.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "solutionLabel": "Hier klicken für die Lösung",
+      "taskDescription": "<p>Wie heißt dieses Bauteil der Drehmaschine, und welche Aufgabe hat es?</p>\n",
+      "solutionText": "Spannfutter (Dreibackenfutter): Es spannt runde Werkstücke mittig und nimmt sie bei der Drehung mit.",
+      "media": {
+       "library": "H5P.Image 1.1",
+       "params": {
+        "contentName": "Bild",
+        "file": {
+         "path": "images/spannfutter.jpg",
+         "mime": "image/jpeg",
+         "width": 1000,
+         "height": 583,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "alt": "Ausschnitt einer Drehmaschine",
+        "decorative": false,
+        "expandImage": "Bild vergrößern",
+        "minimizeImage": "Bild verkleinern"
+       },
+       "subContentId": "3ab9cda5-a76c-42e7-9c8e-ebc242854e25",
+       "metadata": {
+        "contentType": "Image",
+        "license": "U",
+        "title": "Ausschnitt einer Drehmaschine"
+       }
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    }
+   ]
+  },
+  {
+   "name": "Lernen und Notizen",
+   "inhalte": [
+    {
+     "typ": "h5p",
+     "name": "Dialog Cards",
+     "bibliothek": "H5P.Dialogcards 1.9",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/schaftfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/walzenstirnfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/scheibenfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/tnutenfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/spiralbohrer.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/drehmeissel.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "title": "<p>Werkzeuge beim Zerspanen</p>\n",
+      "description": "<p>Welches Werkzeug ist das, und wofür nimmst du es? Dreh die Karte um.</p>\n",
+      "dialogs": [
+       {
+        "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+        "answer": "<p style=\"text-align: center;\"><strong>Schaftfräser</strong><br>für Taschen, Nuten und Absätze</p>",
+        "tips": {},
+        "image": {
+         "path": "images/schaftfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "imageAltText": "Schaftfräser"
+       },
+       {
+        "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+        "answer": "<p style=\"text-align: center;\"><strong>Walzenstirnfräser</strong><br>für Planflächen und Absätze (Stirn-Umfangsfräsen)</p>",
+        "tips": {},
+        "image": {
+         "path": "images/walzenstirnfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "imageAltText": "Walzenstirnfräser"
+       },
+       {
+        "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+        "answer": "<p style=\"text-align: center;\"><strong>Scheibenfräser</strong><br>für Nuten</p>",
+        "tips": {},
+        "image": {
+         "path": "images/scheibenfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "imageAltText": "Scheibenfräser"
+       },
+       {
+        "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+        "answer": "<p style=\"text-align: center;\"><strong>T-Nutenfräser</strong><br>für T-Nuten</p>",
+        "tips": {},
+        "image": {
+         "path": "images/tnutenfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "imageAltText": "T-Nutenfräser"
+       },
+       {
+        "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+        "answer": "<p style=\"text-align: center;\"><strong>Spiralbohrer</strong><br>für Bohrungen</p>",
+        "tips": {},
+        "image": {
+         "path": "images/spiralbohrer.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "imageAltText": "Spiralbohrer"
+       },
+       {
+        "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+        "answer": "<p style=\"text-align: center;\"><strong>Drehmeißel</strong><br>zum Drehen, z. B. einer Welle mit Absatz</p>",
+        "tips": {},
+        "image": {
+         "path": "images/drehmeissel.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "imageAltText": "Drehmeißel"
+       }
+      ],
+      "next": "Weiter",
+      "answer": "Umdrehen",
+      "prev": "Zurück",
+      "retry": "Nochmal",
+      "progressText": "Karte @card von @total",
+      "behaviour": {
+       "scaleTextNotCard": true,
+       "enableRetry": true,
+       "disableBackwardsNavigation": false,
+       "randomCards": false,
+       "maxProficiency": 5,
+       "quickProgression": false
+      },
+      "cardFrontLabel": "Vorderseite",
+      "cardBackLabel": "Rückseite",
+      "tipButtonLabel": "Tipp anzeigen",
+      "audioNotSupported": "Dein Browser kann diese Tondatei nicht abspielen.",
+      "mode": "normal",
+      "correctAnswer": "Gewusst!",
+      "incorrectAnswer": "Nicht gewusst",
+      "round": "Runde @round",
+      "cardsLeft": "Übrige Karten: @number",
+      "nextRound": "Weiter zu Runde @round",
+      "startOver": "Neu beginnen",
+      "showSummary": "Weiter",
+      "summary": "Zusammenfassung",
+      "summaryCardsRight": "Gewusste Karten:",
+      "summaryCardsWrong": "Nicht gewusste Karten:",
+      "summaryCardsNotShown": "Noch nicht gezeigte Karten:",
+      "summaryOverallScore": "Gesamtergebnis",
+      "summaryCardsCompleted": "Fertig gelernte Karten:",
+      "summaryCompletedRounds": "Abgeschlossene Runden:",
+      "summaryAllDone": "Super! Du hast alle @cards Karten @max-mal hintereinander gewusst!",
+      "confirmStartingOver": {
+       "header": "Neu beginnen?",
+       "body": "Dein Fortschritt geht verloren. Willst du wirklich neu beginnen?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Neu beginnen"
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Flashcards",
+     "bibliothek": "H5P.Flashcards 1.7",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/schaftfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/walzenstirnfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/scheibenfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/tnutenfraeser.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/spiralbohrer.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/drehmeissel.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "cards": [
+       {
+        "image": {
+         "path": "images/schaftfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "answer": "Schaftfräser",
+        "tip": "Für taschen, nuten und absätze",
+        "text": "Wie heißt dieses Werkzeug?"
+       },
+       {
+        "image": {
+         "path": "images/walzenstirnfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "answer": "Walzenstirnfräser",
+        "tip": "Für planflächen und absätze (stirn-umfangsfräsen)",
+        "text": "Wie heißt dieses Werkzeug?"
+       },
+       {
+        "image": {
+         "path": "images/scheibenfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "answer": "Scheibenfräser",
+        "tip": "Für nuten",
+        "text": "Wie heißt dieses Werkzeug?"
+       },
+       {
+        "image": {
+         "path": "images/tnutenfraeser.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "answer": "T-Nutenfräser",
+        "tip": "Für t-nuten",
+        "text": "Wie heißt dieses Werkzeug?"
+       },
+       {
+        "image": {
+         "path": "images/spiralbohrer.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "answer": "Spiralbohrer",
+        "tip": "Für bohrungen",
+        "text": "Wie heißt dieses Werkzeug?"
+       },
+       {
+        "image": {
+         "path": "images/drehmeissel.jpg",
+         "mime": "image/jpeg",
+         "width": 900,
+         "height": 600,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "answer": "Drehmeißel",
+        "tip": "Zum drehen, z. b. einer welle mit absatz",
+        "text": "Wie heißt dieses Werkzeug?"
+       }
+      ],
+      "progressText": "Karte @card von @total",
+      "next": "Weiter",
+      "previous": "Zurück",
+      "checkAnswerText": "Prüfen",
+      "showSolutionsRequiresInput": true,
+      "defaultAnswerText": "Deine Antwort",
+      "correctAnswerText": "Richtig",
+      "incorrectAnswerText": "Falsch",
+      "showSolutionText": "Richtige Antwort",
+      "results": "Ergebnis",
+      "ofCorrect": "@score von @total richtig",
+      "showResults": "Ergebnis anzeigen",
+      "answerShortText": "A:",
+      "retry": "Nochmal",
+      "caseSensitive": false,
+      "description": "Wie heißt dieses Werkzeug?",
+      "cardAnnouncement": "Falsch. Richtig wäre: @answer",
+      "correctAnswerAnnouncement": "@answer ist richtig.",
+      "pageAnnouncement": "Seite @current von @total",
+      "randomCards": false
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Summary",
+     "bibliothek": "H5P.Summary 1.10",
+     "dateien": [],
+     "inhalt": {
+      "intro": "Gegenlauf- und Gleichlauffräsen: Wähle jeweils die richtige Aussage.",
+      "summaries": [
+       {
+        "summary": [
+         "<p>Beim Gegenlauffräsen sind Schnitt- und Vorschubrichtung entgegengesetzt.</p>\n",
+         "<p>Beim Gegenlauffräsen sind Schnitt- und Vorschubrichtung gleich.</p>\n",
+         "<p>Beim Gegenlauffräsen steht der Fräser still.</p>\n"
+        ],
+        "tip": "",
+        "subContentId": "40c69459-9346-482a-bada-e0b287353954"
+       },
+       {
+        "summary": [
+         "<p>Für das Gleichlauffräsen braucht die Maschine eine spielfreie Vorschubspindel.</p>\n",
+         "<p>Beim Gleichlauffräsen ist Spiel in der Vorschubspindel egal.</p>\n",
+         "<p>Gleichlauffräsen geht nur an Drehmaschinen.</p>\n"
+        ],
+        "tip": "",
+        "subContentId": "d660dee9-4106-4f16-914f-f9cfeb8459d9"
+       },
+       {
+        "summary": [
+         "<p>Beim Gleichlauffräsen entsteht meist die bessere Oberfläche.</p>\n",
+         "<p>Beim Gleichlauffräsen entsteht immer eine raue Oberfläche.</p>\n"
+        ],
+        "tip": "",
+        "subContentId": "356fa924-70bc-4402-94a0-6e8b1d95f524"
+       }
+      ],
+      "solvedLabel": "Fortschritt:",
+      "scoreLabel": "Falsche Antworten:",
+      "resultLabel": "Dein Ergebnis",
+      "overallFeedback": [
+       {
+        "from": 0,
+        "to": 100,
+        "feedback": "Du hast @score von @total Aussagen (@percent %) richtig."
+       }
+      ],
+      "labelCorrect": "Richtig.",
+      "labelIncorrect": "Falsch! Versuch es nochmal.",
+      "labelCorrectAnswers": "Richtige Antworten.",
+      "tipButtonLabel": "Tipp anzeigen",
+      "scoreBarLabel": "Du hast :num von :total Punkten",
+      "progressText": "Fortschritt :num von :total",
+      "alternativeIncorrectLabel": "Falsch"
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Accordion",
+     "bibliothek": "H5P.Accordion 1.0",
+     "dateien": [],
+     "inhalt": {
+      "panels": [
+       {
+        "content": {
+         "library": "H5P.AdvancedText 1.1",
+         "params": {
+          "text": "<p>Wähle das wirtschaftlichste Fräsverfahren. Wähle den Fräsertyp <strong>W, N oder H</strong> passend zum Werkstoff. Nimm einen Fräser mit möglichst kleinem Außendurchmesser.</p>"
+         },
+         "subContentId": "0f5f6cbf-a4e5-41ba-96c1-46b88ca3c144",
+         "metadata": {
+          "contentType": "Text",
+          "license": "U",
+          "title": "Vor Beginn der Fräsarbeit"
+         }
+        },
+        "title": "Vor Beginn der Fräsarbeit"
+       },
+       {
+        "content": {
+         "library": "H5P.AdvancedText 1.1",
+         "params": {
+          "text": "<p>Achte beim Spannen unbedingt auf <strong>Sauberkeit</strong>. <strong>Entgrate</strong> das Werkstück vor dem Spannen. Wähle das Spannmittel nach Größe und Form des Werkstücks.</p>"
+         },
+         "subContentId": "2056367a-3448-4646-8330-f2898b6e87b4",
+         "metadata": {
+          "contentType": "Text",
+          "license": "U",
+          "title": "Spannen von Fräser und Werkstück"
+         }
+        },
+        "title": "Spannen von Fräser und Werkstück"
+       },
+       {
+        "content": {
+         "library": "H5P.AdvancedText 1.1",
+         "params": {
+          "text": "<p>Beobachte den Fräsvorgang <strong>ständig</strong>. Trage eine Schutzbrille.</p>"
+         },
+         "subContentId": "be0b35bd-90eb-4855-9342-a7d90b50710b",
+         "metadata": {
+          "contentType": "Text",
+          "license": "U",
+          "title": "Während des Fräsens"
+         }
+        },
+        "title": "Während des Fräsens"
+       },
+       {
+        "content": {
+         "library": "H5P.AdvancedText 1.1",
+         "params": {
+          "text": "<p>Bei automatischem Vorschub gilt diese Reihenfolge:</p><ol><li>Vorschub ausschalten</li><li>Frässpindel abschalten</li></ol><p><strong>Nie umgekehrt!</strong></p>"
+         },
+         "subContentId": "744a2f5e-3052-4ff5-b60e-b5f1342705e2",
+         "metadata": {
+          "contentType": "Text",
+          "license": "U",
+          "title": "Fräsvorgang unterbrechen"
+         }
+        },
+        "title": "Fräsvorgang unterbrechen"
+       }
+      ],
+      "hTag": "h2"
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Timeline",
+     "bibliothek": "H5P.Timeline 1.1",
+     "dateien": [],
+     "inhalt": {
+      "timeline": {
+       "headline": "Geschichte der Werkzeugmaschinen",
+       "text": "<div>Von der Dampfmaschinen-Zeit bis zur CNC-Steuerung.</div>",
+       "defaultZoomLevel": "0",
+       "language": "de",
+       "height": 600,
+       "date": [
+        {
+         "startDate": "1775,1,1",
+         "endDate": "1775,12,31",
+         "headline": "Zylinderbohrmaschine",
+         "text": "<p>John Wilkinson baut in England eine Bohrmaschine, mit der sich große Zylinder genau ausbohren lassen. Sie ist wichtig für James Watts Dampfmaschine.</p>",
+         "asset": {
+          "media": "",
+          "credit": "",
+          "caption": ""
+         }
+        },
+        {
+         "startDate": "1800,1,1",
+         "endDate": "1800,12,31",
+         "headline": "Leitspindeldrehmaschine",
+         "text": "<p>Henry Maudslay baut um 1800 eine Drehmaschine mit Leitspindel und Support. Damit lassen sich Gewinde genau und wiederholbar schneiden.</p>",
+         "asset": {
+          "media": "",
+          "credit": "",
+          "caption": ""
+         }
+        },
+        {
+         "startDate": "1818,1,1",
+         "endDate": "1818,12,31",
+         "headline": "Eine der ersten Fräsmaschinen",
+         "text": "<p>In den USA entsteht um 1818 eine der ersten Fräsmaschinen. Sie wird Eli Whitney zugeschrieben.</p>",
+         "asset": {
+          "media": "",
+          "credit": "",
+          "caption": ""
+         }
+        },
+        {
+         "startDate": "1862,1,1",
+         "endDate": "1862,12,31",
+         "headline": "Universalfräsmaschine",
+         "text": "<p>Joseph R. Brown stellt 1862 eine Universalfräsmaschine vor. Mit ihr lassen sich auch Wendelnuten, z. B. für Spiralbohrer, fräsen.</p>",
+         "asset": {
+          "media": "",
+          "credit": "",
+          "caption": ""
+         }
+        },
+        {
+         "startDate": "1952,1,1",
+         "endDate": "1952,12,31",
+         "headline": "Erste NC-Fräsmaschine",
+         "text": "<p>Am Massachusetts Institute of Technology (MIT) läuft 1952 eine der ersten numerisch gesteuerten Fräsmaschinen.</p>",
+         "asset": {
+          "media": "",
+          "credit": "",
+          "caption": ""
+         }
+        },
+        {
+         "startDate": "1975,1,1",
+         "endDate": "1979,12,31",
+         "headline": "CNC-Steuerungen",
+         "text": "<p>In den 1970er-Jahren kommen CNC-Steuerungen mit Mikroprozessor auf. Programme werden direkt an der Maschine eingegeben und gespeichert.</p>",
+         "asset": {
+          "media": "",
+          "credit": "",
+          "caption": ""
+         }
+        }
+       ],
+       "asset": {
+        "media": "",
+        "credit": "",
+        "caption": ""
+       }
+      }
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Cornell Notes",
+     "bibliothek": "H5P.Cornell 0.3",
+     "dateien": [],
+     "inhalt": {
+      "exerciseContent": {
+       "params": {
+        "visuals": {
+         "fit": true,
+         "controls": true
+        },
+        "playback": {
+         "autoplay": false,
+         "loop": false
+        },
+        "l10n": {
+         "name": "Video",
+         "loading": "Video wird geladen …",
+         "noPlayers": "Kein Player für dieses Videoformat gefunden.",
+         "noSources": "Dem Video fehlt die Quelle.",
+         "aborted": "Die Wiedergabe wurde abgebrochen.",
+         "networkFailure": "Netzwerkfehler.",
+         "cannotDecode": "Das Medium kann nicht abgespielt werden.",
+         "formatNotSupported": "Videoformat nicht unterstützt.",
+         "mediaEncrypted": "Medium verschlüsselt.",
+         "unknownError": "Unbekannter Fehler.",
+         "invalidYtId": "Ungültige YouTube-ID.",
+         "unknownYtId": "Video mit dieser YouTube-ID nicht gefunden.",
+         "restrictedYt": "Dieses Video darf nicht eingebettet werden."
+        },
+        "sources": [
+         {
+          "path": "https://www.youtube.com/watch?v=VIDEO-ID",
+          "mime": "video/YouTube",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ]
+       },
+       "library": "H5P.Video 1.6",
+       "metadata": {
+        "contentType": "Video",
+        "license": "U",
+        "title": "Gegenlauf- und Gleichlauffräsen"
+       },
+       "subContentId": "58aebaa8-ab32-43cf-a015-9b4613077b6d"
+      },
+      "notesFields": {
+       "recallTitle": "Stichworte",
+       "recallPlaceholder": "Fragen, Hauptgedanken und Stichworte zu deinen Notizen",
+       "notesTitle": "Notizen",
+       "notesPlaceholder": "Merkmale, Unterschiede, Beispiele aus dem Video",
+       "summaryTitle": "Zusammenfassung",
+       "summaryPlaceholder": "Fasse in zwei, drei Sätzen zusammen: Wann fräst du im Gleichlauf, wann im Gegenlauf?"
+      },
+      "a11y": {
+       "buttonFullscreenEnter": "Vollbild",
+       "buttonFullscreenExit": "Vollbild beenden",
+       "buttonToggleOpenNotes": "Notizen öffnen",
+       "buttonToggleCloseNotes": "Notizen schließen",
+       "notesOpened": "Die Ansicht zeigt jetzt deine Notizen.",
+       "notesClosed": "Die Ansicht zeigt jetzt die Übung."
+      },
+      "instructions": "<p>Sieh dir den Abschnitt zu Gegenlauf- und Gleichlauffräsen an (ab 6:30). Schreib rechts mit, links notierst du Stichworte. Vergiss die Zusammenfassung nicht!</p>\n"
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Chart",
+     "bibliothek": "H5P.Chart 1.2",
+     "dateien": [],
+     "inhalt": {
+      "graphMode": "barChart",
+      "listOfTypes": [
+       {
+        "value": 4775,
+        "color": "#981d99",
+        "fontColor": "#ffffff",
+        "text": "d = 10 mm"
+       },
+       {
+        "value": 2984,
+        "color": "#2b6cb0",
+        "fontColor": "#ffffff",
+        "text": "d = 16 mm"
+       },
+       {
+        "value": 1910,
+        "color": "#2f855a",
+        "fontColor": "#ffffff",
+        "text": "d = 25 mm"
+       },
+       {
+        "value": 1194,
+        "color": "#c05621",
+        "fontColor": "#ffffff",
+        "text": "d = 40 mm"
+       },
+       {
+        "value": 758,
+        "color": "#4a5568",
+        "fontColor": "#ffffff",
+        "text": "d = 63 mm"
+       }
+      ],
+      "figureDefinition": "Drehzahl n in 1/min bei v<sub>c</sub> = 150 m/min (n = v<sub>c</sub> · 1000 / (π · d))"
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Documentation Tool",
+     "bibliothek": "H5P.DocumentationTool 1.8",
+     "dateien": [],
+     "inhalt": {
+      "pagesList": [
+       {
+        "params": {
+         "elementList": [
+          {
+           "library": "H5P.Text 1.1",
+           "params": {
+            "text": "<h2>Wir fräsen die Grundplatte</h2><p>Mit diesem Assistenten planst du die Fertigung und hältst fest, wie es gelaufen ist. Am Ende kannst du alles als Dokument exportieren.</p>"
+           },
+           "subContentId": "55af2012-caed-442c-a211-c9d5612dc64e",
+           "metadata": {
+            "contentType": "Text",
+            "license": "U",
+            "title": "Text"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "1",
+            "requiredField": false,
+            "taskDescription": "<p>Werkstück und Werkstoff:</p>\n",
+            "placeholderText": "z. B. Grundplatte aus Aluminium",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "d8f651ee-566a-4e1c-b8ea-75911d1c8535",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Werkstück und Werkstoff:"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "1",
+            "requiredField": false,
+            "taskDescription": "<p>Datum:</p>\n",
+            "placeholderText": "TT.MM.JJJJ",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "cbe06221-7914-4c7c-ab16-7875a13a61d6",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Datum:"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "1",
+            "requiredField": false,
+            "taskDescription": "<p>Dein Name:</p>\n",
+            "placeholderText": "Name",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "81722fa7-84b3-4683-a5a1-452dcf55707c",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Dein Name:"
+           }
+          }
+         ],
+         "helpTextLabel": "Mehr lesen",
+         "helpText": "<p>Fülle die Felder aus und klicke dann auf „Weiter“.</p>"
+        },
+        "library": "H5P.StandardPage 1.5",
+        "subContentId": "cb7c6f5e-92d5-4b6f-8a2a-7a68c630b32f",
+        "metadata": {
+         "title": "Auftrag",
+         "license": "U",
+         "contentType": "Standard page"
+        }
+       },
+       {
+        "params": {
+         "description": "<p>Lege fest, was du bei diesem Auftrag erreichen willst, z. B. „Die Tasche hat das Maß 100 × 60 mm“.</p>",
+         "defineGoalText": "Ziel hinzufügen",
+         "definedGoalLabel": "Ziel",
+         "defineGoalPlaceholder": "Hier schreiben …",
+         "goalsAddedText": "Ziele:",
+         "specifyGoalText": "Genauer beschreiben",
+         "removeGoalText": "Entfernen",
+         "helpTextLabel": "Mehr lesen",
+         "helpText": "<p>Gute Ziele kann man überprüfen.</p>",
+         "goalDeletionConfirmation": {
+          "header": "Löschen bestätigen",
+          "message": "Willst du dieses Ziel wirklich löschen?",
+          "cancelLabel": "Abbrechen",
+          "confirmLabel": "Bestätigen"
+         }
+        },
+        "library": "H5P.GoalsPage 1.5",
+        "subContentId": "feaa5fdc-52d8-4208-9f82-201a0ee3e669",
+        "metadata": {
+         "title": "Ziele",
+         "license": "U",
+         "contentType": "Goals page"
+        }
+       },
+       {
+        "params": {
+         "elementList": [
+          {
+           "library": "H5P.Text 1.1",
+           "params": {
+            "text": "<h2>Arbeitsplan</h2>"
+           },
+           "subContentId": "54b4a6f0-08b8-4b7a-86cd-9803286753c5",
+           "metadata": {
+            "contentType": "Text",
+            "license": "U",
+            "title": "Text"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "1",
+            "requiredField": false,
+            "taskDescription": "<p>Spannmittel:</p>\n",
+            "placeholderText": "Hier schreiben",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "0e89fb58-204e-413d-9c87-d9442476c09c",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Spannmittel:"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "1",
+            "requiredField": false,
+            "taskDescription": "<p>Werkzeug (Fräsertyp W, N oder H):</p>\n",
+            "placeholderText": "Hier schreiben",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "a82a0121-048e-477a-b189-6e201f296149",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Werkzeug (Fräsertyp W, N oder H):"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "3",
+            "requiredField": false,
+            "taskDescription": "<p>Schnittwerte v<sub>c</sub>, n, v<sub>f</sub>:</p>\n",
+            "placeholderText": "Hier schreiben",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "07bdc169-dfd2-420f-b88e-b204a334f732",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Schnittwerte v<sub>c</sub>, n, v<sub>f</sub>:"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "10",
+            "requiredField": false,
+            "taskDescription": "<p>Arbeitsschritte in der richtigen Reihenfolge:</p>\n",
+            "placeholderText": "Hier schreiben",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "91ac3807-ad44-435c-bc0e-1d810f7ae013",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Arbeitsschritte in der richtigen Reihenfolge:"
+           }
+          }
+         ],
+         "helpTextLabel": "Mehr lesen",
+         "helpText": "<p>Denk an die Formeln: f = f<sub>z</sub> · z, n = v<sub>c</sub> / (d · π), v<sub>f</sub> = f · n.</p>"
+        },
+        "library": "H5P.StandardPage 1.5",
+        "subContentId": "e335d467-5426-4df0-98b2-301375375874",
+        "metadata": {
+         "title": "Planung",
+         "license": "U",
+         "contentType": "Standard page"
+        }
+       },
+       {
+        "params": {
+         "elementList": [
+          {
+           "library": "H5P.Text 1.1",
+           "params": {
+            "text": "<h2>Durchführung</h2><p>Beschreibe, wie die Fertigung gelaufen ist.</p>"
+           },
+           "subContentId": "a08cb62f-eaec-4f18-88c7-61abdf37234b",
+           "metadata": {
+            "contentType": "Text",
+            "license": "U",
+            "title": "Text"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "10",
+            "requiredField": false,
+            "taskDescription": "<p></p>\n",
+            "placeholderText": "Hier schreiben",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "f404ec5f-5654-41c7-9991-330228f3b1bf",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Ohne Titel"
+           }
+          }
+         ],
+         "helpTextLabel": "Mehr lesen",
+         "helpText": "<p>Notiere auch Probleme und wie du sie gelöst hast.</p>"
+        },
+        "library": "H5P.StandardPage 1.5",
+        "subContentId": "2c352147-7b85-4b6f-a7f0-ef2c61191861",
+        "metadata": {
+         "title": "Durchführung",
+         "license": "U",
+         "contentType": "Standard page"
+        }
+       },
+       {
+        "params": {
+         "elementList": [
+          {
+           "library": "H5P.Text 1.1",
+           "params": {
+            "text": "<h2>Prüfen</h2><p>Miss das fertige Werkstück und vergleiche mit der Zeichnung.</p>"
+           },
+           "subContentId": "18dd4109-770a-4abf-95fe-6d0f4e82385a",
+           "metadata": {
+            "contentType": "Text",
+            "license": "U",
+            "title": "Text"
+           }
+          },
+          {
+           "library": "H5P.TextInputField 1.2",
+           "params": {
+            "inputFieldSize": "10",
+            "requiredField": false,
+            "taskDescription": "<p></p>\n",
+            "placeholderText": "Hier schreiben",
+            "remainingChars": "Noch @chars Zeichen"
+           },
+           "subContentId": "315fcf53-7b0e-49d2-8dca-a011503ab16d",
+           "metadata": {
+            "contentType": "Text Input Field",
+            "license": "U",
+            "title": "Ohne Titel"
+           }
+          }
+         ],
+         "helpTextLabel": "Mehr lesen",
+         "helpText": "<p>Welche Maße stimmen, welche nicht? Woran lag es?</p>"
+        },
+        "library": "H5P.StandardPage 1.5",
+        "subContentId": "ef71e187-f550-458f-a362-1a2a7e8c24f2",
+        "metadata": {
+         "title": "Prüfen",
+         "license": "U",
+         "contentType": "Standard page"
+        }
+       },
+       {
+        "params": {
+         "description": "<p>Schätze ein, wie gut du deine Ziele erreicht hast.</p>",
+         "lowRating": "Nicht erreicht",
+         "midRating": "Teilweise erreicht",
+         "highRating": "Voll erreicht",
+         "noGoalsText": "Du hast noch keine Ziele festgelegt.",
+         "helpTextLabel": "Mehr lesen",
+         "helpText": "<p>Sei ehrlich zu dir selbst.</p>",
+         "legendHeader": "Mögliche Bewertungen:",
+         "goalHeader": "Ziele",
+         "ratingHeader": "Bewertung"
+        },
+        "library": "H5P.GoalsAssessmentPage 1.4",
+        "subContentId": "c8c9632a-ff31-41e6-bbe2-f9790e7c845c",
+        "metadata": {
+         "title": "Ziele bewerten",
+         "license": "U",
+         "contentType": "Goals assessment page"
+        }
+       },
+       {
+        "params": {
+         "description": "<p>Gut gemacht! Hier kannst du deine Dokumentation als Dokument erstellen.</p>",
+         "createDocumentLabel": "Dokument erstellen",
+         "selectAllTextLabel": "Gesamten Text markieren",
+         "exportTextLabel": "Text exportieren",
+         "helpTextLabel": "Mehr lesen",
+         "requiresInputErrorMessage": "Mindestens ein Pflichtfeld ist noch leer.",
+         "helpText": "<p>Klicke auf „Dokument erstellen“. In der Vorschau kannst du den Text kopieren oder exportieren.</p>",
+         "submitTextLabel": "Abgeben",
+         "submitSuccessTextLabel": "Dein Bericht wurde abgeschickt."
+        },
+        "library": "H5P.DocumentExportPage 1.5",
+        "subContentId": "2147676d-3bf9-467d-9332-4312c66e2699",
+        "metadata": {
+         "title": "Fertig",
+         "license": "U",
+         "contentType": "Document Export Page"
+        }
+       }
+      ],
+      "taskDescription": "Dokumentiere die Fertigung der Grundplatte!",
+      "i10n": {
+       "previousLabel": "Zurück",
+       "nextLabel": "Weiter",
+       "closeLabel": "Schließen"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Rechnen, Sprache, Ton",
+   "inhalte": [
+    {
+     "typ": "h5p",
+     "name": "Arithmetic Quiz",
+     "bibliothek": "H5P.ArithmeticQuiz 1.1",
+     "dateien": [],
+     "inhalt": {
+      "arithmeticType": "multiplication",
+      "maxQuestions": 10,
+      "UI": {
+       "score": "Punkte:",
+       "time": "Zeit: @time",
+       "resultPageHeader": "Geschafft!",
+       "go": "Los!",
+       "startButton": "Start",
+       "retryButton": "Nochmal",
+       "correctText": "Richtig",
+       "incorrectText": "Falsch. Richtig wäre :num",
+       "durationLabel": "Dauer in Stunden, Minuten und Sekunden.",
+       "humanizedQuestion": "Was ergibt :arithmetic?",
+       "plusOperator": "plus",
+       "subtractionOperator": "minus",
+       "multiplicationOperator": "mal",
+       "divisionOperator": "geteilt durch",
+       "slideOfTotal": "Folie :num von :total",
+       "humanizedEquation": "Was ist :item in der Gleichung :equation?",
+       "humanizedVariable": "Was ist :item?",
+       "equalitySign": "ist gleich"
+      },
+      "intro": "Kopfrechnen hilft dir beim Überschlagen von Drehzahl und Vorschub. Rechne die Malaufgaben so schnell du kannst!",
+      "quizType": "arithmetic",
+      "equationType": "intermediate",
+      "useFractions": false
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Complex Fill the Blanks",
+     "bibliothek": "H5P.AdvancedBlanks 1.2",
+     "dateien": [],
+     "inhalt": {
+      "content": {
+       "task": "<p>Fülle die Lücken aus. Bei typischen Fehlern bekommst du einen Hinweis.</p>\n",
+       "blanksText": "<p>Die Schnittgeschwindigkeit v<sub>c</sub> gibst du in ___________ an.</p>\n<p>Der Vorschub pro Zahn hat das Formelzeichen ___________.</p>\n<p>Beim Unterbrechen mit automatischem Vorschub schaltest du zuerst den ___________ aus.</p>\n<p>Für Aluminium wählst du einen Fräser vom Typ ___________.</p>\n",
+       "blanksList": [
+        {
+         "correctAnswerText": "m/min",
+         "incorrectAnswersList": [
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "mm/min",
+           "incorrectAnswerFeedback": "<div>mm/min ist die Einheit der Vorschubgeschwindigkeit v<sub>f</sub>.</div>\n"
+          },
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "1/min",
+           "incorrectAnswerFeedback": "<div>1/min ist die Einheit der Drehzahl n.</div>\n"
+          }
+         ]
+        },
+        {
+         "correctAnswerText": "fz/f z",
+         "incorrectAnswersList": [
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "f",
+           "incorrectAnswerFeedback": "<div>f ist der Vorschub pro Umdrehung. Es gilt f = f<sub>z</sub> · z.</div>\n"
+          },
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "vf",
+           "incorrectAnswerFeedback": "<div>v<sub>f</sub> ist die Vorschubgeschwindigkeit in mm/min.</div>\n"
+          }
+         ]
+        },
+        {
+         "correctAnswerText": "Vorschub",
+         "incorrectAnswersList": [
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "Spindel/Frässpindel/Arbeitsspindel",
+           "incorrectAnswerFeedback": "<div>Nie umgekehrt! Steht der Fräser, schiebt der Vorschub das Werkstück weiter gegen das Werkzeug.</div>\n"
+          }
+         ]
+        },
+        {
+         "correctAnswerText": "W",
+         "incorrectAnswersList": [
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "H",
+           "incorrectAnswerFeedback": "<div>Typ H hat einen großen Keilwinkel. Er ist für harte und zähharte Werkstoffe, z. B. legierte Stähle.</div>\n"
+          },
+          {
+           "showHighlight": false,
+           "highlight": "-1",
+           "incorrectAnswerText": "N",
+           "incorrectAnswerFeedback": "<div>Typ N ist für normalfeste Werkstoffe wie Baustahl und Gusseisen.</div>\n"
+          }
+         ]
+        }
+       ]
+      },
+      "overallFeedback": [
+       {
+        "from": 0,
+        "to": 50,
+        "feedback": "Lies die Hinweise und versuch es nochmal."
+       },
+       {
+        "from": 51,
+        "to": 99,
+        "feedback": "Fast geschafft!"
+       },
+       {
+        "from": 100,
+        "to": 100,
+        "feedback": "Alles richtig!"
+       }
+      ],
+      "behaviour": {
+       "mode": "typing",
+       "selectAlternatives": "alternatives",
+       "selectAlternativeRestriction": 5,
+       "spellingErrorBehaviour": "warn",
+       "caseSensitive": false,
+       "autoCheck": true,
+       "enableSolutionsButton": true,
+       "showSolutionsRequiresInput": true,
+       "enableRetry": true,
+       "enableCheckButton": true,
+       "confirmCheckDialog": false,
+       "confirmRetryDialog": false
+      },
+      "showSolutions": "Lösung anzeigen",
+      "tryAgain": "Nochmal",
+      "checkAnswer": "Prüfen",
+      "notFilledOut": "Fülle alle Lücken aus, um die Lösung zu sehen.",
+      "tipLabel": "Tipp",
+      "spellingMistakeWarning": "Prüfe die Schreibweise: @mistake",
+      "confirmCheck": {
+       "header": "Fertig?",
+       "body": "Willst du wirklich abgeben?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Fertig"
+      },
+      "confirmRetry": {
+       "header": "Nochmal?",
+       "body": "Willst du wirklich von vorn beginnen?",
+       "cancelLabel": "Abbrechen",
+       "confirmLabel": "Bestätigen"
+      },
+      "scoreBarLabel": "Du hast :num von :total Punkten",
+      "snippets": [],
+      "media": {
+       "disableImageZooming": false
+      },
+      "submitAnswer": "Abgeben"
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Dictation",
+     "bibliothek": "H5P.Dictation 1.3",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/satz1.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz1_langsam.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz2.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz2_langsam.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz3.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz3_langsam.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz4.mp3",
+       "ordner": "audios"
+      },
+      {
+       "pfad": "dateien/h5p/satz4_langsam.mp3",
+       "ordner": "audios"
+      }
+     ],
+     "inhalt": {
+      "sentences": [
+       {
+        "sample": [
+         {
+          "path": "audios/satz1.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "sampleAlternative": [
+         {
+          "path": "audios/satz1_langsam.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "text": "Die Arbeitsspindel dreht den Fräser."
+       },
+       {
+        "sample": [
+         {
+          "path": "audios/satz2.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "sampleAlternative": [
+         {
+          "path": "audios/satz2_langsam.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "text": "Der Frästisch fährt in der X-Achse."
+       },
+       {
+        "sample": [
+         {
+          "path": "audios/satz3.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "sampleAlternative": [
+         {
+          "path": "audios/satz3_langsam.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "text": "Zuerst den Vorschub ausschalten, dann die Frässpindel."
+       },
+       {
+        "sample": [
+         {
+          "path": "audios/satz4.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "sampleAlternative": [
+         {
+          "path": "audios/satz4_langsam.mp3",
+          "mime": "audio/mpeg",
+          "copyright": {
+           "license": "U"
+          }
+         }
+        ],
+        "text": "Vor dem Spannen wird das Werkstück entgratet."
+       }
+      ],
+      "overallFeedback": [
+       {
+        "from": 0,
+        "to": 50,
+        "feedback": "Hör nochmal genau hin."
+       },
+       {
+        "from": 51,
+        "to": 90,
+        "feedback": "Gut!"
+       },
+       {
+        "from": 91,
+        "to": 100,
+        "feedback": "Sehr gut!"
+       }
+      ],
+      "behaviour": {
+       "enableRetry": true,
+       "tries": 2,
+       "scoring": {
+        "ignorePunctuation": true,
+        "zeroMistakeMode": false,
+        "typoFactor": "50"
+       },
+       "textual": {
+        "wordSeparator": " ",
+        "overrideRTL": "auto",
+        "autosplit": true
+       },
+       "feedbackPresentation": {
+        "customTypoDisplay": true,
+        "alternateSolution": "first"
+       },
+       "enableSolutionsButton": true
+      },
+      "taskDescription": "<h3>Diktat: Fräsen</h3>\n<p>Klicke auf den Lautsprecher, hör dir den Satz an und schreib ihn auf. Mit der Schnecke hörst du ihn langsamer.</p>\n",
+      "media": {
+       "disableImageZooming": false
+      },
+      "l10n": {
+       "generalFeedback": "Du hast @total Fehler gemacht.",
+       "checkAnswer": "Prüfen",
+       "tryAgain": "Nochmal",
+       "showSolution": "Lösung anzeigen",
+       "audioNotSupported": "Dein Browser kann diese Tondatei nicht abspielen."
+      },
+      "a11y": {
+       "play": "Abspielen",
+       "playSlowly": "Langsam abspielen",
+       "triesLeft": "Noch @number Versuche",
+       "infinite": "unbegrenzt",
+       "enterText": "Schreib auf, was du gehört hast.",
+       "yourResult": "Du hast @score von @total Punkten",
+       "solution": "Lösung",
+       "sentence": "Satz",
+       "item": "Eintrag",
+       "correct": "richtig",
+       "wrong": "falsch",
+       "typo": "kleiner Fehler",
+       "missing": "fehlt",
+       "added": "zu viel",
+       "shouldHaveBeen": "Richtig wäre",
+       "point": "Punkt",
+       "points": "Punkte",
+       "period": "Punkt",
+       "exclamationPoint": "Ausrufezeichen",
+       "questionMark": "Fragezeichen",
+       "comma": "Komma",
+       "singleQuote": "Apostroph",
+       "doubleQuote": "Anführungszeichen",
+       "colon": "Doppelpunkt",
+       "semicolon": "Semikolon",
+       "plus": "plus",
+       "minus": "minus",
+       "asterisk": "Sternchen",
+       "forwardSlash": "Schrägstrich",
+       "or": "oder"
+      }
+     },
+     "beschreibung": "<p><small>Beispiel mit Testtönen statt gesprochener Sätze.</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Speak the Words",
+     "bibliothek": "H5P.SpeakTheWords 1.5",
+     "dateien": [],
+     "inhalt": {
+      "question": "Wie heißt die Baugruppe, die bei der Fräsmaschine den Fräser aufnimmt und dreht? Sprich die Antwort.",
+      "inputLanguage": "de-DE",
+      "l10n": {
+       "retryLabel": "Nochmal",
+       "showSolutionLabel": "Lösung anzeigen",
+       "speakLabel": "Zum Sprechen drücken",
+       "listeningLabel": "Ich höre zu …",
+       "correctAnswersText": "Richtige Antwort(en):",
+       "userAnswersText": "Deine Antwort wurde verstanden als:",
+       "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+       "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+       "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome.",
+       "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+       "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+      },
+      "acceptedAnswers": [
+       "Arbeitsspindel",
+       "die Arbeitsspindel",
+       "Frässpindel",
+       "die Frässpindel",
+       "Spindel"
+      ],
+      "incorrectAnswerText": "Leider falsch",
+      "correctAnswerText": "Richtig",
+      "media": {
+       "disableImageZooming": false
+      }
+     }
+    },
+    {
+     "typ": "h5p",
+     "name": "Speak the Words Set",
+     "bibliothek": "H5P.SpeakTheWordsSet 1.3",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/schaftfraeser.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "introduction": {
+       "showIntroPage": true,
+       "introductionImage": {
+        "path": "images/schaftfraeser.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "introductionTitle": "Mündlicher Kurztest Fräsen",
+       "introductionText": "<div>Drücke bei jeder Frage auf „Zum Sprechen drücken“ und sag die Antwort laut.</div>\n"
+      },
+      "questions": [
+       {
+        "params": {
+         "incorrectAnswerText": "Leider falsch",
+         "correctAnswerText": "Richtig",
+         "inputLanguage": "de-DE",
+         "l10n": {
+          "retryLabel": "Nochmal",
+          "showSolutionLabel": "Lösung anzeigen",
+          "speakLabel": "Zum Sprechen drücken",
+          "listeningLabel": "Ich höre zu …",
+          "correctAnswersText": "Richtige Antwort(en):",
+          "userAnswersText": "Deine Antwort wurde verstanden als:",
+          "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+          "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+          "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome."
+         },
+         "question": "In welcher Achse fährt der Frästisch?",
+         "acceptedAnswers": [
+          "X",
+          "X-Achse",
+          "X Achse",
+          "in der X-Achse",
+          "in der X Achse",
+          "ix"
+         ]
+        },
+        "library": "H5P.SpeakTheWords 1.5",
+        "subContentId": "5a9f5195-dff5-47f5-9413-34cfb1e5830c",
+        "metadata": {
+         "contentType": "Speak the Words",
+         "license": "U",
+         "title": "In welcher Achse fährt der Frästisch?"
+        }
+       },
+       {
+        "params": {
+         "incorrectAnswerText": "Leider falsch",
+         "correctAnswerText": "Richtig",
+         "inputLanguage": "de-DE",
+         "l10n": {
+          "retryLabel": "Nochmal",
+          "showSolutionLabel": "Lösung anzeigen",
+          "speakLabel": "Zum Sprechen drücken",
+          "listeningLabel": "Ich höre zu …",
+          "correctAnswersText": "Richtige Antwort(en):",
+          "userAnswersText": "Deine Antwort wurde verstanden als:",
+          "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+          "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+          "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome."
+         },
+         "question": "Was schaltest du beim Unterbrechen zuerst aus?",
+         "acceptedAnswers": [
+          "Vorschub",
+          "den Vorschub",
+          "zuerst den Vorschub"
+         ]
+        },
+        "library": "H5P.SpeakTheWords 1.5",
+        "subContentId": "d9e581c1-a04a-4b59-b821-77ff72577c0e",
+        "metadata": {
+         "contentType": "Speak the Words",
+         "license": "U",
+         "title": "Was schaltest du beim Unterbrechen zuerst aus?"
+        }
+       },
+       {
+        "params": {
+         "incorrectAnswerText": "Leider falsch",
+         "correctAnswerText": "Richtig",
+         "inputLanguage": "de-DE",
+         "l10n": {
+          "retryLabel": "Nochmal",
+          "showSolutionLabel": "Lösung anzeigen",
+          "speakLabel": "Zum Sprechen drücken",
+          "listeningLabel": "Ich höre zu …",
+          "correctAnswersText": "Richtige Antwort(en):",
+          "userAnswersText": "Deine Antwort wurde verstanden als:",
+          "noSound": "Ich habe dich nicht gehört. Ist dein Mikrofon eingeschaltet?",
+          "unsupportedBrowserHeader": "Dein Browser unterstützt keine Spracherkennung.",
+          "unsupportedBrowserDetails": "Versuche es mit einem Browser wie Chrome."
+         },
+         "question": "Mit welchem Werkzeug fräst du eine Tasche?",
+         "acceptedAnswers": [
+          "Schaftfräser",
+          "mit dem Schaftfräser",
+          "mit einem Schaftfräser",
+          "einem Schaftfräser"
+         ]
+        },
+        "library": "H5P.SpeakTheWords 1.5",
+        "subContentId": "321b4663-6fb1-414e-a104-a73bbfba0005",
+        "metadata": {
+         "contentType": "Speak the Words",
+         "license": "U",
+         "title": "Mit welchem Werkzeug fräst du eine Tasche?"
+        }
+       }
+      ],
+      "overallFeedback": [
+       {
+        "from": 0,
+        "to": 50,
+        "feedback": "Übe die Begriffe nochmal."
+       },
+       {
+        "from": 51,
+        "to": 99,
+        "feedback": "Gut!"
+       },
+       {
+        "from": 100,
+        "to": 100,
+        "feedback": "Super, alles richtig!"
+       }
+      ],
+      "l10n": {
+       "introductionButtonLabel": "Los geht’s!",
+       "solutionScreenResultsLabel": "Dein Ergebnis:",
+       "showSolutionsButtonLabel": "Lösung anzeigen",
+       "retryButtonLabel": "Nochmal",
+       "nextQuestionAriaLabel": "Nächste Frage",
+       "previousQuestionAriaLabel": "Vorherige Frage",
+       "navigationBarTitle": "Folie :num",
+       "answeredSlideAriaLabel": "Beantwortet",
+       "activeSlideAriaLabel": "Aktuell"
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Audio Recorder",
+     "bibliothek": "H5P.AudioRecorder 1.0",
+     "dateien": [],
+     "inhalt": {
+      "l10n": {
+       "recordAnswer": "Aufnehmen",
+       "pause": "Pause",
+       "continue": "Weiter",
+       "download": "Herunterladen",
+       "done": "Fertig",
+       "retry": "Nochmal",
+       "microphoneNotSupported": "Mikrofon wird nicht unterstützt. Nutze einen Browser, der Mikrofonaufnahmen erlaubt.",
+       "microphoneInaccessible": "Kein Zugriff auf das Mikrofon. Erlaube dem Browser das Mikrofon.",
+       "insecureNotAllowed": "Der Browser erlaubt das Mikrofon nur auf HTTPS-Seiten. Bitte wende dich an deine Lehrkraft.",
+       "statusReadyToRecord": "Drücke unten auf „Aufnehmen“, um deine Antwort aufzunehmen.",
+       "statusRecording": "Aufnahme läuft …",
+       "statusPaused": "Aufnahme pausiert. Drücke „Weiter“, um weiter aufzunehmen.",
+       "statusFinishedRecording": "Deine Antwort ist aufgenommen. Hör sie dir unten an.",
+       "downloadRecording": "Lade die Aufnahme herunter oder nimm sie neu auf.",
+       "retryDialogHeaderText": "Neu aufnehmen?",
+       "retryDialogBodyText": "Mit „Nochmal“ geht deine Aufnahme verloren.",
+       "retryDialogConfirmText": "Nochmal",
+       "retryDialogCancelText": "Abbrechen",
+       "statusCantCreateTheAudioFile": "Die Tondatei konnte nicht erstellt werden."
+      },
+      "title": "Erkläre in eigenen Worten: Warum schaltest du beim Unterbrechen zuerst den Vorschub aus und erst dann die Frässpindel?"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Umfragen und Typ-Tests",
+   "inhalte": [
+    {
+     "typ": "h5p",
+     "name": "Personality Quiz",
+     "bibliothek": "H5P.PersonalityQuiz 1.0",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/drehmaschine_3d.jpg",
+       "ordner": "images"
+      },
+      {
+       "pfad": "dateien/h5p/kommandostation.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "titleScreen": {
+       "title": {
+        "display": true,
+        "text": "Welcher Zerspanungs-Typ bist du?"
+       },
+       "image": {
+        "file": {
+         "path": "images/drehmaschine_3d.jpg",
+         "mime": "image/jpeg",
+         "width": 1000,
+         "height": 585,
+         "copyright": {
+          "license": "U"
+         }
+        },
+        "alt": "Drehmaschine"
+       },
+       "skip": false
+      },
+      "resultScreen": {
+       "animation": "wheel",
+       "displayTitle": true,
+       "displayDescription": true,
+       "imagePosition": "background"
+      },
+      "personalities": [
+       {
+        "image": {
+         "file": {
+          "path": "images/drehmaschine_3d.jpg",
+          "mime": "image/jpeg",
+          "width": 1000,
+          "height": 585,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Drehmaschine"
+        },
+        "name": "Dreher",
+        "description": "Du magst runde Sachen und einen ruhigen, gleichmäßigen Lauf. An der Drehmaschine fertigst du Wellen, Bolzen und Gewinde."
+       },
+       {
+        "image": {
+         "file": {
+          "path": "images/fraesmaschine_3d.jpg",
+          "mime": "image/jpeg",
+          "width": 1000,
+          "height": 585,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Fräsmaschine"
+        },
+        "name": "Fräser",
+        "description": "Flächen, Taschen und Nuten sind dein Ding. An der Fräsmaschine bewegst du das Werkstück in drei Achsen."
+       },
+       {
+        "image": {
+         "file": {
+          "path": "images/kommandostation.jpg",
+          "mime": "image/jpeg",
+          "width": 480,
+          "height": 340,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Kommandostation"
+        },
+        "name": "CNC-Profi",
+        "description": "Du denkst in Programmen und Koordinaten. An der Kommandostation lässt du die Maschine für dich arbeiten."
+       }
+      ],
+      "questions": [
+       {
+        "image": {},
+        "text": "Welche Werkstücke magst du am liebsten?",
+        "answers": [
+         {
+          "image": {},
+          "text": "Runde Teile wie Wellen und Bolzen",
+          "personality": "Dreher"
+         },
+         {
+          "image": {},
+          "text": "Flache Teile mit Taschen und Nuten",
+          "personality": "Fräser"
+         },
+         {
+          "image": {},
+          "text": "Teile mit vielen genauen Koordinaten",
+          "personality": "CNC-Profi"
+         }
+        ]
+       },
+       {
+        "image": {},
+        "text": "Welches Werkzeug nimmst du am liebsten in die Hand?",
+        "answers": [
+         {
+          "image": {},
+          "text": "Drehmeißel",
+          "personality": "Dreher"
+         },
+         {
+          "image": {},
+          "text": "Schaftfräser",
+          "personality": "Fräser"
+         },
+         {
+          "image": {},
+          "text": "Tastatur",
+          "personality": "CNC-Profi"
+         }
+        ]
+       },
+       {
+        "image": {},
+        "text": "Was ist für dich das schönste Geräusch?",
+        "answers": [
+         {
+          "image": {},
+          "text": "Ein gleichmäßig laufendes Futter",
+          "personality": "Dreher"
+         },
+         {
+          "image": {},
+          "text": "Ein sauber schneidender Fräser",
+          "personality": "Fräser"
+         },
+         {
+          "image": {},
+          "text": "Der Ton, wenn ein Programm fehlerfrei startet",
+          "personality": "CNC-Profi"
+         }
+        ]
+       },
+       {
+        "image": {},
+        "text": "Worauf bist du nach der Arbeit stolz?",
+        "answers": [
+         {
+          "image": {},
+          "text": "Auf eine glänzende Welle mit sauberem Absatz",
+          "personality": "Dreher"
+         },
+         {
+          "image": {},
+          "text": "Auf eine maßgenaue Tasche",
+          "personality": "Fräser"
+         },
+         {
+          "image": {},
+          "text": "Auf ein Programm, das beim ersten Mal läuft",
+          "personality": "CNC-Profi"
+         }
+        ]
+       }
+      ],
+      "startText": "Los geht’s",
+      "progressText": "Frage @question von @total",
+      "retakeText": "Nochmal spielen",
+      "animation": true,
+      "buttonColor": "4D5DAA",
+      "progressbarColor": "38B755"
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    },
+    {
+     "typ": "h5p",
+     "name": "Questionnaire",
+     "bibliothek": "H5P.Questionnaire 1.3",
+     "dateien": [
+      {
+       "pfad": "dateien/h5p/grundplatte.jpg",
+       "ordner": "images"
+      }
+     ],
+     "inhalt": {
+      "questionnaireElements": [
+       {
+        "library": {
+         "library": "H5P.SimpleMultiChoice 1.1",
+         "params": {
+          "inputType": "radio",
+          "question": "Wie hat dir der Lernpfad gefallen?",
+          "alternatives": [
+           {
+            "text": "1/ sehr gut",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "2/",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "3/",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "4/",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "5/",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "6/ ungenügend",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           }
+          ]
+         },
+         "subContentId": "39fb1ebd-1a33-44b8-8474-64b50a6d118e",
+         "metadata": {
+          "contentType": "Simple Multi Choice",
+          "license": "U",
+          "title": "Wie hat dir der Lernpfad gefallen?"
+         }
+        },
+        "requiredField": true
+       },
+       {
+        "library": {
+         "library": "H5P.SimpleMultiChoice 1.1",
+         "params": {
+          "inputType": "checkbox",
+          "question": "Welche Stationen haben dir geholfen? (Mehrere Antworten möglich)",
+          "alternatives": [
+           {
+            "text": "Entdecken",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "Zuordnen",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "Lückentext",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           },
+           {
+            "text": "Abschlussquiz",
+            "feedback": {
+             "chosenFeedback": "",
+             "notChosenFeedback": ""
+            }
+           }
+          ]
+         },
+         "subContentId": "afb97484-5d1e-46b8-ab71-4e49e65e64e4",
+         "metadata": {
+          "contentType": "Simple Multi Choice",
+          "license": "U",
+          "title": "Welche Stationen haben dir geholfen? (Mehrere Antworten möglich)"
+         }
+        },
+        "requiredField": false
+       },
+       {
+        "library": {
+         "library": "H5P.OpenEndedQuestion 1.0",
+         "params": {
+          "placeholderText": "Schreib hier …",
+          "inputRows": "3",
+          "question": "Was sollen wir verbessern?"
+         },
+         "subContentId": "92109d98-f171-4ef8-abad-b712a8cba6d4",
+         "metadata": {
+          "contentType": "Open Ended Question",
+          "license": "U",
+          "title": "Verbesserungen"
+         }
+        },
+        "requiredField": false
+       }
+      ],
+      "successScreenOptions": {
+       "enableSuccessScreen": true,
+       "successScreenImage": {
+        "library": "H5P.Image 1.1",
+        "params": {
+         "contentName": "Bild",
+         "file": {
+          "path": "images/grundplatte.jpg",
+          "mime": "image/jpeg",
+          "width": 900,
+          "height": 600,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Fertige Grundplatte",
+         "decorative": false,
+         "expandImage": "Bild vergrößern",
+         "minimizeImage": "Bild verkleinern"
+        },
+        "subContentId": "6eec8979-efd1-4744-99c6-97cbc4c42bce",
+        "metadata": {
+         "contentType": "Image",
+         "license": "U",
+         "title": "Fertige Grundplatte"
+        }
+       },
+       "successMessage": "Danke für deine Rückmeldung!"
+      },
+      "uiElements": {
+       "buttonLabels": {
+        "prevLabel": "Zurück",
+        "nextLabel": "Weiter",
+        "submitLabel": "Abgeben",
+        "continueLabel": "Weiter"
+       },
+       "accessibility": {
+        "requiredTextExitLabel": "Fehlermeldung schließen",
+        "progressBarText": "Frage %current von %max"
+       },
+       "requiredMessage": "Diese Frage braucht eine Antwort",
+       "requiredText": "Pflicht",
+       "submitScreenTitle": "Du hast alle Fragen beantwortet.",
+       "submitScreenSubtitle": "Klicke unten, um deine Antworten abzuschicken."
+      }
+     },
+     "beschreibung": "<p><small>Grafik: KI-generiert</small></p>"
+    }
+   ]
+  }
+ ]
+}

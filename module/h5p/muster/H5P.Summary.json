@@ -1,0 +1,53 @@
+{
+ "name": "Summary",
+ "bibliothek": "H5P.Summary 1.10",
+ "dateien": [],
+ "inhalt": {
+  "intro": "Gegenlauf- und Gleichlauffräsen: Wähle jeweils die richtige Aussage.",
+  "summaries": [
+   {
+    "summary": [
+     "<p>Beim Gegenlauffräsen sind Schnitt- und Vorschubrichtung entgegengesetzt.</p>\n",
+     "<p>Beim Gegenlauffräsen sind Schnitt- und Vorschubrichtung gleich.</p>\n",
+     "<p>Beim Gegenlauffräsen steht der Fräser still.</p>\n"
+    ],
+    "tip": "",
+    "subContentId": "40c69459-9346-482a-bada-e0b287353954"
+   },
+   {
+    "summary": [
+     "<p>Für das Gleichlauffräsen braucht die Maschine eine spielfreie Vorschubspindel.</p>\n",
+     "<p>Beim Gleichlauffräsen ist Spiel in der Vorschubspindel egal.</p>\n",
+     "<p>Gleichlauffräsen geht nur an Drehmaschinen.</p>\n"
+    ],
+    "tip": "",
+    "subContentId": "d660dee9-4106-4f16-914f-f9cfeb8459d9"
+   },
+   {
+    "summary": [
+     "<p>Beim Gleichlauffräsen entsteht meist die bessere Oberfläche.</p>\n",
+     "<p>Beim Gleichlauffräsen entsteht immer eine raue Oberfläche.</p>\n"
+    ],
+    "tip": "",
+    "subContentId": "356fa924-70bc-4402-94a0-6e8b1d95f524"
+   }
+  ],
+  "solvedLabel": "Fortschritt:",
+  "scoreLabel": "Falsche Antworten:",
+  "resultLabel": "Dein Ergebnis",
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 100,
+    "feedback": "Du hast @score von @total Aussagen (@percent %) richtig."
+   }
+  ],
+  "labelCorrect": "Richtig.",
+  "labelIncorrect": "Falsch! Versuch es nochmal.",
+  "labelCorrectAnswers": "Richtige Antworten.",
+  "tipButtonLabel": "Tipp anzeigen",
+  "scoreBarLabel": "Du hast :num von :total Punkten",
+  "progressText": "Fortschritt :num von :total",
+  "alternativeIncorrectLabel": "Falsch"
+ }
+}

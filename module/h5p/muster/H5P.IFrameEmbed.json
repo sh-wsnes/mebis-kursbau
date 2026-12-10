@@ -1,0 +1,12 @@
+{
+ "name": "Iframe Embedder",
+ "bibliothek": "H5P.IFrameEmbed 1.0",
+ "dateien": [],
+ "inhalt": {
+  "width": "100%",
+  "height": "400px",
+  "minWidth": "300px",
+  "source": "https://www.youtube-nocookie.com/embed/VIDEO-ID",
+  "resizeSupported": true
+ }
+}

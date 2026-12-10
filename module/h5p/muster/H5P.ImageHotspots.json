@@ -1,0 +1,175 @@
+{
+ "name": "Image Hotspots",
+ "bibliothek": "H5P.ImageHotspots 1.10",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/fraesmaschine_hotspots.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/hotspot_klein.png",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "image": {
+   "path": "images/fraesmaschine_hotspots.jpg",
+   "mime": "image/png",
+   "copyright": {
+    "license": "U"
+   },
+   "width": 1000,
+   "height": 585
+  },
+  "backgroundImageAltText": "sicherheit",
+  "hotspots": [
+   {
+    "position": {
+     "x": 67.86,
+     "y": 44.63
+    },
+    "alwaysFullscreen": false,
+    "header": "Hauptschalter",
+    "content": [
+     {
+      "library": "H5P.Text 1.1",
+      "params": {
+       "text": "<p><strong>Hauptschalter</strong></p><p>Der Hauptschalter am Schaltschrank schaltet die ganze Maschine <strong>stromlos</strong>, z. B. vor Wartungsarbeiten.</p>"
+      },
+      "subContentId": "e40849f2-5dbd-4504-945d-4e3e748d2a07",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Hauptschalter"
+      }
+     }
+    ]
+   },
+   {
+    "position": {
+     "x": 39.64,
+     "y": 27.2
+    },
+    "alwaysFullscreen": false,
+    "header": "NOT-HALT",
+    "content": [
+     {
+      "library": "H5P.Text 1.1",
+      "params": {
+       "text": "<p><strong>NOT-HALT</strong></p><p>Der rote NOT-HALT stoppt im Notfall <strong>sofort alle Bewegungen</strong> der Maschine.</p>"
+      },
+      "subContentId": "7dfc952d-8504-4e74-95b6-6273f16f584d",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "NOT-HALT"
+      }
+     }
+    ]
+   },
+   {
+    "position": {
+     "x": 69.07,
+     "y": 51.95
+    },
+    "alwaysFullscreen": false,
+    "header": "Schutzbrille tragen",
+    "content": [
+     {
+      "library": "H5P.Text 1.1",
+      "params": {
+       "text": "<p><strong>Schutzbrille tragen</strong></p><p>Das blaue Gebotszeichen heißt: <strong>Schutzbrille tragen</strong>. Späne können ins Auge fliegen.</p>"
+      },
+      "subContentId": "51f579c0-56a2-4111-b458-982fca3d5105",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Schutzbrille tragen"
+      }
+     }
+    ]
+   },
+   {
+    "position": {
+     "x": 66.43,
+     "y": 51.34
+    },
+    "alwaysFullscreen": false,
+    "header": "Warnung vor elektrischer Spannung",
+    "content": [
+     {
+      "library": "H5P.Text 1.1",
+      "params": {
+       "text": "<p><strong>Warnung vor elektrischer Spannung</strong></p><p>Im Schaltschrank liegen 400 Volt an. Öffnen darf ihn <strong>nur eine Elektrofachkraft</strong>.</p>"
+      },
+      "subContentId": "51f7e2a3-ac79-4dab-a21f-877a6d49f79e",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Warnung vor elektrischer Spannung"
+      }
+     }
+    ]
+   },
+   {
+    "position": {
+     "x": 25.14,
+     "y": 82.56
+    },
+    "alwaysFullscreen": false,
+    "header": "Gefahrenbereich",
+    "content": [
+     {
+      "library": "H5P.Text 1.1",
+      "params": {
+       "text": "<p><strong>Gefahrenbereich</strong></p><p>Die gelb-schwarze Markierung am Boden zeigt den <strong>Gefahrenbereich</strong> der Maschine.</p>"
+      },
+      "subContentId": "799433d6-9ea9-49f2-8ece-f0f97a953297",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Gefahrenbereich"
+      }
+     }
+    ]
+   },
+   {
+    "position": {
+     "x": 48.79,
+     "y": 52.68
+    },
+    "alwaysFullscreen": false,
+    "header": "Werkstück spannen",
+    "content": [
+     {
+      "library": "H5P.Text 1.1",
+      "params": {
+       "text": "<p><strong>Werkstück spannen</strong></p><p>Spanne das Werkstück fest und sauber im Maschinenschraubstock. <strong>Entgrate</strong> es vorher.</p>"
+      },
+      "subContentId": "166f851c-21a4-41eb-aa0a-ff2243b90409",
+      "metadata": {
+       "contentType": "Text",
+       "license": "U",
+       "title": "Werkstück spannen"
+      }
+     }
+    ]
+   }
+  ],
+  "hotspotNumberLabel": "Hotspot Nr. #num",
+  "closeButtonLabel": "Schließen",
+  "iconType": "image",
+  "icon": "plus",
+  "color": "#981d99",
+  "containerHeaderText": "",
+  "iconImage": {
+   "path": "images/hotspot_klein.png",
+   "mime": "image/png",
+   "width": 128,
+   "height": 128,
+   "copyright": {
+    "license": "U"
+   }
+  }
+ }
+}

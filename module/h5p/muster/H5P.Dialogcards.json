@@ -1,0 +1,165 @@
+{
+ "name": "Dialog Cards",
+ "bibliothek": "H5P.Dialogcards 1.9",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/schaftfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/walzenstirnfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/scheibenfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/tnutenfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/spiralbohrer.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/drehmeissel.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "title": "<p>Werkzeuge beim Zerspanen</p>\n",
+  "description": "<p>Welches Werkzeug ist das, und wofür nimmst du es? Dreh die Karte um.</p>\n",
+  "dialogs": [
+   {
+    "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+    "answer": "<p style=\"text-align: center;\"><strong>Schaftfräser</strong><br>für Taschen, Nuten und Absätze</p>",
+    "tips": {},
+    "image": {
+     "path": "images/schaftfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "imageAltText": "Schaftfräser"
+   },
+   {
+    "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+    "answer": "<p style=\"text-align: center;\"><strong>Walzenstirnfräser</strong><br>für Planflächen und Absätze (Stirn-Umfangsfräsen)</p>",
+    "tips": {},
+    "image": {
+     "path": "images/walzenstirnfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "imageAltText": "Walzenstirnfräser"
+   },
+   {
+    "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+    "answer": "<p style=\"text-align: center;\"><strong>Scheibenfräser</strong><br>für Nuten</p>",
+    "tips": {},
+    "image": {
+     "path": "images/scheibenfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "imageAltText": "Scheibenfräser"
+   },
+   {
+    "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+    "answer": "<p style=\"text-align: center;\"><strong>T-Nutenfräser</strong><br>für T-Nuten</p>",
+    "tips": {},
+    "image": {
+     "path": "images/tnutenfraeser.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "imageAltText": "T-Nutenfräser"
+   },
+   {
+    "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+    "answer": "<p style=\"text-align: center;\"><strong>Spiralbohrer</strong><br>für Bohrungen</p>",
+    "tips": {},
+    "image": {
+     "path": "images/spiralbohrer.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "imageAltText": "Spiralbohrer"
+   },
+   {
+    "text": "<p style=\"text-align: center;\">Welches Werkzeug ist das?</p>",
+    "answer": "<p style=\"text-align: center;\"><strong>Drehmeißel</strong><br>zum Drehen, z. B. einer Welle mit Absatz</p>",
+    "tips": {},
+    "image": {
+     "path": "images/drehmeissel.jpg",
+     "mime": "image/jpeg",
+     "width": 900,
+     "height": 600,
+     "copyright": {
+      "license": "U"
+     }
+    },
+    "imageAltText": "Drehmeißel"
+   }
+  ],
+  "next": "Weiter",
+  "answer": "Umdrehen",
+  "prev": "Zurück",
+  "retry": "Nochmal",
+  "progressText": "Karte @card von @total",
+  "behaviour": {
+   "scaleTextNotCard": true,
+   "enableRetry": true,
+   "disableBackwardsNavigation": false,
+   "randomCards": false,
+   "maxProficiency": 5,
+   "quickProgression": false
+  },
+  "cardFrontLabel": "Vorderseite",
+  "cardBackLabel": "Rückseite",
+  "tipButtonLabel": "Tipp anzeigen",
+  "audioNotSupported": "Dein Browser kann diese Tondatei nicht abspielen.",
+  "mode": "normal",
+  "correctAnswer": "Gewusst!",
+  "incorrectAnswer": "Nicht gewusst",
+  "round": "Runde @round",
+  "cardsLeft": "Übrige Karten: @number",
+  "nextRound": "Weiter zu Runde @round",
+  "startOver": "Neu beginnen",
+  "showSummary": "Weiter",
+  "summary": "Zusammenfassung",
+  "summaryCardsRight": "Gewusste Karten:",
+  "summaryCardsWrong": "Nicht gewusste Karten:",
+  "summaryCardsNotShown": "Noch nicht gezeigte Karten:",
+  "summaryOverallScore": "Gesamtergebnis",
+  "summaryCardsCompleted": "Fertig gelernte Karten:",
+  "summaryCompletedRounds": "Abgeschlossene Runden:",
+  "summaryAllDone": "Super! Du hast alle @cards Karten @max-mal hintereinander gewusst!",
+  "confirmStartingOver": {
+   "header": "Neu beginnen?",
+   "body": "Dein Fortschritt geht verloren. Willst du wirklich neu beginnen?",
+   "cancelLabel": "Abbrechen",
+   "confirmLabel": "Neu beginnen"
+  }
+ }
+}

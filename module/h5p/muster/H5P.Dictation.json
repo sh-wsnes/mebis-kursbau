@@ -1,0 +1,206 @@
+{
+ "name": "Dictation",
+ "bibliothek": "H5P.Dictation 1.3",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/satz1.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz1_langsam.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz2.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz2_langsam.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz3.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz3_langsam.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz4.mp3",
+   "ordner": "audios"
+  },
+  {
+   "pfad": "dateien/h5p/satz4_langsam.mp3",
+   "ordner": "audios"
+  }
+ ],
+ "inhalt": {
+  "sentences": [
+   {
+    "sample": [
+     {
+      "path": "audios/satz1.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "sampleAlternative": [
+     {
+      "path": "audios/satz1_langsam.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "text": "Die Arbeitsspindel dreht den Fräser."
+   },
+   {
+    "sample": [
+     {
+      "path": "audios/satz2.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "sampleAlternative": [
+     {
+      "path": "audios/satz2_langsam.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "text": "Der Frästisch fährt in der X-Achse."
+   },
+   {
+    "sample": [
+     {
+      "path": "audios/satz3.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "sampleAlternative": [
+     {
+      "path": "audios/satz3_langsam.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "text": "Zuerst den Vorschub ausschalten, dann die Frässpindel."
+   },
+   {
+    "sample": [
+     {
+      "path": "audios/satz4.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "sampleAlternative": [
+     {
+      "path": "audios/satz4_langsam.mp3",
+      "mime": "audio/mpeg",
+      "copyright": {
+       "license": "U"
+      }
+     }
+    ],
+    "text": "Vor dem Spannen wird das Werkstück entgratet."
+   }
+  ],
+  "overallFeedback": [
+   {
+    "from": 0,
+    "to": 50,
+    "feedback": "Hör nochmal genau hin."
+   },
+   {
+    "from": 51,
+    "to": 90,
+    "feedback": "Gut!"
+   },
+   {
+    "from": 91,
+    "to": 100,
+    "feedback": "Sehr gut!"
+   }
+  ],
+  "behaviour": {
+   "enableRetry": true,
+   "tries": 2,
+   "scoring": {
+    "ignorePunctuation": true,
+    "zeroMistakeMode": false,
+    "typoFactor": "50"
+   },
+   "textual": {
+    "wordSeparator": " ",
+    "overrideRTL": "auto",
+    "autosplit": true
+   },
+   "feedbackPresentation": {
+    "customTypoDisplay": true,
+    "alternateSolution": "first"
+   },
+   "enableSolutionsButton": true
+  },
+  "taskDescription": "<h3>Diktat: Fräsen</h3>\n<p>Klicke auf den Lautsprecher, hör dir den Satz an und schreib ihn auf. Mit der Schnecke hörst du ihn langsamer.</p>\n",
+  "media": {
+   "disableImageZooming": false
+  },
+  "l10n": {
+   "generalFeedback": "Du hast @total Fehler gemacht.",
+   "checkAnswer": "Prüfen",
+   "tryAgain": "Nochmal",
+   "showSolution": "Lösung anzeigen",
+   "audioNotSupported": "Dein Browser kann diese Tondatei nicht abspielen."
+  },
+  "a11y": {
+   "play": "Abspielen",
+   "playSlowly": "Langsam abspielen",
+   "triesLeft": "Noch @number Versuche",
+   "infinite": "unbegrenzt",
+   "enterText": "Schreib auf, was du gehört hast.",
+   "yourResult": "Du hast @score von @total Punkten",
+   "solution": "Lösung",
+   "sentence": "Satz",
+   "item": "Eintrag",
+   "correct": "richtig",
+   "wrong": "falsch",
+   "typo": "kleiner Fehler",
+   "missing": "fehlt",
+   "added": "zu viel",
+   "shouldHaveBeen": "Richtig wäre",
+   "point": "Punkt",
+   "points": "Punkte",
+   "period": "Punkt",
+   "exclamationPoint": "Ausrufezeichen",
+   "questionMark": "Fragezeichen",
+   "comma": "Komma",
+   "singleQuote": "Apostroph",
+   "doubleQuote": "Anführungszeichen",
+   "colon": "Doppelpunkt",
+   "semicolon": "Semikolon",
+   "plus": "plus",
+   "minus": "minus",
+   "asterisk": "Sternchen",
+   "forwardSlash": "Schrägstrich",
+   "or": "oder"
+  }
+ },
+ "hinweis": "Nicht mitgeliefert: audios/satz1.mp3, audios/satz1_langsam.mp3, audios/satz2.mp3, audios/satz2_langsam.mp3, audios/satz3.mp3, audios/satz3_langsam.mp3, audios/satz4.mp3, audios/satz4_langsam.mp3 (Audio/Video bitte selbst erzeugen; Dateien in \"dateien\" mit \"ordner\": \"audios\" bzw. \"videos\" angeben)."
+}

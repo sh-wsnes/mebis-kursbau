@@ -1,0 +1,463 @@
+{
+ "name": "Course Presentation",
+ "bibliothek": "H5P.CoursePresentation 1.26",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/folie_fraese.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/folie_achsen.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "l10n": {
+   "slide": "Folie",
+   "yourScore": "Deine Punkte",
+   "maxScore": "Höchstpunktzahl",
+   "showSolutions": "Lösungen anzeigen",
+   "exportAnswers": "Text exportieren",
+   "hideKeywords": "Stichwortliste ausblenden",
+   "showKeywords": "Stichwortliste einblenden",
+   "fullscreen": "Vollbild",
+   "exitFullscreen": "Vollbild beenden",
+   "prevSlide": "Vorherige Folie",
+   "nextSlide": "Nächste Folie",
+   "currentSlide": "Aktuelle Folie",
+   "lastSlide": "Letzte Folie",
+   "solutionModeTitle": "Lösungsansicht beenden",
+   "solutionModeText": "Lösungsansicht",
+   "summaryMultipleTaskText": "Mehrere Aufgaben auf dieser Folie",
+   "scoreMessage": "Du hast erreicht:",
+   "shareFacebook": "Auf Facebook teilen",
+   "shareTwitter": "Auf Twitter teilen",
+   "retry": "Nochmal",
+   "summary": "Zusammenfassung",
+   "solutionsButtonTitle": "Kommentare anzeigen",
+   "printTitle": "Drucken",
+   "printIngress": "Wie möchtest du die Präsentation drucken?",
+   "printAllSlides": "Alle Folien drucken",
+   "printCurrentSlide": "Aktuelle Folie drucken",
+   "total": "GESAMT",
+   "shareGoogle": "Auf Google+ teilen",
+   "noTitle": "Ohne Titel",
+   "accessibilitySlideNavigationExplanation": "Mit den Pfeiltasten links und rechts wechselst du die Folie.",
+   "accessibilityCanvasLabel": "Präsentation. Mit den Pfeiltasten wechselst du zwischen den Folien.",
+   "containsNotCompleted": "@slideName enthält eine nicht erledigte Aufgabe",
+   "containsCompleted": "@slideName enthält eine erledigte Aufgabe",
+   "slideCount": "Folie @index von @total",
+   "containsOnlyCorrect": "@slideName hat nur richtige Antworten",
+   "containsIncorrectAnswers": "@slideName hat falsche Antworten",
+   "score": "Punkte",
+   "totalScore": "Gesamtpunkte",
+   "shareResult": "Ergebnis teilen",
+   "accessibilityTotalScore": "Du hast insgesamt @score von @maxScore Punkten",
+   "accessibilityEnteredFullscreen": "Vollbild an",
+   "accessibilityExitedFullscreen": "Vollbild aus",
+   "confirmDialogHeader": "Antworten abgeben",
+   "confirmDialogText": "Damit gibst du deine Ergebnisse ab. Weiter?",
+   "confirmDialogConfirmText": "Abgeben und Ergebnis ansehen",
+   "accessibilityProgressBarLabel": "Folie auswählen",
+   "slideshowNavigationLabel": "Foliennavigation"
+  },
+  "override": {
+   "hideSummarySlide": false,
+   "activeSurface": false,
+   "showSolutionButton": "on",
+   "retryButton": "on",
+   "enablePrintButton": true,
+   "social": {
+    "showFacebookShare": false,
+    "facebookShare": {
+     "url": "@currentpageurl",
+     "quote": ""
+    },
+    "showTwitterShare": false,
+    "twitterShare": {
+     "statement": "",
+     "url": "@currentpageurl",
+     "hashtags": ""
+    },
+    "showGoogleShare": false,
+    "googleShareUrl": "@currentpageurl"
+   },
+   "summarySlideSolutionButton": true,
+   "summarySlideRetryButton": true
+  },
+  "presentation": {
+   "slides": [
+    {
+     "elements": [
+      {
+       "x": 2,
+       "y": 8,
+       "width": 40,
+       "height": 84,
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<h2>Die Fräsmaschine</h2><p>Eine Universal-Werkzeugfräsmaschine bewegt Werkstück und Werkzeug in <strong>drei Achsen</strong>.</p><p>Auf den nächsten Folien lernst du die Achsen kennen.</p>"
+        },
+        "subContentId": "7564daf1-53af-45af-a04e-f5f13d96d019",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Titel"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 0,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      },
+      {
+       "x": 43,
+       "y": 15.079365079365083,
+       "width": 55,
+       "height": 69.84126984126983,
+       "action": {
+        "library": "H5P.Image 1.1",
+        "params": {
+         "contentName": "Bild",
+         "file": {
+          "path": "images/folie_fraese.jpg",
+          "mime": "image/jpeg",
+          "width": 999,
+          "height": 714,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Universal-Werkzeugfräsmaschine",
+         "decorative": false,
+         "expandImage": "Bild vergrößern",
+         "minimizeImage": "Bild verkleinern"
+        },
+        "subContentId": "9b69f534-7054-42b1-a4ed-3268f738135e",
+        "metadata": {
+         "contentType": "Image",
+         "license": "U",
+         "title": "Universal-Werkzeugfräsmaschine"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 0,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      }
+     ],
+     "slideBackgroundSelector": {},
+     "keywords": [
+      {
+       "main": "Die Fräsmaschine"
+      }
+     ]
+    },
+    {
+     "elements": [
+      {
+       "x": 2,
+       "y": 8,
+       "width": 40,
+       "height": 84,
+       "action": {
+        "library": "H5P.AdvancedText 1.1",
+        "params": {
+         "text": "<h2>Die drei Achsen</h2><ul><li><strong>X-Achse:</strong> Der Frästisch fährt nach links und rechts.</li><li><strong>Y-Achse:</strong> Der Spindelstock fährt nach vorn und hinten.</li><li><strong>Z-Achse:</strong> Der Senkrecht-Aufspanntisch fährt nach oben und unten.</li></ul>"
+        },
+        "subContentId": "93446c4a-938b-4d54-9141-8445e6e3b894",
+        "metadata": {
+         "contentType": "Text",
+         "license": "U",
+         "title": "Achsen"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 0,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      },
+      {
+       "x": 43,
+       "y": 15.079365079365083,
+       "width": 55,
+       "height": 69.84126984126983,
+       "action": {
+        "library": "H5P.Image 1.1",
+        "params": {
+         "contentName": "Bild",
+         "file": {
+          "path": "images/folie_achsen.jpg",
+          "mime": "image/jpeg",
+          "width": 999,
+          "height": 714,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Fräsmaschine mit Achsenpfeilen 1 bis 3",
+         "decorative": false,
+         "expandImage": "Bild vergrößern",
+         "minimizeImage": "Bild verkleinern"
+        },
+        "subContentId": "d512b544-53f3-4c7c-b0f1-f830c7889e9a",
+        "metadata": {
+         "contentType": "Image",
+         "license": "U",
+         "title": "Fräsmaschine mit Achsenpfeilen 1 bis 3"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 0,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      }
+     ],
+     "slideBackgroundSelector": {},
+     "keywords": [
+      {
+       "main": "Die drei Achsen"
+      }
+     ]
+    },
+    {
+     "elements": [
+      {
+       "x": 43,
+       "y": 15.079365079365083,
+       "width": 55,
+       "height": 69.84126984126983,
+       "action": {
+        "library": "H5P.Image 1.1",
+        "params": {
+         "contentName": "Bild",
+         "file": {
+          "path": "images/folie_achsen.jpg",
+          "mime": "image/jpeg",
+          "width": 999,
+          "height": 714,
+          "copyright": {
+           "license": "U"
+          }
+         },
+         "alt": "Fräsmaschine mit Achsenpfeilen 1 bis 3",
+         "decorative": false,
+         "expandImage": "Bild vergrößern",
+         "minimizeImage": "Bild verkleinern"
+        },
+        "subContentId": "f482d257-15fb-4921-ac24-ff4ed2bcce50",
+        "metadata": {
+         "contentType": "Image",
+         "license": "U",
+         "title": "Fräsmaschine mit Achsenpfeilen 1 bis 3"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 0,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      },
+      {
+       "x": 2,
+       "y": 8,
+       "width": 40,
+       "height": 84,
+       "action": {
+        "library": "H5P.SingleChoiceSet 1.11",
+        "params": {
+         "choices": [
+          {
+           "question": "Pfeil 1 zeigt die …",
+           "answers": [
+            "X-Achse",
+            "Y-Achse",
+            "Z-Achse"
+           ],
+           "subContentId": "d11ef45d-d946-4300-ae94-4bf10bcf01f7"
+          },
+          {
+           "question": "Pfeil 2 zeigt die …",
+           "answers": [
+            "Y-Achse",
+            "X-Achse",
+            "Z-Achse"
+           ],
+           "subContentId": "f24da4b8-8035-4984-8d46-5497a56f235a"
+          },
+          {
+           "question": "Pfeil 3 zeigt die …",
+           "answers": [
+            "Z-Achse",
+            "X-Achse",
+            "Y-Achse"
+           ],
+           "subContentId": "f9c45abb-08e3-40b1-827b-7fa78b88e6eb"
+          }
+         ],
+         "behaviour": {
+          "timeoutCorrect": 1000,
+          "timeoutWrong": 1000,
+          "soundEffectsEnabled": true,
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "passPercentage": 100,
+          "autoContinue": true
+         },
+         "l10n": {
+          "retryButtonLabel": "Nochmal",
+          "solutionViewTitle": "Lösung",
+          "correctText": "Richtig!",
+          "incorrectText": "Falsch!",
+          "muteButtonLabel": "Ton ausschalten",
+          "closeButtonLabel": "Schließen",
+          "slideOfTotal": "Frage :num von :total",
+          "nextButtonLabel": "Nächste Frage",
+          "scoreBarLabel": "Du hast :num von :total Punkten",
+          "solutionListQuestionNumber": "Frage :num",
+          "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+          "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt.",
+          "shouldSelect": "Hätte gewählt werden müssen",
+          "shouldNotSelect": "Hätte nicht gewählt werden dürfen",
+          "nextButton": "Weiter",
+          "showResultsButtonLabel": "Ergebnis anzeigen",
+          "resultHeader": "Dein Ergebnis:",
+          "totalScore": ":score von :maxScore richtig",
+          "resultTableHeader": "Frage",
+          "resultScoreTableHeader": "Punkte",
+          "correctAnswerIntroduction": "Richtige Antwort"
+         },
+         "overallFeedback": [
+          {
+           "from": 0,
+           "to": 100,
+           "feedback": "Du hast :numcorrect von :maxscore richtig."
+          }
+         ]
+        },
+        "subContentId": "282ef01e-5799-44b4-8973-03e06c9bb322",
+        "metadata": {
+         "contentType": "Single Choice Set",
+         "license": "U",
+         "title": "Achsen erkennen"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 60,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      }
+     ],
+     "slideBackgroundSelector": {},
+     "keywords": [
+      {
+       "main": "Aufgabe: Achsen erkennen"
+      }
+     ]
+    },
+    {
+     "elements": [
+      {
+       "x": 5,
+       "y": 5,
+       "width": 90,
+       "height": 85,
+       "action": {
+        "library": "H5P.DragText 1.10",
+        "params": {
+         "taskDescription": "<p>Ziehe die Baugruppen in die Lücken.</p>",
+         "checkAnswer": "Prüfen",
+         "tryAgain": "Nochmal",
+         "showSolution": "Lösung anzeigen",
+         "behaviour": {
+          "enableRetry": true,
+          "enableSolutionsButton": true,
+          "instantFeedback": false,
+          "enableCheckButton": true
+         },
+         "textField": "Links und rechts fährt der *Frästisch*.\nVor und zurück fährt der *Spindelstock*.\nAuf und ab fährt der *Senkrecht-Aufspanntisch*.",
+         "overallFeedback": [
+          {
+           "from": 0,
+           "to": 100,
+           "feedback": "Du hast @score von @total Punkten."
+          }
+         ],
+         "dropZoneIndex": "Lücke @index.",
+         "empty": "Lücke @index ist leer.",
+         "contains": "Lücke @index enthält @draggable.",
+         "tipLabel": "Tipp anzeigen",
+         "correctText": "Richtig!",
+         "incorrectText": "Falsch!",
+         "resetDropTitle": "Lücke leeren",
+         "resetDropDescription": "Willst du diese Lücke wirklich leeren?",
+         "grabbed": "Wort aufgenommen.",
+         "cancelledDragging": "Ziehen abgebrochen.",
+         "correctAnswer": "Richtige Antwort:",
+         "feedbackHeader": "Rückmeldung",
+         "scoreBarLabel": "Du hast :num von :total Punkten",
+         "media": {
+          "disableImageZooming": false,
+          "type": {
+           "params": {}
+          }
+         },
+         "submitAnswer": "Abgeben",
+         "ariaDraggableIndex": "@index von @count Wörtern.",
+         "a11yCheck": "Antworten prüfen. Die Antworten werden als richtig, falsch oder unbeantwortet markiert.",
+         "a11yShowSolution": "Lösung anzeigen. Die Aufgabe wird mit der richtigen Lösung markiert.",
+         "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt.",
+         "distractors": "*Ständer* *Maschinenfuß*"
+        },
+        "subContentId": "6b8374ed-1f2e-40d1-a65d-3c8aa37cdd17",
+        "metadata": {
+         "contentType": "Drag the Words",
+         "license": "U",
+         "title": "Lückentext"
+        }
+       },
+       "alwaysDisplayComments": false,
+       "backgroundOpacity": 60,
+       "displayAsButton": false,
+       "buttonSize": "big",
+       "goToSlideType": "specified",
+       "invisible": false,
+       "solution": ""
+      }
+     ],
+     "slideBackgroundSelector": {},
+     "keywords": [
+      {
+       "main": "Aufgabe: Lückentext"
+      }
+     ]
+    }
+   ],
+   "keywordListEnabled": true,
+   "keywordListAlwaysShow": false,
+   "keywordListAutoHide": true,
+   "keywordListOpacity": 90,
+   "globalBackgroundSelector": {
+    "fillGlobalBackground": "#ffffff"
+   }
+  }
+ }
+}

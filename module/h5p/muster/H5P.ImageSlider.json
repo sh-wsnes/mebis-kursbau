@@ -1,0 +1,260 @@
+{
+ "name": "Image Slider",
+ "bibliothek": "H5P.ImageSlider 1.1",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/schaftfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/walzenstirnfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/scheibenfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/tnutenfraeser.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/spiralbohrer.jpg",
+   "ordner": "images"
+  },
+  {
+   "pfad": "dateien/h5p/drehmeissel.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "imageSlides": [
+   {
+    "library": "H5P.ImageSlide 1.1",
+    "params": {
+     "image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+       "contentName": "Bild",
+       "file": {
+        "path": "images/schaftfraeser.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "alt": "Schaftfräser – für Taschen, Nuten und Absätze",
+       "decorative": false,
+       "expandImage": "Bild vergrößern",
+       "minimizeImage": "Bild verkleinern"
+      },
+      "subContentId": "3bd2635a-c735-4fbe-8fde-d48dea3e6f70",
+      "metadata": {
+       "contentType": "Image",
+       "license": "U",
+       "title": "Schaftfräser – für Taschen, Nuten und Absätze"
+      }
+     }
+    },
+    "subContentId": "e8802290-9864-4a08-8bb3-907b959b4951",
+    "metadata": {
+     "contentType": "Image Slide",
+     "license": "U",
+     "title": "Schaftfräser"
+    }
+   },
+   {
+    "library": "H5P.ImageSlide 1.1",
+    "params": {
+     "image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+       "contentName": "Bild",
+       "file": {
+        "path": "images/walzenstirnfraeser.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "alt": "Walzenstirnfräser – für Planflächen und Absätze (Stirn-Umfangsfräsen)",
+       "decorative": false,
+       "expandImage": "Bild vergrößern",
+       "minimizeImage": "Bild verkleinern"
+      },
+      "subContentId": "8223d41e-9b6a-4032-82c5-e9e91f9f067a",
+      "metadata": {
+       "contentType": "Image",
+       "license": "U",
+       "title": "Walzenstirnfräser – für Planflächen und Absätze (Stirn-Umfangsfräsen)"
+      }
+     }
+    },
+    "subContentId": "ae5f0804-7d47-45e4-8c7b-353851bfd98b",
+    "metadata": {
+     "contentType": "Image Slide",
+     "license": "U",
+     "title": "Walzenstirnfräser"
+    }
+   },
+   {
+    "library": "H5P.ImageSlide 1.1",
+    "params": {
+     "image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+       "contentName": "Bild",
+       "file": {
+        "path": "images/scheibenfraeser.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "alt": "Scheibenfräser – für Nuten",
+       "decorative": false,
+       "expandImage": "Bild vergrößern",
+       "minimizeImage": "Bild verkleinern"
+      },
+      "subContentId": "8d660e4c-d210-4f20-985b-6b5ed0b980e4",
+      "metadata": {
+       "contentType": "Image",
+       "license": "U",
+       "title": "Scheibenfräser – für Nuten"
+      }
+     }
+    },
+    "subContentId": "755624f2-51d1-4642-b5c9-a6f4f732ad1b",
+    "metadata": {
+     "contentType": "Image Slide",
+     "license": "U",
+     "title": "Scheibenfräser"
+    }
+   },
+   {
+    "library": "H5P.ImageSlide 1.1",
+    "params": {
+     "image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+       "contentName": "Bild",
+       "file": {
+        "path": "images/tnutenfraeser.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "alt": "T-Nutenfräser – für T-Nuten",
+       "decorative": false,
+       "expandImage": "Bild vergrößern",
+       "minimizeImage": "Bild verkleinern"
+      },
+      "subContentId": "bc3de376-79ec-4938-9a13-d38df966af84",
+      "metadata": {
+       "contentType": "Image",
+       "license": "U",
+       "title": "T-Nutenfräser – für T-Nuten"
+      }
+     }
+    },
+    "subContentId": "de75a89e-79de-4164-b1d7-159a924757f1",
+    "metadata": {
+     "contentType": "Image Slide",
+     "license": "U",
+     "title": "T-Nutenfräser"
+    }
+   },
+   {
+    "library": "H5P.ImageSlide 1.1",
+    "params": {
+     "image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+       "contentName": "Bild",
+       "file": {
+        "path": "images/spiralbohrer.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "alt": "Spiralbohrer – für Bohrungen",
+       "decorative": false,
+       "expandImage": "Bild vergrößern",
+       "minimizeImage": "Bild verkleinern"
+      },
+      "subContentId": "8be25b84-286e-4fe8-acbf-17539db6289d",
+      "metadata": {
+       "contentType": "Image",
+       "license": "U",
+       "title": "Spiralbohrer – für Bohrungen"
+      }
+     }
+    },
+    "subContentId": "0ae69572-7f7a-41f1-b9d9-c0acf200d65c",
+    "metadata": {
+     "contentType": "Image Slide",
+     "license": "U",
+     "title": "Spiralbohrer"
+    }
+   },
+   {
+    "library": "H5P.ImageSlide 1.1",
+    "params": {
+     "image": {
+      "library": "H5P.Image 1.1",
+      "params": {
+       "contentName": "Bild",
+       "file": {
+        "path": "images/drehmeissel.jpg",
+        "mime": "image/jpeg",
+        "width": 900,
+        "height": 600,
+        "copyright": {
+         "license": "U"
+        }
+       },
+       "alt": "Drehmeißel – zum Drehen, z. B. einer Welle mit Absatz",
+       "decorative": false,
+       "expandImage": "Bild vergrößern",
+       "minimizeImage": "Bild verkleinern"
+      },
+      "subContentId": "a8f18ca1-6ce1-476b-8fae-0e1b64171981",
+      "metadata": {
+       "contentType": "Image",
+       "license": "U",
+       "title": "Drehmeißel – zum Drehen, z. B. einer Welle mit Absatz"
+      }
+     }
+    },
+    "subContentId": "6f9b9e31-e50b-4759-82f7-6985b529d24e",
+    "metadata": {
+     "contentType": "Image Slide",
+     "license": "U",
+     "title": "Drehmeißel"
+    }
+   }
+  ],
+  "aspectRatioMode": "auto",
+  "aspectRatio": {
+   "aspectWidth": 4,
+   "aspectHeight": 3
+  },
+  "a11y": {
+   "nextSlide": "Nächstes Bild",
+   "prevSlide": "Vorheriges Bild",
+   "gotoSlide": "Gehe zu Bild %slide"
+  }
+ }
+}

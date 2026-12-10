@@ -1,0 +1,88 @@
+{
+ "name": "Find the Hotspot",
+ "bibliothek": "H5P.ImageHotspotQuestion 1.8",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/fraesmaschine_3d.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "imageHotspotQuestion": {
+   "backgroundImageSettings": {
+    "path": "images/fraesmaschine_3d.jpg",
+    "mime": "image/jpeg",
+    "width": 1000,
+    "height": 585,
+    "copyright": {
+     "license": "U"
+    }
+   },
+   "hotspotSettings": {
+    "hotspot": [
+     {
+      "userSettings": {
+       "correct": true,
+       "feedbackText": "Richtig! Mit dem Hauptschalter am Schaltschrank schaltest du die ganze Maschine stromlos."
+      },
+      "computedSettings": {
+       "x": 65.85714285714286,
+       "y": 41.21951219512195,
+       "width": 4.0,
+       "height": 6.829268292682928,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": false,
+       "feedbackText": "Das ist der NOT-HALT an der Kommandostation. Er stoppt im Notfall alle Bewegungen, schaltet die Maschine aber nicht stromlos."
+      },
+      "computedSettings": {
+       "x": 37.64285714285714,
+       "y": 23.78048780487805,
+       "width": 4.0,
+       "height": 6.829268292682928,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": false,
+       "feedbackText": "Das ist der Bildschirm der CNC-Steuerung."
+      },
+      "computedSettings": {
+       "x": 34.0,
+       "y": 21.463414634146343,
+       "width": 4.0,
+       "height": 6.829268292682928,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": false,
+       "feedbackText": "Das ist das Typenschild mit den Kenndaten der Maschine."
+      },
+      "computedSettings": {
+       "x": 60.642857142857146,
+       "y": 19.75609756097561,
+       "width": 4.0,
+       "height": 6.829268292682928,
+       "figure": "circle"
+      }
+     }
+    ],
+    "taskDescription": "Klicke auf den Hauptschalter der Fräsmaschine.",
+    "noneSelectedFeedback": "Daneben. Such den Schalter, der die ganze Maschine stromlos schaltet.",
+    "showFeedbackAsPopup": true,
+    "l10n": {
+     "retryText": "Nochmal",
+     "closeText": "Schließen"
+    }
+   }
+  },
+  "scoreBarLabel": "Du hast :num von :total Punkten",
+  "a11yRetry": "Aufgabe wiederholen. Alle Antworten werden zurückgesetzt."
+ }
+}

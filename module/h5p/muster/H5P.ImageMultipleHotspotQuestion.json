@@ -1,0 +1,99 @@
+{
+ "name": "Find Multiple Hotspots",
+ "bibliothek": "H5P.ImageMultipleHotspotQuestion 1.0",
+ "dateien": [
+  {
+   "pfad": "dateien/h5p/drehmaschine_3d.jpg",
+   "ordner": "images"
+  }
+ ],
+ "inhalt": {
+  "imageMultipleHotspotQuestion": {
+   "backgroundImageSettings": {
+    "questionTitle": "Finde alle drei Handräder der Drehmaschine",
+    "backgroundImage": {
+     "path": "images/drehmaschine_3d.jpg",
+     "mime": "image/jpeg",
+     "width": 1000,
+     "height": 585,
+     "copyright": {
+      "license": "U"
+     }
+    }
+   },
+   "hotspotSettings": {
+    "hotspot": [
+     {
+      "userSettings": {
+       "correct": true,
+       "feedbackText": "Gefunden: das Handrad am Schlosskasten. Damit fährst du den Bettschlitten."
+      },
+      "computedSettings": {
+       "x": 42.42857142857142,
+       "y": 63.41463414634147,
+       "width": 4.285714285714286,
+       "height": 7.317073170731707,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": true,
+       "feedbackText": "Gefunden: das Handrad des Planschlittens."
+      },
+      "computedSettings": {
+       "x": 46.07142857142857,
+       "y": 51.341463414634156,
+       "width": 4.285714285714286,
+       "height": 7.317073170731707,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": true,
+       "feedbackText": "Gefunden: das Handrad am Reitstock. Damit bewegst du die Pinole."
+      },
+      "computedSettings": {
+       "x": 82.57142857142858,
+       "y": 45.487804878048784,
+       "width": 4.285714285714286,
+       "height": 7.317073170731707,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": false,
+       "feedbackText": "Das ist ein Wahlhebel für die Drehzahl, kein Handrad."
+      },
+      "computedSettings": {
+       "x": 14.714285714285715,
+       "y": 27.5609756097561,
+       "width": 4.285714285714286,
+       "height": 7.317073170731707,
+       "figure": "circle"
+      }
+     },
+     {
+      "userSettings": {
+       "correct": false,
+       "feedbackText": "Das ist das Spannfutter."
+      },
+      "computedSettings": {
+       "x": 30.642857142857142,
+       "y": 36.951219512195124,
+       "width": 4.285714285714286,
+       "height": 7.317073170731707,
+       "figure": "circle"
+      }
+     }
+    ],
+    "taskDescription": "Finde alle drei Handräder der Drehmaschine.",
+    "hotspotName": "Handräder",
+    "noneSelectedFeedback": "Du hast nichts ausgewählt!",
+    "alreadySelectedFeedback": "Das hast du schon gefunden."
+   }
+  }
+ }
+}
