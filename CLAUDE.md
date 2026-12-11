@@ -7,6 +7,7 @@ Dieses Repo erzeugt Kurssicherungen (`.mbz`) für die ByCS-Lernplattform (mebis,
 1. Kläre Titel, Kurzname und die Abschnitte mit ihren Inhalten. Frage nur nach, wenn eine Pflichtangabe fehlt.
 2. Schreibe die Kursbeschreibung als JSON-Datei (Aufbau siehe unten, Muster mit allen Elementen in `beispiele/testkurs.json`, Einzelbeispiele in `module/`).
 3. Führe aus: `python3 kursbau.py kurs.json`. Das Skript braucht nur Python 3. Bei einer Fehlermeldung die JSON-Datei korrigieren, nicht das Skript.
+   Unter Windows heißt der Befehl `python` (oder `py`); dort gibt es kein `python3`.
 4. Gib der Lehrkraft die erzeugte `.mbz`-Datei und nenne den Einspielweg: in der Lernplattform einen leeren Kurs öffnen → **Mehr > Kurs wiederverwenden > Wiederherstellen** → Datei hochladen → den Schritten folgen.
 5. Die Lehrkraft programmiert nicht. Erkläre nichts über JSON oder XML, wenn sie nicht danach fragt.
 
@@ -15,6 +16,7 @@ Dieses Repo erzeugt Kurssicherungen (`.mbz`) für die ByCS-Lernplattform (mebis,
 - **Gesamtkurs oder mehrere Elemente:** immer eine `.mbz`.
 - **Nur H5P-Übungen** (ein oder mehrere Inhaltstypen, sonst nichts): **frage zuerst**, ob die Lehrkraft eine `.mbz` (Wiederherstellen in einem Kurs) oder eine `.h5p` (Hochladen in den Inhaltsspeicher) möchte. Frage nicht, wenn sie es schon gesagt hat.
 - `.h5p`: `python3 kursbau.py kurs.json --h5p ordner/` erzeugt je Übung eine eigene Datei. Die Kursbeschreibung ist dieselbe wie für die `.mbz` (ein Kurs mit den H5P-Elementen).
+- **Windows:** Bricht der Aufruf mit dem Hinweis auf den Microsoft Store ab (Exit-Code 9009), ist nur der Befehlsname falsch: dort heißt der Interpreter `python` oder `py`, nicht `python3`. Erst wenn auch das scheitert, ist Python nicht installiert.
 - **Du kannst das Skript nicht ausführen oder das Repo nicht abrufen?** Gib nie die Kursbeschreibung (JSON) als „Ergebnis“ aus. Bitte die Lehrkraft stattdessen, das Repo als ZIP-Datei herunterzuladen („Code“ → „Download ZIP“) und hier anzuhängen. Führe danach `kursbau.py` aus der ZIP-Datei aus.
 
 ## Aufbau der Kursbeschreibung
