@@ -110,3 +110,4 @@ Lies zuerst [`CLAUDE.md`](CLAUDE.md). Dort steht, wie du die Kursbeschreibung er
 - `doku/sicherungsformat.md` – Aufbau einer Kurssicherung
 - `doku/h5p-erfahrungen.md` – Erfahrungen und Stolpersteine bei den H5P-Typen
 - `werkzeuge/` – Hilfsprogramme für H5P
+- Wer Python auf dem Rechner hat, kann die Kursbeschreibung (`kurs.json`) auch von einer KI ohne Programmausführung schreiben lassen, z. B. Fobizz, und `kursbau.py` dann selbst starten. Dafür das Repo herunterladen, die `kurs.json` in den Ordner legen und im Terminal `python3 kursbau.py kurs.json` ausführen (unter Windows `python` oder `py`).
