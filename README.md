@@ -92,7 +92,7 @@ Sieh dir den Kurs an, bevor Lernende ihn nutzen. Termine, Gruppen und Abschlussb
 
 ## Stand
 
-Version 1.0 vom 10.12.2026 (siehe [`VERSION`](VERSION)). Alle Elemente wurden in der ByCS-Lernplattform eingespielt und geprüft. Nach einem Update der Lernplattform kann sich etwas ändern. Spiel neue Kurse deshalb immer zuerst in einen leeren Kurs ein.
+Version 1.0.1 vom 12.12.2026 (siehe [`VERSION`](VERSION)). Alle Elemente wurden in der ByCS-Lernplattform eingespielt und geprüft. Nach einem Update der Lernplattform kann sich etwas ändern. Spiel neue Kurse deshalb immer zuerst in einen leeren Kurs ein.
 
 Lizenz: MIT, siehe [`LICENSE`](LICENSE). Nutzung ohne Gewähr.
 
