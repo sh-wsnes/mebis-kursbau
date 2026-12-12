@@ -12,7 +12,7 @@ Wenn du nur einzelne H5P-Übungen brauchst, bekommst du auf Wunsch stattdessen D
 
 ## Was du brauchst
 
-- Zugang zu einer KI, die Programme ausführen kann: **Claude**, **ChatGPT** oder **Codex** (siehe Schritt 1).
+- Zugang zu einer KI, die Programme ausführen kann: **Claude**, **ChatGPT**, **Codex** oder **OpenCode** (siehe Schritt 1).
 - In der Lernplattform einen leeren Kurs, in den du die Datei einspielst.
 - Deine Materialien, falls sie in den Kurs sollen: Texte, eigene Bilder, Dateien. Die hängst du im Chat an.
 
@@ -23,6 +23,7 @@ Wenn du nur einzelne H5P-Übungen brauchst, bekommst du auf Wunsch stattdessen D
 - **Claude:** Schreib den Link zu dieser Seite in deine Nachricht. Claude holt sich alles Nötige selbst.
 - **ChatGPT:** ChatGPT kann den Link lesen, sich das Programm aber nicht selbst holen. Lade deshalb zuerst alles herunter: oben auf dieser Seite der grüne Knopf „Code“, dann „Download ZIP“. Häng die ZIP-Datei im Chat an.
 - **Codex (Programm auf dem Rechner):** Nenne den Link. Codex lädt alles selbst herunter, ein GitHub-Konto brauchst du nicht.
+- **OpenCode:** Nenne den Link und beschreib den Kurs. OpenCode holt das Projekt selbst herunter (Git muss installiert sein) – ein GitHub-Konto brauchst du nicht.
 
 ### 2. Kurs beschreiben
 
